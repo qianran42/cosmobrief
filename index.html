@@ -31,6 +31,11 @@ footer{margin:25px 0;line-height:1.8}.empty{padding:50px 0;color:var(--muted)}.e
 dialog{color:inherit;background:var(--bg);border:1px solid var(--line);padding:25px;border-radius:12px;width:min(440px,94%)}dialog::backdrop{background:#14264950}dialog h2{font-size:24px}dialog label{display:block;margin:15px 0;font-size:.93rem}dialog input{margin-top:5px!important}dialog .row{margin-top:15px}dialog .apply{padding:7px 17px;background:var(--accent);color:var(--bg);border-radius:6px}
 [hidden]{display:none!important}
 @media(max-width:550px){header{padding:17px 0}.logo{font-size:22px}.logo svg{width:27px}.toolbar{gap:5px}main{margin-top:27px}.tabs{gap:17px}nav,.links,#unread{font-size:.84rem}.links{gap:14px}.meta{font-size:.845rem}article{padding:20px 0 22px}.desc{margin-top:10px}#caption{margin-bottom:15px}.links .done{margin-left:0}}
+.summary{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}.summary .desc{line-height:1.85;max-width:none}
+.abstract{margin-top:13px}.abstract button{display:inline-flex;align-items:center;gap:5px;font-weight:550;font-size:.93rem;color:var(--accent)}.abstract svg{width:15px;height:15px}.abstract button[aria-expanded=true] svg{transform:rotate(180deg)}
+.abstract-body{border-left:2px solid var(--line);margin-top:9px;padding:2px 0 2px 16px;overflow-wrap:anywhere}
+.original{font-family:Georgia,"Times New Roman",serif;font-size:1.08rem;line-height:1.65;color:var(--text);white-space:pre-line;margin:0 0 9px}
+.abstract-body a{color:var(--accent)}.fallback{margin:10px 0 3px}.links{margin-top:10px}
 </style>
 </head>
 <body>
@@ -42,19 +47,18 @@ dialog{color:inherit;background:var(--bg);border:1px solid var(--line);padding:2
 <button id="theme" title="Toggle theme" aria-label="Toggle theme"><svg viewBox="0 0 24 24"><path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/></svg></button>
 </div>
 </header>
-<input type="search" id="find" hidden aria-label="Search all issues" placeholder="Search by title, author, topic or arXiv ID">
+<input type="search" id="find" hidden aria-label="Search all issues" placeholder="Search in English or Chinese, by author or arXiv ID">
 <main>
 <p class="small" hidden id="error">Could not refresh. Showing the last available issue. <a href="https://arxiv.org/list/astro-ph.CO/new">Check arXiv</a></p>
 <div id="day"><h1 id="title">December 25, 2026</h1><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg><select id="issue" aria-label="Choose issue"></select></div>
 <p id="caption" aria-live="polite">Daily arXiv · astro-ph.CO</p>
 <nav aria-label="Reading lists"><div class="tabs"><button data-view="picks" aria-pressed="true">Picks</button><button data-view="all">All papers</button><button data-view="saved">Saved</button></div><label id="unread"><input type="checkbox" id="filter">Unread</label></nav>
-<section id="feed"><article><div class="topic">kSZ / Velocities</div><h2><a href="https://arxiv.org/abs/2612.40305">Multi-Tracer Analysis of Galaxy Clustering and the Kinetic Sunyaev-Zel&#x27;dovich Effect for Future Cosmological Surveys</a></h2><div class="meta">Zhuoyang Li, Yi Zheng</div><p class="desc">Li and Zheng forecast how much the kinetic Sunyaev–Zel’dovich effect (kSZ) adds to galaxy clustering when both surveys cover the same volume. They model redshift-space clustering and the galaxy–kSZ cross-spectrum, comparing standard BAO and growth measurements with ShapeFit and full modeling. For DESI paired with CMB-S4, they forecast up to a 20% improvement in constraints on dynamical dark energy parameters.</p><p class="desc">Two effects drive the gain. The tracers share some of the same cosmic fluctuations, and nonlinear scale dependence helps separate the growth rate from the electron optical depth that weights the velocity signal. The benefit shrinks with less sky overlap or noisier CMB maps. The authors flag galaxy bias and nonlinear velocities as modeling uncertainties that still need tests on realistic mocks.</p><details><summary>Reading note</summary>To isolate the source of the gain, compare forecasts with and without the cross-covariance, then vary the optical-depth prior. Distance-based velocity measurements have a different calibration uncertainty.</details><a href="https://arxiv.org/pdf/2612.40305">PDF</a></article>
-<article><div class="topic">DESI / BAO</div><h2><a href="https://arxiv.org/abs/2612.40422">Measuring the redshift derivatives of cosmic distances using baryon acoustic oscillations</a></h2><div class="meta">Gong-Bo Zhao</div><p class="desc">A BAO measurement at one effective redshift discards information about how the acoustic scale changes across the bin. Zhao recovers part of that information by weighting galaxy pairs by redshift and tracking the shift of the BAO peak. This yields separate slopes for the transverse and radial distances without choosing a parametric expansion history. The method was tested on light-cone mocks.</p><p class="desc">All ten slopes measured in DESI DR1 agree with the Planck ΛCDM prediction. The ratio of the transverse distance derivative to the Hubble distance is 1.17 ± 0.13, consistent with the flat-space value of one. With broad priors, adding the slopes raises the inverse area of the BAO-only 95% w₀–wₐ contour by 50%, equivalent to shrinking the area by one third.</p><details><summary>Reading note</summary>Check how the analysis models the covariance of distances and slopes measured from the same pairs. A similar redshift weight could test the effective-redshift approximation for velocity multipoles.</details><a href="https://arxiv.org/pdf/2612.40422">PDF</a></article>
-<article><div class="topic">Lensing / Reconstruction</div><h2><a href="https://arxiv.org/abs/2612.40901">Analytic Matter Power Spectrum Inference</a></h2><div class="meta">Shiming Gu, Ziang Yan, Ludovic van Waerbeke</div><p class="desc">Cosmic shear combines matter fluctuations over a range of distances, so a change in the shear signal can be hard to assign to a particular physical scale. Gu and collaborators reconstruct the three-dimensional matter power spectrum from shear measured in redshift bins. With geometry, growth history and covariance fixed, the Gaussian likelihood is quadratic in the band powers. Regularization then lets them solve directly for those amplitudes.</p><p class="desc">Once the projection operator is built, a reconstruction including covariance propagation takes less than a second. In noiseless amplitude tests, fractional residuals stay below 2.5% for 0.04 &lt; k &lt; 1.7 Mpc⁻¹. In KiDS-Legacy data, the largest scales are sensitive to the covariance prescription. Neither reconstruction finds steadily increasing suppression toward higher k within the tested range.</p><details><summary>Reading note</summary>The speed makes this a useful sensitivity test. Vary the covariance and regularization independently before extrapolating the method to the much longer wavelengths used for local PNG.</details><a href="https://arxiv.org/pdf/2612.40901">PDF</a></article>
-<article><div class="topic">DESI / Geometry</div><h2><a href="https://arxiv.org/abs/2612.40706">Differential Alcock-Paczyński-Ethrington tests: Joint analysis using a Gaussian Process based semi-parametric approach</a></h2><div class="meta">Pankaj Chavan, Tapomoy Guha Sarkar</div><p class="desc">Different expansion histories can give the same Alcock–Paczyński (AP) ratio at one redshift. Chavan and Guha Sarkar instead track how the ratio departs from a fitted flat ΛCDM model relative to a reference redshift. In DESI DR2 BAO data, the relative distortion falls by about 9% between z = 0.51 and a broad minimum near z = 1.</p><p class="desc">The authors use a Gaussian process to reconstruct the AP statistic jointly with a distance-duality test from BAO and Type Ia supernovae. Combining the two in log space cancels the explicit transverse BAO distance while retaining the covariance. Near z = 0.8, the supernova distance falls between the two BAO estimates with 97–98% posterior probability. The dip’s local significance ranges from 2.0σ to 2.8σ across resampling methods.</p><details><summary>Reading note</summary>The ordering probability and the significance of the dip answer different questions. Check how the pivot and the search over redshift affect any global claim about evolving dark energy.</details><a href="https://arxiv.org/pdf/2612.40706">PDF</a></article>
-</section>
+<section id="feed"><article><div class="topic">kSZ / Velocities</div><h2><a href="https://arxiv.org/abs/2612.40305">Multi-Tracer Analysis of Galaxy Clustering and the Kinetic Sunyaev-Zel'dovich Effect for Future Cosmological Surveys</a></h2><div class="meta">Zhuoyang Li, Yi Zheng</div><div lang="zh-Hans" class="summary"><p class="desc">星系聚类和 kSZ 都能探测速度场，联合分析究竟能多测到多少信息？Li 和 Zheng 用非线性模型描述红移空间星系聚类及星系与 kSZ 的交叉功率谱，比较了常规 BAO＋RSD、ShapeFit 和全形状拟合。Fisher 预报显示，在 DESI 与 CMB-S4 的组合中，加入 kSZ 可使动态暗能量参数的约束最多改善约 20%。</p><p class="desc">增益有两个来源。两种示踪体观测同一片体积，能部分抵消宇宙方差。密度场与速度场的非线性演化又引入不同的尺度依赖，有助于打破电子光学深度与增长率的简并。增益随天区重叠率、星系数密度和 CMB 噪声而变，简化的星系偏置和非线性速度模型仍需用逼真的模拟检验。</p></div><a href="https://arxiv.org/abs/2612.40305">English abstract on arXiv</a><details><summary>Reading note</summary>To isolate the source of the gain, compare forecasts with and without the cross-covariance, then vary the optical-depth prior. Distance-based velocity measurements have a different calibration uncertainty.</details><a href="https://arxiv.org/pdf/2612.40305">PDF</a></article>
+<article><div class="topic">DESI / BAO</div><h2><a href="https://arxiv.org/abs/2612.40422">Measuring the redshift derivatives of cosmic distances using baryon acoustic oscillations</a></h2><div class="meta">Gong-Bo Zhao</div><div lang="zh-Hans" class="summary"><p class="desc">把一个红移箱压缩到单一有效红移，会丢掉多少距离演化信息？Zhao 在常规星系对计数之外加入红移一阶矩，追踪 BAO 峰在箱内的移动。这样就能分别测量横向和径向距离随红移的变化率，无需先指定宇宙膨胀史的参数形式。作者用光锥模拟检验了这一估计量。</p><p class="desc">DESI DR1 测得的 10 个斜率均与 Planck ΛCDM 相容。横向共动距离的红移导数与哈勃距离之比为 1.17 ± 0.13，与平直宇宙预期的 1 相容。在宽先验下，加入斜率后，仅用 BAO 得到的 w₀–wₐ 95% 置信区域面积的倒数增加了 50%，也就是面积缩小约三分之一。</p></div><a href="https://arxiv.org/abs/2612.40422">English abstract on arXiv</a><details><summary>Reading note</summary>Check how the analysis models the covariance of distances and slopes measured from the same pairs. A similar redshift weight could test the effective-redshift approximation for velocity multipoles.</details><a href="https://arxiv.org/pdf/2612.40422">PDF</a></article>
+<article><div class="topic">Lensing / Reconstruction</div><h2><a href="https://arxiv.org/abs/2612.40901">Analytic Matter Power Spectrum Inference</a></h2><div class="meta">Shiming Gu, Ziang Yan, Ludovic van Waerbeke</div><div lang="zh-Hans" class="summary"><p class="desc">宇宙剪切沿视线混合了不同距离处的物质涨落，如何判断观测到的差异来自哪个物理尺度？Gu 等人从分红移层的剪切数据反演三维物质功率谱。固定投影几何、增长史和协方差后，高斯对数似然对各波数区间的功率振幅呈二次型，加入正则化即可直接求解。</p><p class="desc">投影算子建好后，每次重建连同协方差传播耗时不到一秒。无噪声振幅测试中，0.04 &lt; k &lt; 1.7 Mpc⁻¹ 范围内的相对残差低于 2.5%。但在 KiDS-Legacy 数据中，大尺度功率对协方差的选取很敏感。在验证范围内，两种重建方案都没有发现物质功率相对纯暗物质基准的压低程度随 k 持续增大。</p></div><a href="https://arxiv.org/abs/2612.40901">English abstract on arXiv</a><details><summary>Reading note</summary>The speed makes this a useful sensitivity test. Vary the covariance and regularization independently before extrapolating the method to the much longer wavelengths used for local PNG.</details><a href="https://arxiv.org/pdf/2612.40901">PDF</a></article>
+<article><div class="topic">DESI / Geometry</div><h2><a href="https://arxiv.org/abs/2612.40706">Differential Alcock-Paczyński-Ethrington tests: Joint analysis using a Gaussian Process based semi-parametric approach</a></h2><div class="meta">Pankaj Chavan, Tapomoy Guha Sarkar</div><div lang="zh-Hans" class="summary"><p class="desc">不同膨胀史可能在某个红移给出相同的 Alcock–Paczyński（AP）比值。作者选取 z = 0.51 作为参照，追踪 AP 比值相对于拟合的平直 ΛCDM 模型如何随红移变化。DESI DR2 的各向异性 BAO 数据显示，从参照点到 z ≈ 1 附近的宽谷底，相对 AP 畸变下降了约 9%。</p><p class="desc">作者用高斯过程联合重建差分 AP 统计量和距离对偶关系，保留二者的协方差。将两者取对数后相加，横向 BAO 距离项恰好消去。z ≈ 0.8 时，超新星距离落在两种 BAO 距离估计之间的后验概率达到 97%–98%。这是距离排序的概率。对于 AP 谷底本身，两种重采样方法给出的局部显著性分别为 2.8σ 和 2.0σ。</p></div><a href="https://arxiv.org/abs/2612.40706">English abstract on arXiv</a><details><summary>Reading note</summary>The ordering probability and the significance of the dip answer different questions. Check how the pivot and the search over redshift affect any global claim about evolving dark energy.</details><a href="https://arxiv.org/pdf/2612.40706">PDF</a></article></section>
 </main>
-<footer><a href="https://arxiv.org/list/astro-ph.CO/recent" target="_blank" rel="noopener">arXiv · astro-ph.CO</a> &nbsp;·&nbsp; New submissions and cross-lists. Reading history stays in this browser.</footer>
+<footer><a href="https://arxiv.org/list/astro-ph.CO/recent" target="_blank" rel="noopener">arXiv · astro-ph.CO</a> &nbsp;·&nbsp; New submissions and cross-lists. Reading history stays in this browser.<br>English abstracts load on demand from DataCite or arXiv.</footer>
 <dialog id="prefs"><form id="options">
 <div class="row"><h2>Reading preferences</h2><button id="close" type="button" aria-label="Close">Close</button></div>
 <p class="small">Picks favor large-scale structure, primordial non-Gaussianity, survey systematics, velocities and inference. Adjust the shortlist with comma-separated terms.</p>
@@ -70,19 +74,22 @@ const archive={
       "id": "2612.41327",
       "title": "Nonlocal Scalar Coherence as a Common Source of Inflation and Late-Time Acceleration",
       "authors": "Zhicheng He, Bo Wang, Youhua Xu",
-      "cross": false
+      "cross": false,
+      "summary": "作者尝试用同一标量相干成分解释早期暴胀和晚期加速。在其校准解中，辐射能量密度超过相干成分后，负压仍使暴胀持续约 1.19 个 e 折叠。"
     },
     {
       "id": "2612.41266",
       "title": "Galaxy-Cluster Cool Cores as Calorimeters of Evaporating Primordial Black Holes",
       "authors": "Ramananda Santra, Samik Mitra",
-      "cross": false
+      "cross": false,
+      "summary": "作者用星系团冷核的能量收支限制蒸发原初黑洞带来的加热。结果依赖轻子扩散和逃逸假设，给出的界限比银河系内的主要约束弱。"
     },
     {
       "id": "2612.41105",
       "title": "A Macroscopic Thermodynamic Representation of Dynamical Dark Energy: Bayesian Constraints from Late-Time Data and Planck Distance Priors",
       "authors": "Lázaro L. Sales, Amilcar R. Queiroz, K. E. L. de Farias, Bruno W. N. Ribeiro",
-      "cross": false
+      "cross": false,
+      "summary": "作者用宏观热力学形式描述动态暗能量。加入 Planck 距离先验会改变状态方程跨越 −1 的后验概率，但贝叶斯证据仍不足以明确偏好扩展模型。"
     },
     {
       "id": "2612.40901",
@@ -91,14 +98,16 @@ const archive={
       "cross": false,
       "score": 95,
       "topic": "Lensing / Reconstruction",
-      "summary": "Cosmic shear combines matter fluctuations over a range of distances, so a change in the shear signal can be hard to assign to a particular physical scale. Gu and collaborators reconstruct the three-dimensional matter power spectrum from shear measured in redshift bins. With geometry, growth history and covariance fixed, the Gaussian likelihood is quadratic in the band powers. Regularization then lets them solve directly for those amplitudes.\n\nOnce the projection operator is built, a reconstruction including covariance propagation takes less than a second. In noiseless amplitude tests, fractional residuals stay below 2.5% for 0.04 \u003c k \u003c 1.7 Mpc⁻¹. In KiDS-Legacy data, the largest scales are sensitive to the covariance prescription. Neither reconstruction finds steadily increasing suppression toward higher k within the tested range.",
-      "note": "The speed makes this a useful sensitivity test. Vary the covariance and regularization independently before extrapolating the method to the much longer wavelengths used for local PNG."
+      "summary": "宇宙剪切沿视线混合了不同距离处的物质涨落，如何判断观测到的差异来自哪个物理尺度？Gu 等人从分红移层的剪切数据反演三维物质功率谱。固定投影几何、增长史和协方差后，高斯对数似然对各波数区间的功率振幅呈二次型，加入正则化即可直接求解。\n\n投影算子建好后，每次重建连同协方差传播耗时不到一秒。无噪声振幅测试中，0.04 \u003c k \u003c 1.7 Mpc⁻¹ 范围内的相对残差低于 2.5%。但在 KiDS-Legacy 数据中，大尺度功率对协方差的选取很敏感。在验证范围内，两种重建方案都没有发现物质功率相对纯暗物质基准的压低程度随 k 持续增大。",
+      "note": "The speed makes this a useful sensitivity test. Vary the covariance and regularization independently before extrapolating the method to the much longer wavelengths used for local PNG.",
+      "digest": "Cosmic shear combines matter fluctuations over a range of distances, so a change in the shear signal can be hard to assign to a particular physical scale. Gu and collaborators reconstruct the three-dimensional matter power spectrum from shear measured in redshift bins. With geometry, growth history and covariance fixed, the Gaussian likelihood is quadratic in the band powers. Regularization then lets them solve directly for those amplitudes.\n\nOnce the projection operator is built, a reconstruction including covariance propagation takes less than a second. In noiseless amplitude tests, fractional residuals stay below 2.5% for 0.04 \u003c k \u003c 1.7 Mpc⁻¹. In KiDS-Legacy data, the largest scales are sensitive to the covariance prescription. Neither reconstruction finds steadily increasing suppression toward higher k within the tested range."
     },
     {
       "id": "2612.40811",
       "title": "Linear perturbations, fifth-force bounds and structure growth in axion-monopole interacting dark energy",
       "authors": "Devaraja Mallesha Naik, Emmanuel N. Saridakis",
-      "cross": false
+      "cross": false,
+      "summary": "作者推导轴子与磁单极子相互作用暗能量模型的线性扰动方程，并联合 Planck、DESI 和 Pantheon+ 限制第五力。模型未缓解现有宇宙学张力。"
     },
     {
       "id": "2612.40706",
@@ -107,14 +116,16 @@ const archive={
       "cross": false,
       "score": 82,
       "topic": "DESI / Geometry",
-      "summary": "Different expansion histories can give the same Alcock–Paczyński (AP) ratio at one redshift. Chavan and Guha Sarkar instead track how the ratio departs from a fitted flat ΛCDM model relative to a reference redshift. In DESI DR2 BAO data, the relative distortion falls by about 9% between z = 0.51 and a broad minimum near z = 1.\n\nThe authors use a Gaussian process to reconstruct the AP statistic jointly with a distance-duality test from BAO and Type Ia supernovae. Combining the two in log space cancels the explicit transverse BAO distance while retaining the covariance. Near z = 0.8, the supernova distance falls between the two BAO estimates with 97–98% posterior probability. The dip’s local significance ranges from 2.0σ to 2.8σ across resampling methods.",
-      "note": "The ordering probability and the significance of the dip answer different questions. Check how the pivot and the search over redshift affect any global claim about evolving dark energy."
+      "summary": "不同膨胀史可能在某个红移给出相同的 Alcock–Paczyński（AP）比值。作者选取 z = 0.51 作为参照，追踪 AP 比值相对于拟合的平直 ΛCDM 模型如何随红移变化。DESI DR2 的各向异性 BAO 数据显示，从参照点到 z ≈ 1 附近的宽谷底，相对 AP 畸变下降了约 9%。\n\n作者用高斯过程联合重建差分 AP 统计量和距离对偶关系，保留二者的协方差。将两者取对数后相加，横向 BAO 距离项恰好消去。z ≈ 0.8 时，超新星距离落在两种 BAO 距离估计之间的后验概率达到 97%–98%。这是距离排序的概率。对于 AP 谷底本身，两种重采样方法给出的局部显著性分别为 2.8σ 和 2.0σ。",
+      "note": "The ordering probability and the significance of the dip answer different questions. Check how the pivot and the search over redshift affect any global claim about evolving dark energy.",
+      "digest": "Different expansion histories can give the same Alcock–Paczyński (AP) ratio at one redshift. Chavan and Guha Sarkar instead track how the ratio departs from a fitted flat ΛCDM model relative to a reference redshift. In DESI DR2 BAO data, the relative distortion falls by about 9% between z = 0.51 and a broad minimum near z = 1.\n\nThe authors use a Gaussian process to reconstruct the AP statistic jointly with a distance-duality test from BAO and Type Ia supernovae. Combining the two in log space cancels the explicit transverse BAO distance while retaining the covariance. Near z = 0.8, the supernova distance falls between the two BAO estimates with 97–98% posterior probability. The dip’s local significance ranges from 2.0σ to 2.8σ across resampling methods."
     },
     {
       "id": "2612.40664",
       "title": "Scalar-Induced Gravitational Waves from the Reheating of Multimodal, Spinning Primordial Black Holes",
       "authors": "Y. Ouchhaine, T. Toghrai, A. Daassou, R. Benbrik",
-      "cross": false
+      "cross": false,
+      "summary": "同时考虑原初黑洞质量的多峰分布与自旋后，蒸发再加热产生的标量诱导引力波峰值移向更低频率，振幅也明显下降，在所研究情景中超出计划中探测器的灵敏度。"
     },
     {
       "id": "2612.40422",
@@ -123,8 +134,9 @@ const archive={
       "cross": false,
       "score": 98,
       "topic": "DESI / BAO",
-      "summary": "A BAO measurement at one effective redshift discards information about how the acoustic scale changes across the bin. Zhao recovers part of that information by weighting galaxy pairs by redshift and tracking the shift of the BAO peak. This yields separate slopes for the transverse and radial distances without choosing a parametric expansion history. The method was tested on light-cone mocks.\n\nAll ten slopes measured in DESI DR1 agree with the Planck ΛCDM prediction. The ratio of the transverse distance derivative to the Hubble distance is 1.17 ± 0.13, consistent with the flat-space value of one. With broad priors, adding the slopes raises the inverse area of the BAO-only 95% w₀–wₐ contour by 50%, equivalent to shrinking the area by one third.",
-      "note": "Check how the analysis models the covariance of distances and slopes measured from the same pairs. A similar redshift weight could test the effective-redshift approximation for velocity multipoles."
+      "summary": "把一个红移箱压缩到单一有效红移，会丢掉多少距离演化信息？Zhao 在常规星系对计数之外加入红移一阶矩，追踪 BAO 峰在箱内的移动。这样就能分别测量横向和径向距离随红移的变化率，无需先指定宇宙膨胀史的参数形式。作者用光锥模拟检验了这一估计量。\n\nDESI DR1 测得的 10 个斜率均与 Planck ΛCDM 相容。横向共动距离的红移导数与哈勃距离之比为 1.17 ± 0.13，与平直宇宙预期的 1 相容。在宽先验下，加入斜率后，仅用 BAO 得到的 w₀–wₐ 95% 置信区域面积的倒数增加了 50%，也就是面积缩小约三分之一。",
+      "note": "Check how the analysis models the covariance of distances and slopes measured from the same pairs. A similar redshift weight could test the effective-redshift approximation for velocity multipoles.",
+      "digest": "A BAO measurement at one effective redshift discards information about how the acoustic scale changes across the bin. Zhao recovers part of that information by weighting galaxy pairs by redshift and tracking the shift of the BAO peak. This yields separate slopes for the transverse and radial distances without choosing a parametric expansion history. The method was tested on light-cone mocks.\n\nAll ten slopes measured in DESI DR1 agree with the Planck ΛCDM prediction. The ratio of the transverse distance derivative to the Hubble distance is 1.17 ± 0.13, consistent with the flat-space value of one. With broad priors, adding the slopes raises the inverse area of the BAO-only 95% w₀–wₐ contour by 50%, equivalent to shrinking the area by one third."
     },
     {
       "id": "2612.40305",
@@ -133,57 +145,64 @@ const archive={
       "cross": false,
       "score": 99,
       "topic": "kSZ / Velocities",
-      "summary": "Li and Zheng forecast how much the kinetic Sunyaev–Zel’dovich effect (kSZ) adds to galaxy clustering when both surveys cover the same volume. They model redshift-space clustering and the galaxy–kSZ cross-spectrum, comparing standard BAO and growth measurements with ShapeFit and full modeling. For DESI paired with CMB-S4, they forecast up to a 20% improvement in constraints on dynamical dark energy parameters.\n\nTwo effects drive the gain. The tracers share some of the same cosmic fluctuations, and nonlinear scale dependence helps separate the growth rate from the electron optical depth that weights the velocity signal. The benefit shrinks with less sky overlap or noisier CMB maps. The authors flag galaxy bias and nonlinear velocities as modeling uncertainties that still need tests on realistic mocks.",
-      "note": "To isolate the source of the gain, compare forecasts with and without the cross-covariance, then vary the optical-depth prior. Distance-based velocity measurements have a different calibration uncertainty."
+      "summary": "星系聚类和 kSZ 都能探测速度场，联合分析究竟能多测到多少信息？Li 和 Zheng 用非线性模型描述红移空间星系聚类及星系与 kSZ 的交叉功率谱，比较了常规 BAO＋RSD、ShapeFit 和全形状拟合。Fisher 预报显示，在 DESI 与 CMB-S4 的组合中，加入 kSZ 可使动态暗能量参数的约束最多改善约 20%。\n\n增益有两个来源。两种示踪体观测同一片体积，能部分抵消宇宙方差。密度场与速度场的非线性演化又引入不同的尺度依赖，有助于打破电子光学深度与增长率的简并。增益随天区重叠率、星系数密度和 CMB 噪声而变，简化的星系偏置和非线性速度模型仍需用逼真的模拟检验。",
+      "note": "To isolate the source of the gain, compare forecasts with and without the cross-covariance, then vary the optical-depth prior. Distance-based velocity measurements have a different calibration uncertainty.",
+      "digest": "Li and Zheng forecast how much the kinetic Sunyaev–Zel’dovich effect (kSZ) adds to galaxy clustering when both surveys cover the same volume. They model redshift-space clustering and the galaxy–kSZ cross-spectrum, comparing standard BAO and growth measurements with ShapeFit and full modeling. For DESI paired with CMB-S4, they forecast up to a 20% improvement in constraints on dynamical dark energy parameters.\n\nTwo effects drive the gain. The tracers share some of the same cosmic fluctuations, and nonlinear scale dependence helps separate the growth rate from the electron optical depth that weights the velocity signal. The benefit shrinks with less sky overlap or noisier CMB maps. The authors flag galaxy bias and nonlinear velocities as modeling uncertainties that still need tests on realistic mocks."
     },
     {
       "id": "2612.41389",
       "title": "Analytic Full-Shape Primordial Bispectrum from Fermion Loop at Finite Chemical Potential",
       "authors": "Jingtao You, Linghao Song, Hong-Jian He, Xingang Chen, Yi Wang",
-      "cross": true
+      "cross": true,
+      "summary": "作者在大化学势和小质量极限下解析计算费米子圈图产生的原初双谱，发现完整三角形构型中有三个方向的振荡信号，挤压极限只保留了其中部分信息。"
     },
     {
       "id": "2612.41196",
       "title": "Exothermic Scalar Dark Matter from $A_4\\times U(1)_D$ Symmetry Breaking",
       "authors": "An Liu, Hong-Hao Zhang",
-      "cross": true
+      "cross": true,
+      "summary": "为解释 LUX-ZEPLIN 的一个 248 keV 核反冲候选事件，作者研究放能型标量暗物质模型。在给定接受率和参数扫描范围内，目标能窗的最大预期事例数约为 0.8。"
     },
     {
       "id": "2612.40178",
       "title": "On the Observability of a Covariant Natural UV Cutoff in Primordial Power Spectra",
       "authors": "Robin Y. Wen, Aidan Chatwin-Davies, Achim Kempf",
-      "cross": true
+      "cross": true,
+      "summary": "作者研究协变紫外截断能否在原初功率谱中留下可观测痕迹，分析了即使截断尺度接近哈勃尺度，部分观测量仍不敏感的原因。"
     },
     {
       "id": "2612.39898",
       "title": "The Core-Cusp Problem and the Cascading Dark Matter Tower",
       "authors": "David Fulcher, Georges Obied, Cumrun Vafa, David H. Wu, Oliver Zier",
-      "cross": true
+      "cross": true,
+      "summary": "作者用级联暗物质衰变带来的反冲解释暗晕中心的核心与尖峰问题，推断今天的反冲速度约为 55 ± 5 km/s，并给出对额外维半径的模型预言。"
     },
     {
       "id": "2612.39803",
       "title": "Little Red Dots Reside in Low-Mass Dark-Matter Halos",
       "authors": "Fangzhou Jiang, Zixiang Jia, Luis C. Ho, Zihao Wang",
-      "cross": true
+      "cross": true,
+      "summary": "作者以小红点的紧致尺寸和估计恒星质量推断宿主暗晕质量，结合并合树发现其今天的后代可能位于银河系质量或更低质量的暗晕中。"
     },
     {
       "id": "2612.37786",
       "title": "(Multi-)Field Inflation and Reheating in Unimodular Quadratic Gravity",
       "authors": "Alberto Salvio",
-      "cross": true
+      "cross": true,
+      "summary": "在幺模二次引力模型中，标量引力自由度能协助暴胀场完成再加热。作者用主要沿赝南部–戈德斯通玻色子方向演化的模型展示了这一机制。"
     },
     {
       "id": "2612.35615",
       "title": "Peccei-Quinn Supercooled Phase transitions, Gravity and Radiative Symmetry Breaking",
       "authors": "Hamdan Ahmad, Filippo Cutrona, Alberto Salvio",
-      "cross": true
+      "cross": true,
+      "summary": "作者计算过冷 Peccei–Quinn 一级相变的成核、持续时间和引力波信号，发现所研究的引力软化机制在观测关注的参数范围内不会削弱引力波振幅。"
     }
   ]
 };
-
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const norm=s=>String(s).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+const norm=s=>String(s).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const tokens=s=>s.split(',').map(norm).filter(Boolean);
 function get(key,fallback){try{return JSON.parse(localStorage.getItem('cosmobrief.'+key))??fallback}catch{return fallback}}
 function put(key,value){try{localStorage.setItem('cosmobrief.'+key,JSON.stringify(value))}catch{$('caption').textContent='Browser storage unavailable. Changes last for this visit.'}}
@@ -196,13 +215,87 @@ function papers(d){
  const boost=tokens(prefs[0]),mute=tokens(prefs[1]);
  return archive[d].map(p=>{
   const topic=p.topic||'';
-  const text=norm([p.id,p.authors,p.title,topic,p.summary||'',p.note||''].join(' '));
+  const text=norm([p.id,p.authors,p.title,topic,p.summary||'',p.note||'',p.digest||''].join(' '));
   let score=p.score??0;
   if(boost.some(t=>text.includes(t)))score+=300;
   if(mute.some(t=>text.includes(t)))score=-1;
   return {...p,score,text,topic,date:d}
  }).sort((a,b)=>b.score-a.score);
 }
+
+const abstracts=new Map(), fetching=new Map(), expanded=new Set();
+function cacheKey(id){return 'cosmobrief.abstract.'+id}
+function cached(id){
+ if(abstracts.has(id))return abstracts.get(id);
+ try{
+  const x=JSON.parse(localStorage.getItem(cacheKey(id)));
+  if(x&&x.id===id&&typeof x.text==='string'&&Date.now()-x.time<7*86400000){
+   abstracts.set(id,x);return x;
+  }
+ }catch{}
+}
+function parseDOI(id,record){
+ const doi=('10.48550/arXiv.'+id).toLowerCase();
+ const attr=record?.data?.attributes;
+ if(String(attr?.doi||record?.data?.id).toLowerCase()!==doi)return null;
+ const desc=attr.descriptions?.find(x=>x.descriptionType==='Abstract'&&typeof x.description==='string');
+ return desc?.description?.trim()||null;
+}
+function parseAtom(id,xml){
+ const doc=new DOMParser().parseFromString(xml,'application/xml');
+ for(const entry of doc.getElementsByTagNameNS('*','entry')){
+  const value=k=>entry.getElementsByTagNameNS('*',k)[0]?.textContent?.trim();
+  if(value('id')?.match(/^https?:\/\/arxiv\.org\/abs\/(\d{4}\.\d{4,5})(?:v\d+)?$/)?.[1]===id)
+   return value('summary')?.replace(/\s+/g,' ');
+ }
+ return null;
+}
+let nextQuery=0;
+async function requestAbstract(id){
+ if(!/^\d{4}\.\d{4,5}$/.test(id))return null;
+ const options=()=>({credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(5500)});
+ try {
+  const r=await fetch('https://api.datacite.org/dois/10.48550/arxiv.'+id,options());
+  if(r.ok){
+   const text=parseDOI(id,await r.json());
+   if(text)return {text,source:'DataCite'};
+  }
+ }catch{}
+ try {
+  const delay=Math.max(0,nextQuery-Date.now());
+  nextQuery=Date.now()+delay+3100;
+  if(delay)await new Promise(resolve=>setTimeout(resolve,delay));
+  const r=await fetch('https://export.arxiv.org/api/query?id_list='+id,options());
+  if(r.ok){
+   const text=parseAtom(id,await r.text());
+   if(text)return {text,source:'arXiv'};
+  }
+ }catch{}
+ return null;
+}
+function abstractPanel(p){
+ const {id}=p,x=cached(id);
+ const link='<a href="https://arxiv.org/abs/'+id+'" target="_blank" rel="noopener">View on arXiv</a>';
+ if(x)return '<p class="original">'+esc(x.text)+'</p><div class="small">Authors’ abstract via '+esc(x.source)+' · '+link+'</div>';
+ if(abstracts.has(id)){
+  return '<div class="small">Abstract unavailable here. '+link+' · <button data-action="retry">Retry</button></div>'+
+    (p.digest?'<div class="small fallback">English digest · written by CosmoBrief</div><p class="original">'+esc(p.digest)+'</p>':'');
+ }
+ if(!fetching.has(id)){
+  const run=requestAbstract(id).then(result=>{
+   const item=result?{...result,id,time:Date.now()}:null;
+   if(item){try{localStorage.setItem(cacheKey(id),JSON.stringify(item))}catch{}}
+   abstracts.set(id,item);
+  }).finally(()=>{
+   fetching.delete(id);
+   const box=$('abstract-'+id);
+   if(box&&expanded.has(id))box.innerHTML=abstractPanel(p);
+  });
+  fetching.set(id,run);
+ }
+ return '<div class="small">Loading abstract… · '+link+'</div>';
+}
+
 function article(p){
  const {id,title,authors,topic,date,summary,question}=p,opened=openIds.has(id);
  const marked=!!saved[id],done=!!read[id],detail=p.note||question,description=summary;
@@ -212,7 +305,9 @@ function article(p){
  let byline=authors.length>98&&!opened&&(detail||authors.includes(','))?authors.split(',').slice(0,2).join(', ')+' et al.':authors;
  return '<article data-id="'+id+'" class="'+(done?'read':'')+'"><div class="topic"><span>'+esc(topic||(p.cross?'Cross-list':'astro-ph.CO'))+'</span><button class="bookmark" aria-label="'+(marked?'Unsave ':'Save ')+id+'" title="'+(marked?'Unsave':'Save')+'" aria-pressed="'+marked+'" data-action="save">'+bookmark+'</button></div>'+
  '<h2><a href="'+url+'" target="_blank" rel="noopener">'+esc(title)+'</a></h2><div class="meta">'+esc(byline)+' &nbsp;·&nbsp; '+(view==='saved'||$('find').value?fmt(date)+' &nbsp;·&nbsp; ':'')+id+'</div>'+
- (description?'<p class="desc">'+(p.excerpt?'<span class="small">Abstract excerpt &nbsp; </span>':'')+(shortened?paragraphs.slice(0,1):paragraphs).map(esc).join('</p><p class="desc">')+'</p>':'')+
+ (description?'<div class="summary" lang="zh-Hans"><p class="desc">'+(p.excerpt?'<span class="small">Abstract excerpt &nbsp; </span>':'')+(shortened?paragraphs.slice(0,1):paragraphs).map(esc).join('</p><p class="desc">')+'</p></div>':'')+
+ '<div class="abstract"><button data-action="abstract" aria-expanded="'+expanded.has(id)+'" aria-controls="abstract-'+id+'">English abstract'+chevron+'</button>'+
+ '<div class="abstract-body" lang="en" id="abstract-'+id+'" aria-live="polite"'+(expanded.has(id)?'>'+abstractPanel(p):' hidden>')+'</div></div>'+
  (opened&&detail?'<div class="detail" id="note-'+id+'"><strong>Reading note</strong><p>'+esc(detail)+'</p>'+'</div>':'')+
  '<div class="links">'+((detail||paragraphs.length>1)?'<button data-action="more" class="more" aria-expanded="'+opened+'">'+(opened?'Show less':shortened?'Full summary':p.note?'Reading note':'Reading question')+chevron+'</button>':'')+
  '<a href="'+url+'" target="_blank" rel="noopener">arXiv</a><a href="https://arxiv.org/pdf/'+id+'" target="_blank" rel="noopener">PDF</a>'+
@@ -230,7 +325,7 @@ function render(){
  document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',!q&&b.dataset.view===view));
  $('feed').innerHTML=list.map(article).join('')||'<p class="empty">'+(q?'No matches.':$('filter').checked?'No unread papers here.':view==='saved'?'Use the bookmark beside a paper to save it here.':'No close matches in this issue.')+' <button data-action="clear">Show all papers</button></p>';
 }
-function go(next,d=day){view=next;day=d;$('find').value='';$('find').hidden=true;$('filter').checked=false;openIds.clear();render()}
+function go(next,d=day){expanded.clear();view=next;day=d;$('find').value='';$('find').hidden=true;$('filter').checked=false;openIds.clear();render()}
 $('issue').innerHTML=days.map(d=>'<option value="'+d+'">'+fmt(d)+'</option>').join('');
 $('issue').onchange=e=>go(view,e.target.value);
 $('home').onclick=e=>{e.preventDefault();go('picks',days[0])};
@@ -242,6 +337,15 @@ $('feed').onclick=e=>{
  const b=e.target.closest('[data-action]');if(!b)return;
  const a=b.dataset.action;if(a==='clear')return go('all');
  const el=b.closest('article'),id=el.dataset.id,p=rows.find(p=>p.id===id);
+ if(a==='abstract'||a==='retry'){
+  if(a==='retry')abstracts.delete(id);
+  else if(expanded.has(id))expanded.delete(id);else expanded.add(id);
+  const box=$('abstract-'+id);
+  box.hidden=!expanded.has(id);
+  el.querySelector('[data-action="abstract"]').setAttribute('aria-expanded',expanded.has(id));
+  box.innerHTML=box.hidden?'':abstractPanel(p);
+  return;
+ }
  if(a==='more'){openIds.has(id)?openIds.delete(id):openIds.add(id);el.outerHTML=article(p);return}
  if(a==='read'){if(read[id])delete read[id];else read[id]=true;put('read',read)}
  if(a==='save'){if(saved[id])delete saved[id];else saved[id]={...p,at:Date.now()};put('saved',saved)}
@@ -265,7 +369,7 @@ async function sync(){
    if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||!Array.isArray(rows)||!rows.length||
      rows.some(p=>!/^\d{4}\.\d{4,5}$/.test(p.id)||typeof p.title!=='string'||typeof p.authors!=='string'))throw Error();
   }
-  const onLatest=day===days[0]&&view==='picks'&&!$('find').value&&!openIds.size&&window.scrollY<120;
+  const onLatest=day===days[0]&&view==='picks'&&!$('find').value&&!openIds.size&&!expanded.size&&window.scrollY<120;
   Object.assign(archive,issues);
   days=Object.keys(archive).sort().reverse();
   if(onLatest)day=days[0];
