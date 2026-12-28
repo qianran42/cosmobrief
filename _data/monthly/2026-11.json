@@ -1,0 +1,107 @@
+{
+  "month": "2026-11",
+  "theme": "Can cross-correlations carry local PNG?",
+  "overview": "从一个具体选择开始：如果完全舍弃最大尺度的 galaxy auto-spectrum，还能测到多小的 fNL？前两篇给出两条路线，一条借助 kSZ 和 CMB lensing，另一条尽量保留受污染的 modes。接着对照 SPT-3G 实测与 DESI velocity reconstruction，检查 forecast 依赖的响应和噪声假设。",
+  "papers": [
+    {
+      "id": "2611.35239",
+      "title": "Constraining Local Primordial Non-Gaussianity with Cross Correlations Alone",
+      "authors": "Guanming Liang et al.",
+      "cross": false,
+      "topic": "Local PNG · Cross-correlations",
+      "summary": "舍弃大尺度 galaxy auto-spectrum，只用与 kSZ velocity 和 CMB lensing 的 cross-correlations，在较低 kSZ amplitude 假设下，LSST 和 SPHEREx 配合 SO-like survey 仍分别预期达到 σ(fNL) ≈ 1.35 和 1.15。",
+      "question": "如果外部 tracers 与 galaxy map 共享部分 foregrounds，哪一项 cross-spectrum 最容易产生偏差？",
+      "affiliation": "DAMTP, University of Cambridge"
+    },
+    {
+      "id": "2611.26864",
+      "title": "Information-Criterion-Driven, Non-linear Deprojection of Angular Imaging Systematics for the SPHEREx Galaxy Clustering Sample",
+      "authors": "James R. Cheshire, Sean T. Bruton, Charuhas W. Shiveshwarkar",
+      "cross": false,
+      "topic": "Imaging systematics",
+      "summary": "针对 SPHEREx，作者在注入不同污染的 lognormal mocks 上测试 polynomial 和 spline regression。先用 information criteria 限制 template 数量，再分两步拟合，并用两套选择结果的一致性检查稳定性。",
+      "question": "如果污染恰好和真实长波 modes 相关，怎样区分 template selection 成功与 cosmological signal loss？",
+      "affiliation": null
+    },
+    {
+      "id": "2611.21721",
+      "title": "Velocity Reconstruction from kSZ with SPT-3G and DESI-LS",
+      "authors": "Selim C. Hotinli et al.",
+      "cross": false,
+      "topic": "kSZ · Velocity reconstruction",
+      "summary": "SPT-3G D1 联合 DESI Legacy Imaging Surveys 的 LRG，测得 galaxy–velocity correlation 和 velocity power spectrum 的 S/N 分别为 11.2 和 8.1。仅用重建速度得到 fNL = −38 ± 61。",
+      "question": "三种频率的 dipole 和 monopole 各自能怎样检验 tSZ 与 CIB 污染？",
+      "affiliation": "Perimeter Institute for Theoretical Physics"
+    },
+    {
+      "id": "2611.26488",
+      "title": "Constraints and biases: impact of light-cone effects on power spectrum and bispectrum forecasts",
+      "authors": "Chris Addis, Chris Clarkson, Dionysios Karagiannis",
+      "cross": false,
+      "topic": "Light-cone effects · PNG",
+      "summary": "联合 power spectrum 和 bispectrum 的 forecast 显示，漏掉 light-cone effects 会让 Euclid-like 样本的 local fNL 偏约 2σ，主要来自 lensing。加入 odd multipoles 能缓解与 evolution、magnification biases 的简并。",
+      "question": "没有外部 priors 时，哪组 odd multipoles 最能补回边缘化损失的信息？",
+      "affiliation": "Queen Mary University of London"
+    },
+    {
+      "id": "2611.04830",
+      "title": "Reconstructing the Large-Scale Velocity Field from DESI DR1 with Bayesian Inference",
+      "authors": "Raeed Mundow, Adi Nusser",
+      "cross": false,
+      "topic": "DESI BGS · Velocities",
+      "summary": "在 DESI DR1 BGS 中，距边界约 50 h⁻¹ Mpc 以外的内部区域，linear theory 与 Zel’dovich reconstruction 给出相近的大尺度速度结构。两者都求了 MAP，只有 linear model 对 posterior 采样。",
+      "question": "若按离边界的距离分组，与 Cosmicflows-4 的一致性会如何变化？",
+      "affiliation": "Technion – Israel Institute of Technology"
+    },
+    {
+      "id": "2611.08589",
+      "title": "Anisotropic three-point statistics of the peculiar velocity and galaxy density fields: modelling in Fourier and configuration space",
+      "authors": "M. Guidi et al.",
+      "cross": false,
+      "topic": "Velocity bispectrum",
+      "summary": "作者给出一个 radial velocity 与两个 galaxy densities 的 tree-level 三点模型。信号主要随triangle orientation呈 dipole 变化，较弱的 multipoles 对 growth 和 galaxy bias 有不同响应。",
+      "question": "从连续 velocity field 改成 catalog 实际测得的 density-weighted statistic 时要补哪些项？",
+      "affiliation": "University of Bologna"
+    },
+    {
+      "id": "2611.09362",
+      "title": "Primordial non-Gaussianity as a large-scale cosmic-web bias",
+      "authors": "Kilian Peraza Vera, Francisco-Shu Kitaura, Francesco Sinigaglia",
+      "cross": false,
+      "topic": "PNG · Cosmic web",
+      "summary": "作者用一个 Hessian 的特征值划分四类大尺度环境。在 AbacusPNG simulations 中，给各类环境分配权重能复现 tracer bias 的 k⁻² 增长，也能给原本不含 PNG 的 halo catalogs 加入类似信号。",
+      "question": "匹配 power spectrum 后，环境占据率还保留多少独立的 fNL 信息？",
+      "affiliation": null
+    },
+    {
+      "id": "2611.26822",
+      "title": "Kinetic Sunyaev Zel'dovich Velocity Reconstruction Using Vision Transformers",
+      "authors": "Sophie Coulombe, Matthew C. Johnson",
+      "cross": false,
+      "topic": "kSZ · Quadratic estimators",
+      "summary": "Vision Transformer 在现有测试中比 quadratic estimator 更准确地重建 kSZ velocities。但只有一个 simulation realization，尚无法排除 overfitting。",
+      "question": "怎样设计使用独立初始 phases 的测试，分辨网络学到的是非 Gaussian 信息还是特定天空？",
+      "affiliation": "Perimeter Institute for Theoretical Physics"
+    },
+    {
+      "id": "2611.14456",
+      "title": "Connecting field-level and n-point function measurements of galaxy bias",
+      "authors": "Hsiang-Ming Huang, Henrique Rubira, Fabian Schmidt",
+      "cross": false,
+      "topic": "Galaxy bias · RG",
+      "summary": "作者用 RG 把不同 cutoff 下的 field-level bias measurements 联系起来。在 perturbative mocks 中，取 Λ → 0 后，一阶与二阶 bias 和 tree-level n-point measurements 一致。",
+      "question": "把这些测量转成 EFT priors 前，如何传播有限 cutoff 下的误差和参数相关性？",
+      "affiliation": "LMU Munich"
+    },
+    {
+      "id": "2611.17299",
+      "title": "Simulation-Based Priors and BAO Shifts from the Lyman-$α$ Forest at the Field Level",
+      "authors": "Divij Sharma, Roger de Belsunce, Mikhail M. Ivanov",
+      "cross": false,
+      "topic": "EFT priors · BAO",
+      "summary": "用 CAMELS 与 Sherwood 验证的 cubic EFT 模型，在不同 redshift 下能把 Lyα flux power spectrum 预测到约 5% 精度，适用到 k ≈ 1–1.5 h Mpc⁻¹。由此估计的径向和横向 BAO shifts 都小于 1%。",
+      "question": "把 simulation-based priors 迁移到 DESI 时，哪些随 redshift 和 cosmology 变化的相关性需要保留？",
+      "affiliation": "MIT"
+    }
+  ]
+}

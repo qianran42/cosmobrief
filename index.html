@@ -44,6 +44,17 @@ dialog{color:inherit;background:var(--bg);border:1px solid var(--line);padding:2
 .scale{margin:0 0 10px}.scale summary{width:fit-content;color:var(--accent);gap:6px}
 .scale summary::before{content:'+'}.scale[open] summary::before{content:'−'}.scale p{max-width:72ch;margin:4px 0}
 @media(max-width:500px){.ratings{font-size:.78rem;column-gap:12px}.ratings b{margin-left:2px}.affiliation{font-size:.8rem}}
+#day.monthly svg{display:none}
+.months{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;margin:18px 0}
+.months a{text-align:center;font-size:.875rem;border-radius:5px;padding:6px 0;color:var(--muted)}
+.months a:hover,.months [aria-current]{color:var(--accent);background:var(--bg2)}
+.months [aria-current]{font-weight:650;box-shadow:inset 0 -2px var(--accent)}
+.lead{padding:4px 0 20px;border-bottom:1px solid var(--line)}
+.lead h2{font-size:1.35rem}.lead p{font-size:.95rem;line-height:1.8;color:var(--text)}
+.focus{font-size:.91rem;line-height:1.65;margin-top:11px;color:var(--text);border-left:2px solid var(--line);padding-left:12px}
+.focus strong{font-size:.84rem;color:var(--accent);margin-right:.4em}
+@media(max-width:550px){.months{grid-template-columns:repeat(3,1fr);margin:12px 0}.tabs{gap:13px}nav{gap:6px;flex-wrap:wrap}.tabs button{white-space:nowrap}#unread{font-size:.79rem;gap:4px}}
+@media(max-width:380px){#unread{margin:0 0 7px auto}.tabs{width:100%;justify-content:space-between}}
 </style>
 </head>
 <body>
@@ -60,7 +71,8 @@ dialog{color:inherit;background:var(--bg);border:1px solid var(--line);padding:2
 <p class="small" hidden id="error">Could not refresh. Showing the last available issue. <a href="https://arxiv.org/list/astro-ph.CO/new">Check arXiv</a></p>
 <div id="day"><h1 id="title">December 25, 2026</h1><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg><select id="issue" aria-label="Choose one of the latest five issues"></select></div>
 <p id="caption" aria-live="polite">Daily arXiv · astro-ph.CO</p>
-<nav aria-label="Reading lists"><div class="tabs"><button data-view="picks" aria-pressed="true">Picks</button><button data-view="all">All papers</button><button data-view="saved">Saved</button></div><label id="unread"><input type="checkbox" id="filter">Unread</label></nav>
+<nav aria-label="Reading lists"><div class="tabs"><button data-view="picks" aria-pressed="true">Picks</button><button data-view="all">All papers</button><button data-view="monthly" aria-pressed="false">Monthly</button><button data-view="saved">Saved</button></div><label id="unread"><input type="checkbox" id="filter">Unread</label></nav>
+<div id="guide" hidden></div>
 <section id="feed"><article><div class="topic">kSZ / Velocities</div><h2><a href="https://arxiv.org/abs/2612.40305">Multi-Tracer Analysis of Galaxy Clustering and the Kinetic Sunyaev-Zel'dovich Effect for Future Cosmological Surveys</a></h2><div class="meta">Zhuoyang Li, Yi Zheng</div><div class="meta affiliation">First author affiliation · Tsinghua University</div><div class="ratings" role="group" aria-label="Editorial ratings out of five"><span>Relevance <b>5/5</b></span><span>Quality <b>3/5</b></span><span>Field impact <b>4/5</b></span><span class="reviewed">Full text reviewed</span></div><p class="assessment" lang="en"><strong>Critical assessment</strong> Using the same galaxies isolates the benefit of adding kSZ, but the nonlinear model predicts negative kSZ auto-power at high k, forcing the forecast to use linear theory for that spectrum. <a href="https://arxiv.org/pdf/2612.40305v1#page=9" target="_blank" rel="noopener" title="See evidence in the reviewed PDF">v1 · p. 9</a></p><div lang="zh-Hans" class="summary"><p class="desc">Galaxy clustering 和 kSZ 都能探测 velocity field。把两者联合起来，能额外提取多少信息？Li 和 Zheng 用 nonlinear model 描述 redshift-space galaxy clustering 和 galaxy–kSZ cross-power spectrum，比较了标准 BAO + RSD、ShapeFit 和 full-shape analysis。Fisher forecast 显示，DESI 联合 CMB-S4 后，对 dynamical dark energy parameters 的约束最多可改善约 20%。</p><p class="desc">增益有两个来源。两个 tracers 覆盖同一片 survey volume，可以部分抵消 cosmic variance。另一方面，density field 和 velocity field 的非线性演化带来不同的 scale dependence，有助于打破 optical depth 与 growth rate 之间的 degeneracy。增益取决于 sky overlap、galaxy number density 和 CMB noise。作者对 galaxy bias 和 nonlinear velocities 做了简化，仍需用 realistic mocks 检验。</p></div><a href="https://arxiv.org/abs/2612.40305">English abstract on arXiv</a><details><summary>Reading note</summary>To isolate the source of the gain, compare forecasts with and without the cross-covariance, then vary the optical-depth prior. Distance-based velocity measurements have a different calibration uncertainty.</details><a href="https://arxiv.org/pdf/2612.40305">PDF</a></article>
 <article><div class="topic">DESI / BAO</div><h2><a href="https://arxiv.org/abs/2612.40422">Measuring the redshift derivatives of cosmic distances using baryon acoustic oscillations</a></h2><div class="meta">Gong-Bo Zhao</div><div class="meta affiliation">First author affiliation · CASSACA, National Astronomical Observatories, CAS</div><div class="ratings" role="group" aria-label="Editorial ratings out of five"><span>Relevance <b>5/5</b></span><span>Quality <b>4/5</b></span><span>Field impact <b>4/5</b></span><span class="reviewed">Full text reviewed</span></div><p class="assessment" lang="en"><strong>Critical assessment</strong> Adding BAO slopes increased the inverse contour area by 50% in DESI DR1, but only 6% of simulations achieved that gain, making the 17% median a better benchmark for forecasts. <a href="https://arxiv.org/pdf/2612.40422v1#page=19" target="_blank" rel="noopener" title="See evidence in the reviewed PDF">v1 · p. 19</a></p><div lang="zh-Hans" class="summary"><p class="desc">用一个 effective redshift 代表整个 redshift bin，会丢掉多少距离随 redshift 演化的信息？Zhao 在常规 galaxy pair counts 之外，还计算了 pair counts 的 first redshift moment，借此追踪 BAO peak 在 bin 内的移动。这样就能分别估计 transverse distance 和 radial distance 对 redshift 的导数，无需预先指定 expansion history 的参数形式。作者用 light-cone mocks 检验了这个 estimator。</p><p class="desc">DESI DR1 测得的 10 个 distance slopes 均与 Planck ΛCDM 相容。横向 comoving distance 对 redshift 的导数与 Hubble distance 之比 D_M′/D_H 为 1.17 ± 0.13，与 spatial flatness 预期的 1 相容。采用宽松的 priors 时，加入这些 slopes 后，BAO-only 的 w₀–wₐ 95% contour 面积的倒数增加了 50%，相当于面积缩小约三分之一。</p></div><a href="https://arxiv.org/abs/2612.40422">English abstract on arXiv</a><details><summary>Reading note</summary>Check how the analysis models the covariance of distances and slopes measured from the same pairs. A similar redshift weight could test the effective-redshift approximation for velocity multipoles.</details><a href="https://arxiv.org/pdf/2612.40422">PDF</a></article>
 <article><div class="topic">Lensing / Reconstruction</div><h2><a href="https://arxiv.org/abs/2612.40901">Analytic Matter Power Spectrum Inference</a></h2><div class="meta">Shiming Gu, Ziang Yan, Ludovic van Waerbeke</div><div class="meta affiliation">First author affiliation · Tsung-Dao Lee Institute, Shanghai Jiao Tong University</div><div class="ratings" role="group" aria-label="Editorial ratings out of five"><span>Relevance <b>4/5</b></span><span>Quality <b>4/5</b></span><span>Field impact <b>4/5</b></span><span class="reviewed">Full text reviewed</span></div><p class="assessment" lang="en"><strong>Critical assessment</strong> Smooth spectra pass the noiseless recovery test, but regularization keeps only 52% of a localized perturbation in its original band at k = 1 Mpc⁻¹, limiting sensitivity to sharp features. <a href="https://arxiv.org/pdf/2612.40901v1#page=10" target="_blank" rel="noopener" title="See evidence in the reviewed PDF">v1 · p. 10</a></p><div lang="zh-Hans" class="summary"><p class="desc">Cosmic shear 沿 line of sight 叠加了不同距离处的 matter fluctuations。如何把观测到的差异定位到具体的物理尺度？Gu 等人从 tomographic cosmic shear 反演三维 matter power spectrum。固定 projection geometry、growth history 和 covariance 后，Gaussian log-likelihood 是 band powers 的二次函数，加上 regularization 就能直接求解。</p><p class="desc">构建好 projection operator 后，每次 reconstruction 连同 covariance propagation 都不到一秒。在 noiseless tests 中，0.04 &lt; k &lt; 1.7 Mpc⁻¹ 范围内的 fractional residuals 低于 2.5%。但在 KiDS-Legacy 数据里，大尺度功率对 covariance 的选取很敏感。在已验证的范围内，两种 reconstruction 都没有发现相对于 dark-matter-only 基准的 power suppression 随 k 持续增强。</p></div><a href="https://arxiv.org/abs/2612.40901">English abstract on arXiv</a><details><summary>Reading note</summary>The speed makes this a useful sensitivity test. Vary the covariance and regularization independently before extrapolating the method to the much longer wavelengths used for local PNG.</details><a href="https://arxiv.org/pdf/2612.40901">PDF</a></article>
@@ -915,6 +927,7 @@ function abstractPanel(p){
 function publicationInfo(p){
  const institution=p.affiliation?esc(p.affiliation):'Not verified';
  const details='<div class="meta affiliation">First author affiliation · '+institution+'</div>';
+ if(p.month)return details;
  const full=reviewed(p);
  if(p.archived&&view==='picks'&&!$('find').value)return details+'<div class="small">Archived selection · No full review recorded</div>';
  if(!full&&!legacy(p)&&(p.reviewLevel!=='screened'||p.score!=null))
@@ -930,17 +943,78 @@ function publicationInfo(p){
   ' <a href="https://arxiv.org/pdf/'+esc(p.id)+p.reviewVersion+'#page='+p.reviewPage+'" target="_blank" rel="noopener" title="See evidence in the reviewed PDF">'+p.reviewVersion+' · p. '+p.reviewPage+'</a></p>':'';
  return details+'<div class="ratings" role="group" aria-label="Editorial ratings out of five">'+scores.join('')+label+'</div>'+assessment;
 }
+// Monthly is a separate, unscored reading guide. Bookmarks and read state use the arXiv ID.
+let guides={},months=[],month='',monthlyError=false,dailyError=false;
+const monthName=(key,short=false)=>new Date(key+'-01T12:00:00Z').toLocaleDateString('en-US',{month:short?'short':'long',year:short?'2-digit':'numeric',timeZone:'UTC'});
+const monthlyRoute=()=>/^#monthly(?:\/(\d{4}-\d{2}))?$/.exec(location.hash);
+function guidePapers(key){
+ return (guides[key]?.papers||[]).map((p,i)=>({...p,month:key,position:i+1,
+  text:norm([p.id,p.title,p.authors,p.affiliation,p.topic,p.summary,p.question,monthName(key)].join(' '))}));
+}
+function results(q){
+ const entries=new Map();
+ for(const p of [...Object.keys(archive).sort().reverse().flatMap(papers),...months.flatMap(guidePapers)]){
+  if(!entries.has(p.id)&&q.split(' ').every(w=>p.text.includes(w)))entries.set(p.id,p);
+ }
+ return [...entries.values()];
+}
+function restoreSaved(p){
+ if(p.month)return {...p,...guidePapers(p.month).find(item=>item.id===p.id)};
+ return withMetadata({...p,...archive[p.date]?.find(item=>item.id===p.id)});
+}
+function guideHeader(){
+ const guide=guides[month];
+ if(!guide)return '';
+ const buttons=months.map(k=>'<a href="#monthly/'+k+'" aria-label="'+monthName(k)+'"'+(month===k?' aria-current="date"':'')+'>'+monthName(k,true)+'</a>').join('');
+ return '<div class="months" role="navigation" aria-label="Monthly archive">'+buttons+'</div>'+
+  '<div class="lead"><h2>'+esc(guide.theme)+'</h2><p lang="zh-Hans">'+esc(guide.overview)+'</p></div>';
+}
+function validGuide(k,g){
+ return /^\d{4}-(0[1-9]|1[0-2])$/.test(k)&&g?.month===k&&
+  [g.theme,g.overview].every(v=>typeof v==='string'&&v.trim())&&Array.isArray(g.papers)&&
+  g.papers.length===10&&new Set(g.papers.map(p=>p.id)).size===10&&
+  g.papers.every(p=>/^\d{4}\.\d{4,5}$/.test(p.id)&&typeof p.cross==='boolean'&&
+   [p.title,p.authors,p.summary,p.question,p.topic].every(v=>typeof v==='string'&&v.trim()));
+}
+async function syncGuides(){
+ try{
+  const res=await fetch('./monthly.json',{cache:'no-cache',signal:AbortSignal.timeout(15000)});
+  if(!res.ok)throw Error();
+  const data=await res.json();
+  const keys=Object.keys(data).sort().reverse().slice(0,6);
+  if(!keys.length||!keys.every(k=>validGuide(k,data[k])))throw Error();
+  guides=data;months=keys;
+  const requested=monthlyRoute()?.[1];
+  month=months.includes(requested)?requested:months[0];
+  monthlyError=false;
+ }catch{monthlyError=true}
+ if(view==='monthly'||view==='saved'||$('find').value)render();
+}
+function routeGuide(){
+ const route=monthlyRoute();
+ if(!route){if(view==='monthly')go('picks');return}
+ month=months.includes(route[1])?route[1]:months[0]||'';
+ go('monthly');
+}
+window.addEventListener('hashchange',routeGuide);
+function displayTitle(title){
+ return esc(title.replace(/\$([^$]+)\$/g,(raw,math)=>({
+  'fσ_8':'fσ₈','f_{\\text{NL}}':'fNL','b_ϕ':'bϕ','b_φ':'bϕ',
+  '\\times':'×','H_0':'H₀','f_{\\rm NL}':'fNL','α':'α'
+ })[math]||raw));
+}
 function article(p){
  const {id,title,authors,topic,date,summary,question}=p,opened=openIds.has(id);
- const marked=!!saved[id],done=!!read[id],detail=p.note||question,description=summary;
+ const marked=!!saved[id],done=!!read[id],detail=p.month?null:p.note||question,description=summary;
  const paragraphs=description?description.split(/\n\s*\n/).filter(Boolean):[];
  const shortened=prefs[2]&&paragraphs.length>1&&!opened;
  const url='https://arxiv.org/abs/'+id;
  let byline=authors.length>98&&!opened&&(detail||authors.includes(','))?authors.split(',').slice(0,2).join(', ')+' et al.':authors;
- return '<article data-id="'+id+'" class="'+(done?'read':'')+'"><div class="topic"><span>'+esc(topic||(p.cross?'Cross-list':'astro-ph.CO'))+'</span><button class="bookmark" aria-label="'+(marked?'Unsave ':'Save ')+id+'" title="'+(marked?'Unsave':'Save')+'" aria-pressed="'+marked+'" data-action="save">'+bookmark+'</button></div>'+
- '<h2><a href="'+url+'" target="_blank" rel="noopener">'+esc(title)+'</a></h2><div class="meta">'+esc(byline)+' &nbsp;·&nbsp; '+(view==='saved'||$('find').value?fmt(date)+' &nbsp;·&nbsp; ':'')+id+'</div>'+
+ return '<article data-id="'+id+'" class="'+(done?'read':'')+'"><div class="topic"><span>'+(p.month?String(p.position).padStart(2,'0')+' &nbsp;·&nbsp; ':'')+esc(topic||(p.cross?'Cross-list':'astro-ph.CO'))+'</span><button class="bookmark" aria-label="'+(marked?'Unsave ':'Save ')+id+'" title="'+(marked?'Unsave':'Save')+'" aria-pressed="'+marked+'" data-action="save">'+bookmark+'</button></div>'+
+ '<h2><a href="'+url+'" target="_blank" rel="noopener">'+displayTitle(title)+'</a></h2><div class="meta">'+esc(byline)+' &nbsp;·&nbsp; '+(view==='saved'||$('find').value?(p.month?monthName(p.month):fmt(date))+' &nbsp;·&nbsp; ':'')+id+'</div>'+
  publicationInfo(p)+
  (description?'<div class="summary" lang="zh-Hans"><p class="desc">'+(p.excerpt?'<span class="small">Abstract excerpt &nbsp; </span>':'')+(shortened?paragraphs.slice(0,1):paragraphs).map(esc).join('</p><p class="desc">')+'</p></div>':'')+
+ (p.month?'<p class="focus" lang="zh-Hans"><strong lang="en">Reading question</strong> '+esc(p.question)+'</p>':'')+
  '<div class="abstract"><button data-action="abstract" aria-expanded="'+expanded.has(id)+'" aria-controls="abstract-'+id+'">English abstract'+chevron+'</button>'+
  '<div class="abstract-body" lang="en" id="abstract-'+id+'" aria-live="polite"'+(expanded.has(id)?'>'+abstractPanel(p):' hidden>')+'</div></div>'+
  (opened&&detail?'<div class="detail" id="note-'+id+'"><strong>Reading note</strong><p>'+esc(detail)+'</p>'+'</div>':'')+
@@ -953,16 +1027,26 @@ function render(){
  const picks=current.filter(p=>p.isPick&&!p.hidden).slice(0,5);
  const earlier=current.filter(p=>legacy(p)&&p.score>=20&&!p.hidden).map(p=>({...p,archived:true}));
  const showEarlier=!q&&view==='picks'&&!picks.length&&earlier.length>0;
- let list=q?Object.keys(archive).sort().reverse().flatMap(papers).filter(p=>q.split(' ').every(w=>p.text.includes(w))):
- view==='saved'?Object.values(saved).map(p=>withMetadata({...p,...archive[p.date]?.find(item=>item.id===p.id)})).sort((a,b)=>b.at-a.at):view==='all'?current:showEarlier?earlier:picks;
+ const monthly=view==='monthly'&&!q;
+ let list=q?results(q):monthly?guidePapers(month):
+ view==='saved'?Object.values(saved).map(restoreSaved).sort((a,b)=>b.at-a.at):view==='all'?current:showEarlier?earlier:picks;
  if($('filter').checked)list=list.filter(p=>!read[p.id]);
  rows=list;
- $('day').hidden=!!q||view==='saved';$('title').textContent=fmt(day);$('issue').value=day;
- $('caption').textContent=q?list.length+' results across '+Object.keys(archive).length+' issues':view==='saved'?list.length+' saved papers in this browser':showEarlier?'Archive · '+earlier.length+' earlier selections · Scores hidden pending full review':'astro-ph.CO  ·  '+picks.length+' fully reviewed '+(picks.length===1?'pick':'picks')+' from '+current.length+' papers';
+ $('error').hidden=monthly||!dailyError;
+ $('day').hidden=!!q||view==='saved';$('day').classList.toggle('monthly',monthly);$('issue').hidden=monthly;
+ $('title').textContent=monthly?(month?monthName(month):'Monthly'):fmt(day);$('issue').value=day;
+ $('caption').textContent=q?list.length+' results in daily issues and reading guides':view==='saved'?list.length+' saved papers in this browser':showEarlier?'Archive · '+earlier.length+' earlier selections · Scores hidden pending full review':'astro-ph.CO  ·  '+picks.length+' fully reviewed '+(picks.length===1?'pick':'picks')+' from '+current.length+' papers';
+ $('guide').hidden=!monthly;
+ $('guide').innerHTML=monthly?guideHeader():'';
+ if(monthly)$('caption').textContent=month?'10 papers in reading order · Based on arXiv abstracts · Unscored':'Six monthly reading guides';
+ if(monthly&&monthlyError&&month)$('caption').textContent+=' · Refresh unavailable';
  document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',!q&&b.dataset.view===view));
- $('feed').innerHTML=list.map(article).join('')||'<p class="empty">'+(q?'No matches.':$('filter').checked?'No unread papers here.':view==='saved'?'Use the bookmark beside a paper to save it here.':'No fully reviewed Picks match your preferences for this issue.')+' <button data-action="clear">Show all papers</button></p>';
+ $('feed').innerHTML=monthly&&!month?'<p class="empty">'+(monthlyError?'Could not load the reading guides. <button data-action="retry-guide">Retry</button>':'Loading reading guides…')+'</p>':list.map(article).join('')||'<p class="empty">'+(q?'No matches.':$('filter').checked?'No unread papers here.':view==='saved'?'Use the bookmark beside a paper to save it here.':'No fully reviewed Picks match your preferences for this issue.')+(monthly?'':' <button data-action="clear">Show all papers</button>')+'</p>';
 }
-function go(next,d=day){expanded.clear();view=next;day=d;$('find').value='';$('find').hidden=true;$('filter').checked=false;openIds.clear();render()}
+function go(next,d=day){
+ if(next!=='monthly'&&monthlyRoute())history.replaceState(null,'',location.pathname+location.search);
+ if(next==='monthly'&&!monthlyRoute()){history.replaceState(null,'','#monthly');month=months[0]||''}
+ expanded.clear();view=next;day=d;$('find').value='';$('find').hidden=true;$('filter').checked=false;openIds.clear();render()}
 $('issue').innerHTML=days.map(d=>'<option value="'+d+'">'+fmt(d)+'</option>').join('');
 $('issue').onchange=e=>go(view,e.target.value);
 $('home').onclick=e=>{e.preventDefault();go('picks',days[0])};
@@ -972,7 +1056,7 @@ $('search').onclick=()=>{if(!$('find').hidden){$('find').value='';$('find').hidd
 document.addEventListener('keydown',e=>{if($('prefs').open)return;if(e.key==='/'&&e.target.tagName!=='INPUT'){e.preventDefault();$('find').hidden=false;$('find').focus()}if(e.key==='Escape')go(view)});
 $('feed').onclick=e=>{
  const b=e.target.closest('[data-action]');if(!b)return;
- const a=b.dataset.action;if(a==='clear')return go('all');
+ const a=b.dataset.action;if(a==='retry-guide')return syncGuides();if(a==='clear')return go('all');
  const el=b.closest('article'),id=el.dataset.id,p=rows.find(p=>p.id===id);
  if(a==='abstract'||a==='retry'){
   if(a==='retry')abstracts.delete(id);
@@ -993,7 +1077,7 @@ $('close').onclick=()=>$('prefs').close();
 $('options').onsubmit=e=>{e.preventDefault();prefs=[$('include').value,$('exclude').value,$('compact').checked];put('prefs',prefs);$('prefs').close();go('picks')};
 document.documentElement.classList.toggle('dark',get('dark',false));
 $('theme').onclick=()=>put('dark',document.documentElement.classList.toggle('dark'));
-render();
+if(monthlyRoute())routeGuide();else render();
 async function sync(){
  if(location.protocol==='file:')return;
  try{
@@ -1011,13 +1095,14 @@ async function sync(){
   days=latestDays();
   if(onLatest||!days.includes(day))day=days[0];
   $('issue').innerHTML=days.map(d=>'<option value="'+d+'">'+fmt(d)+'</option>').join('');
+  dailyError=false;
   render();
-  $('error').hidden=true;
- }catch{$('error').hidden=false}
+ }catch{dailyError=true;$('error').hidden=view==='monthly'}
 }
-sync();
-setInterval(()=>{if(!document.hidden)sync()},3600000);
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync()});
+function refresh(){sync();syncGuides()}
+refresh();
+setInterval(()=>{if(!document.hidden)refresh()},3600000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
 </script>
 </body>
 </html>

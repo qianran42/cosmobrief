@@ -1,0 +1,107 @@
+{
+  "month": "2026-09",
+  "theme": "Designing tracers for long modes",
+  "overview": "同样是按环境或方向切分样本，既可能放大 PNG response，也可能把随天区变化的 selection 混进信号。把前三篇连读，再看 kSZ 和 peculiar velocities 如何补充 density field。最后两篇解释为什么最有价值的 squeezed configurations 也最容易受 survey window 影响。",
+  "papers": [
+    {
+      "id": "2609.04313",
+      "title": "It's All About the Environment: Local $f_{\\rm NL}$ from a Dark Matter Conditioned Multitracer Analysis",
+      "authors": "Julius Adolff, Uroš Seljak",
+      "cross": false,
+      "topic": "Local PNG · Multi-tracer",
+      "summary": "用重建的 dark matter environment 切分 halos，作者在 Quijote 中恢复了无偏的 fNL。针对高数密度样本的 DESI LRG forecast 显示，相比 single-tracer，约束可收紧 2–3 倍。",
+      "question": "直接按 halo environment 切分时，为什么 separate-universe prediction 会失效？",
+      "affiliation": null
+    },
+    {
+      "id": "2609.15542",
+      "title": "Anisotropic redshift distributions in photometric galaxy clustering and their cosmological impact",
+      "authors": "Zekang Zhang et al.",
+      "cross": false,
+      "topic": "Imaging systematics",
+      "summary": "如果 n(z) 随天区变化，用全局平均值会低估特定样本的高 redshift 小尺度 clustering，幅度可达约 10%。在沿用 KiDS-like selection 的 LSST-like 模拟中，σ₈ 被低估 1.7σ。",
+      "question": "校正 angular number density 后，还有哪些 n(z) 变化会逃过常规 null tests？",
+      "affiliation": "LMU Munich"
+    },
+    {
+      "id": "2609.35713",
+      "title": "Tide-and-Seek: Anisotropic scale-dependent bias in the Lyman-alpha forest and designer samples",
+      "authors": "Yong Sheng Yap, William R. Coulton, Vid Iršič",
+      "cross": false,
+      "topic": "Anisotropic PNG",
+      "summary": "模拟表明，Lyα forest 与按投影形状选出的 halos 都能响应 squeezed limit 中有方向依赖的 PNG。作者把方法用于 BOSS DR12，没有发现显著信号。",
+      "question": "怎样利用样本的方向选择增强 response，同时排除观测引入的 anisotropy？",
+      "affiliation": "DAMTP, University of Cambridge"
+    },
+    {
+      "id": "2609.34508",
+      "title": "Field-level inference of growth rate from DESI BGS galaxy and ZTF supernova simulations",
+      "authors": "Corentin Ravoux et al.",
+      "cross": false,
+      "topic": "DESI BGS · Velocities",
+      "summary": "在模拟的 DESI DR3 BGS 与六年 ZTF 数据中，wide-angle field-level likelihood 联合 density 和 SN Ia velocities，使 growth rate 误差最多减半。较保守的配置预计能把 fσ₈ 测到约 10%。",
+      "question": "改变 density field 的尺度范围时，主要改善的是 growth rate 还是 nuisance parameters？",
+      "affiliation": null
+    },
+    {
+      "id": "2609.15750",
+      "title": "Toward Precision Kinetic Sunyaev-Zel'dovich Cosmology---1. The Matter - Momentum Bispectrum at One-Loop Order",
+      "authors": "Ryan Raikman, James M. Sullivan, Mikhail M. Ivanov",
+      "cross": false,
+      "topic": "kSZ · Momentum bispectrum",
+      "summary": "在 z = 0.5 的dark matter simulations中，one-loop EFT 对 matter–momentum bispectrum dipole 的预测在 k ≤ 0.23 h Mpc⁻¹ 内符合到 5%，而 tree level 在约 0.07 h Mpc⁻¹ 以上就失准。",
+      "question": "转到 electron momentum 时，哪些 transverse counterterms 还需要重新标定？",
+      "affiliation": "MIT"
+    },
+    {
+      "id": "2609.36355",
+      "title": "Probing Baryons with the Kinematic Sunyae Zel'dovich Effect and Machine Learning Derived Peculiar Velocities using DESI DR2 and ACT DR6",
+      "authors": "Yulin Gong et al.",
+      "cross": false,
+      "topic": "kSZ · Optical depth",
+      "summary": "作者结合 DESI DR2 LRG 与 ACT DR6 的 pairwise kSZ，用 Transformer 重建的 peculiar velocities 推断平均 optical depth，最高 S/N 为 14.2。改用 Planck cosmology 的理论速度预测时最高为 15.1。",
+      "question": "比较两种 velocity calibration 时，optical depth 的中心值是否也随 luminosity 一起变化？",
+      "affiliation": null
+    },
+    {
+      "id": "2609.14862",
+      "title": "Field-Level Baryon Acoustic Oscillation Reconstruction of the DESI DR1 Luminous Red Galaxies with Linear Field Transformer (LiFT)",
+      "authors": "Liam Parker et al.",
+      "cross": false,
+      "topic": "BAO reconstruction",
+      "summary": "LiFT 在标准 reconstruction 之上学习修正项。用于 DESI DR1 的三个 LRG bins 后，αiso 误差依次缩小 13%、24% 和 30%。作者还在改变 HOD、gravity solver 与 fiber assignment 的 mocks 上验证。",
+      "question": "哪项独立测试最能排除训练时采用的 distance–redshift relation 对 BAO 的影响？",
+      "affiliation": "University of California, Berkeley"
+    },
+    {
+      "id": "2609.16719",
+      "title": "Cosmological information from field-level analysis in redshift space",
+      "authors": "Julia Stadler",
+      "cross": false,
+      "topic": "Field-level inference",
+      "summary": "在 DESI LRG-like redshift-space mocks 中，field-level analysis 对 primordial amplitude 的精度达到 power spectrum 加 bispectrum Fisher forecast 的两倍。生成和分析数据都用了 LEFTfield。",
+      "question": "如果改用独立的 forward model 生成 mocks，多少增益还能保留？",
+      "affiliation": null
+    },
+    {
+      "id": "2609.05607",
+      "title": "Analytic bispectrum covariance for galaxy survey cosmology",
+      "authors": "Utkarsh Giri, Henry S. Grasshorn Gebhardt, Olivier Dore",
+      "cross": false,
+      "topic": "Window covariance",
+      "summary": "对 spherical window 显式计算 bispectrum covariance 后，作者发现一些在无限体积下消失的项，会主导含 survey-scale mode 的三角形。计算以 6,000 组 Quijote halo catalogs 为基准。",
+      "question": "把 spherical window 换成有缺口的 mask，哪些近似最值得先验证？",
+      "affiliation": null
+    },
+    {
+      "id": "2609.15385",
+      "title": "2+1 is not 3: Angular bispectrum and Super-Sample Covariance on the light cone",
+      "authors": "Fabien Lacasa, Julien Grain",
+      "cross": false,
+      "topic": "Squeezed bispectrum",
+      "summary": "作者用 spin-weighted spherical harmonics 重写 angular bispectrum，避开 squeezed limit 下的数值抵消。完整的 super-sample covariance 包含多种响应，但数值测试中仅保留 density response 就已近似得很好。",
+      "question": "哪些 redshift kernels 可能让被忽略的 velocity response 重新变得重要？",
+      "affiliation": null
+    }
+  ]
+}
