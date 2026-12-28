@@ -1,0 +1,581 @@
+[
+  {
+    "id": "2612.35515",
+    "title": "Ultra-Large-Scale Primordial Non-Gaussianity from Gaia DR4 Galaxies, Quasars, and CMB Lensing",
+    "authors": "Ananya Mukherjee, Sayantan Bhattacharya",
+    "cross": false,
+    "score": 100,
+    "topic": "Local PNG / Systematics",
+    "summary": "用 ultra-large-scale clustering 测 local PNG 时，怎样区分 scale-dependent bias 和 foreground contamination？作者把 Gaia DR4 的 195 万个 galaxies 和 quasars 分成六个 redshift shells，用 DESI 和 SDSS spectra 校准 redshift distributions，再与覆盖共同天区的 Planck PR4 CMB lensing map 做 cross-correlation。分析覆盖全天的 54%，并用较小尺度的 clustering 约束 tracer bias。交叉测量的用意在于，若污染只出现在光学样本里，它就不容易在两张图之间产生相同的相关结构。\n\n只用 cross-spectra 并采用 universal halo response（p = 1）时，按 CMB convention 得到 fNL = 1（68% credible interval 为 −27 到 30）。对 quasar response 在 1–1.6 之间做 marginalization 后，区间扩至 −30 到 42。最低的 redshift shell 中多出的 auto-power 很大一部分来自附近 dwarf galaxies 和 globular clusters 里的 stars。用 mask 处理后，加回 25 ≤ ℓ < 56 的两个 band powers 只让区间缩窄不到 1%，说明清除污染后仍受 tracer response 等因素限制。这也说明，找回更多可用的数据点，未必能相应增加独立信息。",
+    "note": "Repeat the mask test at fixed quasar response and compare the recovered auto-band powers with independent cross-spectra. Does the exploratory redshift-fluctuation gain survive the same cuts?",
+    "digest": "Gaia tracers correlated with CMB lensing give a local PNG estimate consistent with zero. The assumed quasar response matters considerably more for its precision than restoring two cleaned auto-spectrum bands.",
+    "affiliation": "Tata Institute of Fundamental Research",
+    "ratings": {
+      "relevance": 5,
+      "quality": 4,
+      "impact": 5
+    }
+  },
+  {
+    "id": "2612.35505",
+    "title": "Cosmic isotropy and the dipole in the distribution of Quaia quasars",
+    "authors": "Abby E. Williams, Kate Storey-Fisher, David W. Hogg",
+    "cross": false,
+    "summary": "把 Quaia 和 CatWISE 的 quasar dipole 方向固定为 CMB dipole 方向后，差异降至约 1–2σ，且随 selection function 改变，尚不足以挑战 cosmic isotropy。",
+    "affiliation": "University of Chicago",
+    "ratings": {
+      "relevance": 4,
+      "quality": 4,
+      "impact": 4
+    }
+  },
+  {
+    "id": "2612.35494",
+    "title": "A Hubble-Scale Dark Force and the Apparent DESI Phantom Crossing",
+    "authors": "Zackaria Chacko, Can Kilic, Gustavo Marques-Tavares, Shourya Mukherjee, Taewook Youn",
+    "cross": false,
+    "summary": "质量与 H₀ 同量级的 ultralight scalar field 可产生表观 phantom crossing，联合 CMB、DESI DR2 BAO 和三组不同的 SNe 数据时，χ² 比 ΛCDM 低约 8.5–10.3，与 w₀wₐ model 相近。",
+    "affiliation": "University of Maryland, College Park",
+    "ratings": {
+      "relevance": 2,
+      "quality": 3,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.35438",
+    "title": "Probing Axions, Dark Photons and Gravitational Waves with the Tenerife Microwave Spectrometer",
+    "authors": "Jorge Terol Calvo, Mateo Fernández Torreiro, Jorge Martín Camalich et al.",
+    "cross": false,
+    "summary": "预报显示，用 Tenerife Microwave Spectrometer 的 10–20 GHz spectral shape 搜索 photon conversion，可在 2 × 10⁻¹⁵ 至 10⁻⁴ eV 范围内将 COBE/FIRAS 对 dark photon kinetic mixing 的限制收紧约一个数量级。",
+    "affiliation": "Universitat d’Alacant",
+    "ratings": {
+      "relevance": 1,
+      "quality": 4,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.35436",
+    "title": "The Lightest (Cannot Quite) Weigh the Heaviest: Dark Matter Halo Masses from the C$\\boldsymbolν$B",
+    "authors": "Pietro Ghedini, Stefano Gariazzo",
+    "cross": false,
+    "summary": "预报显示，即使扩大 PTOLEMY 的规模并提高精度，用 relic neutrinos 测 Milky Way halo mass 也可能只得到初步迹象，精度仍落后于现有 astrophysical measurements。",
+    "affiliation": "IFIC, CSIC–Universitat de València",
+    "ratings": {
+      "relevance": 1,
+      "quality": 3,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.35388",
+    "title": "Disentangling Active and Sterile Neutrinos in Cosmology",
+    "authors": "Hanyu Cheng, Pietro Ghedini, Olga Mena, Eleonora di Valentino, Luca Visinelli",
+    "cross": false,
+    "summary": "联合 CMB 与 DESI DR2 后，effective sterile neutrino mass 的 95% 上限为 0.039–0.076 eV，而 sterile abundance 更依赖对 active neutrinos 的假设。",
+    "affiliation": "Tsung-Dao Lee Institute, Shanghai Jiao Tong University",
+    "ratings": {
+      "relevance": 3,
+      "quality": 4,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.35347",
+    "title": "A reanalysis of DESI Data Release 1 power spectra",
+    "authors": "Francesco Verdiani, Pierre Zhang, Emanuele Castorina",
+    "cross": false,
+    "score": 99,
+    "topic": "DESI / Full shape",
+    "summary": "DESI DR1 galaxy power spectra 和 Planck 在 ΛCDM 下的差异，集中在哪些尺度和天区？作者在不预先指定异常位置的情况下，搜索偏离 reference template 最大的 data points 组合。为检验结果对基准的依赖，他们分别用 DESI mocks 的均值和固定在 Planck cosmology 下的 best-fit model 作比较，再按 redshift、sky region 和 target selection 拆分观测。如果两个基准下都出现同一处偏离，就值得进一步检查它能否由某一片天区单独驱动。\n\n两种比较都在 k ≈ 0.12 h/Mpc 处发现局部 power excess，主要集中在 North Galactic Cap 最低的三个 redshift bins，且相对 line of sight 没有明显方向偏好。计入 look-elsewhere effect 后，与 Planck 的差异约为 3σ，放开 ΛCDM parameters 后降到约 2σ。NGC DECaLS 这三个 bins 给出的 Ωₘ 和 H₀ 与其余数据相差 2.5σ，但目前没有足够证据把偏差归因于 target selection。",
+    "note": "Apply the identical search to independent mocks and a later data release. Fix the sky region and scale in advance for the replication.",
+    "digest": "A blind scan of DESI DR1 identifies a localized power excess shared by two reference choices. Its significance drops when cosmology is allowed to vary, and the regional split alone does not identify the cause.",
+    "affiliation": "Technical University of Munich",
+    "ratings": {
+      "relevance": 5,
+      "quality": 4,
+      "impact": 5
+    }
+  },
+  {
+    "id": "2612.35148",
+    "title": "From Light Seeds to Quasars via Little Red Dots",
+    "authors": "Juan Urrutia, Malcolm Fairbairn, Ville Vaskonen, John Ellis",
+    "cross": false,
+    "summary": "拟合 quasar masses 和 Little Red Dots 的 luminosity function 后，作者发现若 light seeds 在不透明的 envelope 内增长，Population III remnants 的丰度足以解释观测，而 Lyman–Werner direct collapse seeds 太少。",
+    "affiliation": "IFT, UAM–CSIC",
+    "ratings": {
+      "relevance": 2,
+      "quality": 3,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.34949",
+    "title": "Accelerated cosmological model comparison with DISCO",
+    "authors": "Lawrence Berry, Nils Schöneberg, Will Handley, Oliver Hahn",
+    "cross": false,
+    "summary": "作者用 JAX 实现可微的 Einstein–Boltzmann solver，在 CMB forward modelling 测试中，DISCO 相对 CLASS 和 CAMB 的计算效率最高提升约 500 倍，同时保持 sub-percent accuracy。",
+    "affiliation": "University of Cambridge",
+    "ratings": {
+      "relevance": 4,
+      "quality": 4,
+      "impact": 4
+    }
+  },
+  {
+    "id": "2612.34930",
+    "title": "Forecasting Constraints on Phenomenological Modified Gravity from CSST Multi-Probe Observations",
+    "authors": "Pengcheng Huang, Anda Chen, Yan Gong, Haitao Miao, Minglin Wang, Hengjie Lin, Xuelei Chen",
+    "cross": false,
+    "summary": "CSST mock forecast 显示，联合 3×2pt、spectroscopic galaxy clustering 和 SNe Ia 可达 σ(μ₀) ≈ 0.2、σ(Σ₀) ≈ 0.06，μ₀ 的精度约为只用 3×2pt 时的两倍。",
+    "affiliation": "National Astronomical Observatories, CAS",
+    "ratings": {
+      "relevance": 3,
+      "quality": 4,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.34610",
+    "title": "Nonlinear Evolution of Cosmological Collider Signals in the Parity-Odd Matter Trispectrum",
+    "authors": "Philipp Fritsch, Sha Azyzy, Drew Jamieson, Eiichiro Komatsu, Denis Werth",
+    "cross": false,
+    "score": 94,
+    "topic": "EFT / Mode coupling",
+    "summary": "如果 inflation 留下带振荡的 parity-odd matter trispectrum，晚期的 nonlinear evolution 会怎样改变它？作者考虑一个带 helical chemical potential 的 massive vector field 产生的 primordial signal，用 one-loop EFT of LSS 计算不同 momentum configurations 下的变化。按 Gaussian covariance 估算，初始 signal-to-noise ratio 在 mildly collapsed configurations 最高，这与 low-speed collider resonance 有关。因此搜索时不能只看振幅最大的构型，还需要比较不同构型下能够提取的信息量。\n\n在 z = 0.5，即使只到 k = 0.1 h/Mpc，one-loop prediction 相对 linear prediction 的偏差也已达约 30%–40%，部分 configurations 甚至发生符号反转。大尺度上仍能辨认原始振荡，但往小尺度走，gravitational mode coupling 会移动 phase、改变表观 frequency，还会在原本接近零的区域产生信号。这里考察的是特定模型的理论预言，直接沿用 linear template 可能把演化效应误读成 primordial physics。因此，检验时还要看偏离是否随尺度系统性变化，单独调整整体振幅无法修正符号翻转。",
+    "note": "Test whether a template with a floating phase can absorb the loop correction without shifting the inferred particle mass. Check convergence separately for collapsed configurations.",
+    "digest": "One-loop evolution can change both the sign and oscillation pattern of a parity-odd four-point signal. A search based only on its primordial shape may lose sensitivity well before reaching strongly nonlinear scales.",
+    "affiliation": "LMU Munich",
+    "ratings": {
+      "relevance": 5,
+      "quality": 4,
+      "impact": 4
+    }
+  },
+  {
+    "id": "2612.34501",
+    "title": "SKA weak lensing IV. Self-calibration of multiplicative shear systematics with SKA and Stage-IV optical surveys",
+    "authors": "Roberto Ingrao, Stefano Camera, Ian Harrison",
+    "cross": false,
+    "score": 91,
+    "topic": "Shear calibration",
+    "summary": "当 optical survey 和 radio survey 看到同一片天区时，能否借助共同的 cosmic shear 信号校准各自的 multiplicative shear bias？作者用 SKA radio continuum survey 和 Stage-IV optical/near-infrared survey 做 forecast，分别给两者的 calibration parameters 设定约 0.1 和 10⁻³ 量级的变化范围，再逐步加入 auto-correlations 与 cross-correlations，比较对 cosmology 的约束。这样可以把新增数据本身的作用，和它帮助校准原有观测所带来的改善分开。\n\n在理想化的 SKA2 spectroscopic 配置下，相比只用 optical/near-infrared auto-correlation，联合全部三组 correlations 可让 Ωc–S₈ contour 面积缩小 58%。大部分增益来自给 optical auto-correlation 加入 radio–optical cross-correlation，因为单独的 SKA auto-correlation 在约束最弱的方向上仍受 noise 限制。这个数字只针对 multiplicative calibration，分析没有纳入 intrinsic alignments，因此不能直接当作实际 survey 的预期改善。",
+    "note": "Include correlated intrinsic alignments and redshift errors across the two source samples. How much of the cross-correlation gain remains?",
+    "digest": "Radio–optical cross-correlations can calibrate shear even where the radio auto-spectrum is noisy. The largest forecast improvement assumes an idealized spectroscopic sample and omits intrinsic alignments.",
+    "affiliation": "University of Trieste",
+    "ratings": {
+      "relevance": 4,
+      "quality": 4,
+      "impact": 4
+    }
+  },
+  {
+    "id": "2612.34368",
+    "title": "Carpe Diem! 28 Hours of Roman Observations of the Large Magellanic Cloud: Eight Microlensing Candidates and Dark Matter Constraints",
+    "authors": "David Rubin, Istvan Szapudi",
+    "cross": false,
+    "summary": "Roman 在 Large Magellanic Cloud 的 181 万条 light curves 中找到 8 个 microlensing candidates，若都不来自 PBHs，则质量为 1.35 × 10⁻⁹ M☉ 的 PBHs 占 Galactic halo dark matter 的比例在 95% 置信水平下低于 0.76%。",
+    "affiliation": "University of Hawaiʻi at Mānoa",
+    "ratings": {
+      "relevance": 2,
+      "quality": 4,
+      "impact": 4
+    }
+  },
+  {
+    "id": "2612.34287",
+    "title": "The Frontier-E Simulation: Exascale Hydrodynamics for Cosmological Surveys",
+    "authors": "Nicholas Frontiere, J.D. Emberson, Michael Buehlmann et al.",
+    "cross": false,
+    "summary": "Frontier-E hydrodynamic simulation 构建了含 50.2 万亿条 particle records 的 full-sky light cone，能从同一批结构生成 X-ray、tSZ、kSZ 和 lensing maps，用来检验跨波段的 cross-correlations。",
+    "affiliation": "Argonne National Laboratory",
+    "ratings": {
+      "relevance": 3,
+      "quality": 5,
+      "impact": 5
+    }
+  },
+  {
+    "id": "2612.34099",
+    "title": "Nonlinear Structure Formation with Enhanced Small-Scale Primordial Power Spectra",
+    "authors": "Haina Huang, Tsang Keung Chan, Jianhao Wu",
+    "cross": false,
+    "summary": "Dark-matter-only simulations 显示，增强 small-scale primordial power 对 nonlinear matter power spectrum 的影响随 redshift 和 wavenumber 增大而增强，现有 halo models 的精度则随 halo mass 和 redshift 改变。",
+    "affiliation": "Chinese University of Hong Kong",
+    "ratings": {
+      "relevance": 2,
+      "quality": 4,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.33804",
+    "title": "Post-Inflationary Solitons: Profiles and Properties",
+    "authors": "Chiara Testini, Richard Easther",
+    "cross": false,
+    "summary": "作者发现，若 inflaton potential 为偶函数，正的 quartic term 会加快 post-inflationary solitons 的生长，负的 quartic term 则使它们超过临界质量后失稳。",
+    "affiliation": "University of Auckland",
+    "ratings": {
+      "relevance": 1,
+      "quality": 3,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.33782",
+    "title": "Self-Interacting Dark Matter in the First Billion Years",
+    "authors": "Tyler B. Smith, Michael Ryan, Maya Silverman, Manoj Kaplinghat",
+    "cross": false,
+    "summary": "不含 baryons 的 SIDM simulations 显示，早期频繁的 halo mergers 可能减慢 gravothermal evolution，到 z = 6 时充分解析的 halos 中进入深度 core collapse 的比例不超过约 1%。",
+    "affiliation": "University of Southern California",
+    "ratings": {
+      "relevance": 1,
+      "quality": 4,
+      "impact": 4
+    }
+  },
+  {
+    "id": "2612.33216",
+    "title": "Collective modes and tidal response of a self-interacting ultralight-dark-matter core around a fixed black hole",
+    "authors": "Manan Nigam, Subhendu Rakshit",
+    "cross": false,
+    "summary": "作者发现 central black hole 压缩 ultralight dark matter core 后可颠倒 breathing mode 与 quadrupole mode 的频率次序，但 static tidal response 在交叉处仍平滑变化。",
+    "affiliation": "IIT Indore",
+    "ratings": {
+      "relevance": 1,
+      "quality": 4,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.32967",
+    "title": "Dark Matter Constraints from Cosmological Matter Power Reconstruction",
+    "authors": "Roger de Belsunce, James M. Sullivan, Mikhail M. Ivanov et al.",
+    "cross": false,
+    "score": 89,
+    "topic": "Power spectrum / Compression",
+    "summary": "不同 dark matter models 会在不同尺度上改变 linear matter power spectrum，能否先把多组观测压缩成可重复使用的 band powers？作者联合 Planck 和 ACT DR6 的 CMB primary anisotropies 与 lensing、DESI DR1 的 galaxy 和 quasar clustering，以及 MIKE/HIRES 的 Lyα forest 数据。除 primary CMB 外，各 tracer 都用 one-loop EFT 建模，再解析重建跨越近五个数量级的 P(k)。这样，比较不同模型时就可以先看它们在哪些尺度偏离重建结果，无需每次都从各组原始测量重新开始。\n\n以 thermal relic warm dark matter 为例，这组 band powers 给出的质量下限为 4.27 keV（95% CL）。若 ultralight axions 只占部分 dark matter，在所测范围内且 mₐ ≥ 10⁻²⁵ eV 时，Lyα forest 将其占比限制在约 10% 以下（95% CL）。这种压缩固定了 ΛCDM expansion history，并用 Gaussian approximation 处理 LSS likelihoods。对同时改变背景演化的模型，复用这些约束前还需要重新验证。",
+    "note": "Compare the compressed and full likelihoods for a sharp cutoff that falls inside one band. Test whether the inferred lower mass bound depends on the band edges.",
+    "digest": "One analytic reconstruction combines CMB, clustering and forest measurements into reusable estimates of linear power. Two dark matter examples illustrate the reach of the compression under a fixed expansion history.",
+    "affiliation": "MIT · Center for Theoretical Physics",
+    "ratings": {
+      "relevance": 4,
+      "quality": 4,
+      "impact": 4
+    }
+  },
+  {
+    "id": "2612.32615",
+    "title": "Conditional collapsed mass fractions for subgrid modelling",
+    "authors": "Kerwann Tep, Dominique Aubert, Samuel Mesquita, Pierre Ocvirk, Olivier Marchal, Mei Palanque",
+    "cross": false,
+    "summary": "为在 21 cm simulations 中估计 unresolved halos 的 conditional collapsed mass fraction，作者给出 Sheth–Tormen barrier 的近似计算，相对直接积分加快约 11–12 倍，最大 absolute error 为 0.003。",
+    "affiliation": "Observatoire astronomique de Strasbourg, CNRS",
+    "ratings": {
+      "relevance": 3,
+      "quality": 4,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.31932",
+    "title": "HEDRA II: accurate predictions of halo and matter clustering across redshifts and cosmologies based on a physical halo model",
+    "authors": "Yifeng Zhou, Jiaxin Han, Zhao Chen, Liang Gao, Swati Gavas, Yipeng Jing, Xiaohu Yang, Yu Yu",
+    "cross": false,
+    "summary": "HEDRA 把 halos、unresolved matter 和 subhalos 的贡献合并后，在 KUN simulations 的 z = 0–3、k = 0.01–10 h/Mpc 范围内预测 matter power spectrum 的 RMS error 为 2.40%。",
+    "affiliation": "Shanghai Jiao Tong University",
+    "ratings": {
+      "relevance": 4,
+      "quality": 4,
+      "impact": 4
+    }
+  },
+  {
+    "id": "2612.31921",
+    "title": "HEDRA I: Universal descriptions for ingredients of the Halo modEl based on the Depletion RAdius",
+    "authors": "Yifeng Zhou, Jiaxin Han, Zhao Chen et al.",
+    "cross": false,
+    "summary": "把 halo boundary 取在 depletion radius 后，作者发现 halo mass function、halo bias 等可在不同 cosmologies 下近似共用一套 fitting functions，剩余偏差约为 10%。",
+    "affiliation": "Shanghai Jiao Tong University",
+    "ratings": {
+      "relevance": 4,
+      "quality": 4,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.31722",
+    "title": "Constraints on the Radial Distribution of Dark Matter from Gaia DR4 Asteroid Orbits",
+    "authors": "Yu-Dai Tsai",
+    "cross": false,
+    "summary": "用 Gaia DR4 asteroid orbits 探测 dark matter 时，对 787 颗 asteroids 保持 transit 次数不变而把观测跨度从 3 年延长至 5.49 年，formal uncertainty 缩小的中位倍数为 7.27。",
+    "affiliation": "University of Sheffield",
+    "ratings": {
+      "relevance": 2,
+      "quality": 4,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.31707",
+    "title": "Bayesian inference of multifrequency dust polarisation maps with scattering transform statistics",
+    "authors": "Sébastien Pierre, Erwan Allys, Léo Vacher, François Levrier, François Boulanger",
+    "cross": false,
+    "summary": "作者用 Bayesian inference 从 Planck 217 和 353 GHz 数据恢复 polarized dust emission，得到的 posterior samples 能同时复现各张 map 内部及不同频段之间的统计关系。",
+    "affiliation": "ENS, Université PSL",
+    "ratings": {
+      "relevance": 4,
+      "quality": 4,
+      "impact": 4
+    }
+  },
+  {
+    "id": "2612.31588",
+    "title": "Schrödinger's Alarming Phenomenon",
+    "authors": "Edward W. Kolb, Jingyuan Wang",
+    "cross": false,
+    "summary": "作者重读 Schrödinger 在 1939 年关于 cosmic expansion 引发 particle production 的论证，指出其中若干推导失误，同时说明其核心直觉为何仍有价值。",
+    "affiliation": "University of Chicago",
+    "ratings": {
+      "relevance": 1,
+      "quality": 3,
+      "impact": 2
+    }
+  },
+  {
+    "id": "2612.31493",
+    "title": "Persistence of Warm Dark Matter Signatures in $z=6$ Quasar Proximity Zones in a Photoheated Intergalactic Medium",
+    "authors": "Akshat Tripathi, Soumak Maitra, Girish Kulkarni, Matteo Viel, Sindhu Satyavolu, James S. Bolton",
+    "cross": false,
+    "summary": "在 z = 6 的 quasar proximity zones 中，即使 IGM 先后经历 photoheating 和 quasar irradiation，仍能辨认 warm dark matter mass 的影响，但信号强度依赖此前的 ionization state。",
+    "affiliation": "IIT Kharagpur",
+    "ratings": {
+      "relevance": 2,
+      "quality": 4,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.31473",
+    "title": "Assessing the robustness of dark siren $H_0$ measurements: galaxy likelihood modelling and population dependent selection effects",
+    "authors": "N. Toribio, V. Alfradique, C. R. Bom, G. Teixeira, A. Santos",
+    "cross": false,
+    "summary": "Dark siren simulations 显示，误设 merger rate evolution 时，给所有 host galaxies 等权会让 H₀ uncertainty 最多增大约 48%，改按 stellar mass 加权后最多约为 3%。",
+    "affiliation": "Centro Brasileiro de Pesquisas Físicas",
+    "ratings": {
+      "relevance": 3,
+      "quality": 4,
+      "impact": 4
+    }
+  },
+  {
+    "id": "2612.31464",
+    "title": "Oscillon Decay via Kinetic Coupling after E-model $α$-attractor Inflation",
+    "authors": "Islam Khan, John T. Giblin Jr",
+    "cross": false,
+    "summary": "数值研究发现，kinetic coupling 可使 E-model α-attractor inflation 后原本长寿的 oscillons 失稳，但尚无直接证据表明它们衰变到 χ sector。",
+    "affiliation": "University of Virginia’s College at Wise",
+    "ratings": {
+      "relevance": 1,
+      "quality": 3,
+      "impact": 2
+    }
+  },
+  {
+    "id": "2612.35521",
+    "title": "Peccei-Quinn Symmetry Restoration During Inflation",
+    "authors": "Seung J. Lee, Sarunas Verner, Bingrong Yu",
+    "cross": true,
+    "summary": "忽略 thermal corrections 的 lattice simulations 显示，Peccei–Quinn field 的 superhorizon winding 能延续到 radiation domination，低能标 inflation 期间 QCD axion 可能失去 phase coherence。",
+    "affiliation": "Korea Institute for Advanced Study",
+    "ratings": {
+      "relevance": 1,
+      "quality": 4,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.35499",
+    "title": "Why the Milky Way-M31 orbit is nearly radial",
+    "authors": "Ewoud Wempe, Chervin F. P. Laporte",
+    "cross": true,
+    "summary": "在 Gaia DR4 中同时校正 Milky Way foreground stars 与 quasar zero point 后，M31 的两个 tangential velocity components 降至 −22 ± 10 和 −26 ± 10 km/s，与 ΛCDM reconstruction 相容。",
+    "affiliation": "LIRA, Observatoire de Paris – PSL",
+    "ratings": {
+      "relevance": 4,
+      "quality": 4,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.35443",
+    "title": "Nancy Grace Roman Space Telescope: First Look at the Spectroscopic Data and Early Science Results from Commissioning",
+    "authors": "Bangzheng Sun, Yun Wang, Nikhil Padmanabhan et al.",
+    "cross": true,
+    "summary": "Roman 早期 spectroscopy 在高达 z ≈ 2.3 的无明显 emission lines 的 galaxies 中识别出光谱特征，z ≈ 1.9 的 12 个目标叠加后可见 Balmer/4000 Å break 和 Balmer lines。",
+    "affiliation": "Caltech",
+    "ratings": {
+      "relevance": 3,
+      "quality": 4,
+      "impact": 4
+    }
+  },
+  {
+    "id": "2612.35392",
+    "title": "EFTs in de Sitter: Limits on Locality and a Path towards Positivity",
+    "authors": "Mariana Carrillo Gonzalez, Claudia de Rham, Sadra Jazayeri, Andrew J. Tolley",
+    "cross": true,
+    "summary": "作者推导出 de Sitter EFT 的 derivative expansion 存在最佳截断阶数，超过该阶数后展开由 1/Λ 转为 1/H 控制，继续加项不再保证提高精度。",
+    "affiliation": "Imperial College London",
+    "ratings": {
+      "relevance": 2,
+      "quality": 4,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.35285",
+    "title": "Gaussian Process Emulator for Extragalactic Submillimeter Line Emission",
+    "authors": "Patrick C. Breysse, Anthony R. Pullen, Rachel S. Somerville, Cecilia Tipping",
+    "cross": true,
+    "summary": "用于预测 extragalactic submillimeter line emission 的 Gaussian process emulator 在单个 galaxy 的 luminosity 上达到百分比级精度，对 luminosity function moments 的误差低于 10%。",
+    "affiliation": "Southern Methodist University",
+    "ratings": {
+      "relevance": 3,
+      "quality": 4,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.35281",
+    "title": "Atom Interferometry: Gravitational-Wave Background and Cosmological Chirality",
+    "authors": "Saba Shalamberidze, Azadeh Maleknejad, Dmitri E. Kharzeev",
+    "cross": true,
+    "summary": "Atom interferometer network 的 forecast 显示，AION-km 与 MAGIS-km 联合对 gravitational-wave background intensity 最敏感，而加入 ZAIGA 的组合更适合测 circular polarization。",
+    "affiliation": "Stony Brook University",
+    "ratings": {
+      "relevance": 2,
+      "quality": 3,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.34172",
+    "title": "Mass Modeling of MaNGA-Selected Dwarf Galaxies",
+    "authors": "Chengzhang Jiang, Gabriela Canalizo, Haibo Yu",
+    "cross": true,
+    "summary": "比较 MaNGA dwarf galaxies 的 circular velocity profiles 后，作者发现 SIDM 在所测模型中拟合最好，但 active black holes 的 feedback 如何改变 inner density slope 仍不明确。",
+    "affiliation": "UC Riverside",
+    "ratings": {
+      "relevance": 2,
+      "quality": 4,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.34162",
+    "title": "Thermal Higgs Effects in ALP Cogenesis",
+    "authors": "Kwang Sik Jeong, Junbeom Park",
+    "cross": true,
+    "summary": "作者发现 thermal Higgs fluctuations 能提前触发 ALP oscillations，使质量约 0.1 eV 的 photophobic ALP 在特定参数下同时解释 dark matter abundance 和 baryon asymmetry。",
+    "affiliation": "Pusan National University",
+    "ratings": {
+      "relevance": 1,
+      "quality": 3,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.34158",
+    "title": "Self-consistently solving the quantum kinetic equation for a hot, dense, homogeneous, and isotropic neutrino gas",
+    "authors": "Lila Fowler, Macie M. Medes, Emma L. Horner, Chad T. Kishimoto",
+    "cross": true,
+    "summary": "作者对初始 neutrino–antineutrino asymmetry 为零的热稠密 neutrino gas 求解 quantum kinetic equation，比较了 coherent evolution 下的 synchronized flavor oscillations 与 collisions 促成的热化如何相互影响。",
+    "affiliation": "University of San Diego",
+    "ratings": {
+      "relevance": 1,
+      "quality": 4,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.33964",
+    "title": "Holographic warm inflation: an explicit model and its confrontation with the CMB",
+    "authors": "Rudnei O. Ramos",
+    "cross": true,
+    "summary": "求解 holographic warm inflation 的 background 和 linear perturbations 后，作者在强耗散区找到一组能让 scalar spectral index 和 tensor-to-scalar ratio 与 Planck、ACT 和 SPT 相容的参数。",
+    "affiliation": "Universidade do Estado do Rio de Janeiro",
+    "ratings": {
+      "relevance": 1,
+      "quality": 3,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.31732",
+    "title": "Observationally Inferred Velocity-Dependent J-Factors of the Milky Way Halo for Dark Matter Indirect Detection",
+    "authors": "Sutirtha Mukherjee",
+    "cross": true,
+    "summary": "从 Milky Way halo 推断 velocity-dependent J-factors 时必须计入 substructure，靠近 Galactic center 的结果仍受 inner dark matter density profile 不确定性的限制。",
+    "affiliation": "TIFR Hyderabad",
+    "ratings": {
+      "relevance": 2,
+      "quality": 4,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.31535",
+    "title": "Real-space convolution for precision cosmology",
+    "authors": "A. Basyrov, J. Errard, R. Stompor",
+    "cross": true,
+    "summary": "作者用 pixelized beam 在 real space 直接生成 CMB time-ordered data，测试中对称和非对称 beams 都能复现 harmonic-space convolution，主要的插值平滑效应可由 mapmaking 消除。",
+    "affiliation": "Université Paris Cité · APC, CNRS",
+    "ratings": {
+      "relevance": 4,
+      "quality": 4,
+      "impact": 4
+    }
+  },
+  {
+    "id": "2612.31505",
+    "title": "Discovery of a compact 12,000 solar mass perturber in a quasar lens",
+    "authors": "GRAVITY+ collaboration: K. Abd El Dayem et al.",
+    "cross": true,
+    "summary": "GRAVITY+ 在 quasar lens 中发现约 1.2 万 M☉ 的 compact perturber，其质量分布与 point mass 或 truncated steep cusp 相容，而丰度比较更支持 collapsed dark matter halo。",
+    "affiliation": "LIRA, Observatoire de Paris – PSL",
+    "ratings": {
+      "relevance": 2,
+      "quality": 4,
+      "impact": 5
+    }
+  },
+  {
+    "id": "2612.29562",
+    "title": "Stacked circumgalactic metal absorption around DESI galaxies seen through background galaxies and quasars",
+    "authors": "Abhijeet Anand, Boryana Hadzhiyska",
+    "cross": true,
+    "summary": "叠加 DESI galaxy spectra 后，作者发现 LRG 周围的 Mg II-to-electron column ratio 从内侧到 300 kpc 降低约三倍，说明富含金属的冷气体比 kSZ 追踪的 ionized gas 更集中。",
+    "affiliation": "IUCAA, Pune",
+    "ratings": {
+      "relevance": 4,
+      "quality": 4,
+      "impact": 4
+    }
+  },
+  {
+    "id": "2612.05936",
+    "title": "Creation of an Expanding Universe from an Oscillating State in Quantum Cosmology",
+    "authors": "Pedro Labrana, Paulo Medero",
+    "cross": true,
+    "summary": "在含 Casimir energy 的封闭 FRW model 中，作者发现对 wave function 施加零流边界条件会使整体尺度量子化，初始 oscillating state 对应长寿的 resonance。",
+    "affiliation": "Universidad del Bío-Bío",
+    "ratings": {
+      "relevance": 1,
+      "quality": 3,
+      "impact": 2
+    }
+  }
+]
