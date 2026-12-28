@@ -1,0 +1,386 @@
+[
+  {
+    "id": "2612.31351",
+    "title": "Primordial Non-Gaussianity from the Open EFT of Inflation: from Theory to Observations",
+    "authors": "Santiago Agui Salcedo, Thomas Colas, Petar Suman, Bowei Zhang, E. Paul S. Shellard",
+    "cross": false,
+    "score": 94,
+    "topic": "PNG / Compression",
+    "summary": "如果 inflation 期间与其他 fields 的相互作用带来 dissipation 和 noise，CMB bispectrum 最容易看见哪些信号？作者为 Open EFT of Inflation 开发了专门解析 folded triangles 附近尖峰的数值方法，因为即使很弱的 dissipation 也可能在这里显著增强信号。他们计算不同 cubic interactions 的 bispectrum shapes 和 amplitudes，再用 PCA 找到 CMB 最敏感的参数组合，并应用到 Planck 2018 数据。这也给出了一个具体的压缩标准，即优先保留当前数据最容易分辨的差异。\n\n在 15 个 cubic interactions 中，只需三个线性组合就能保留大部分 CMB sensitivity。Planck 没有给出显著支持 dissipative PNG 的证据，但在通过 scalar production 产生耗散的具体模型里，加入 bispectrum 仍能部分打破只用 power spectrum 时留下的 degeneracies，收紧对 microscopic mass scales 的约束。三个方向的选择依赖 CMB 对不同形状的权重，换用 galaxy survey 时需要重新评估。",
+    "note": "Recompute the principal directions with a galaxy survey covariance and realistic triangle cuts. How much information survives removing the most folded bins?",
+    "digest": "The analysis resolves narrow folded features and compresses fifteen interactions into three combinations to which the CMB is most sensitive. Planck yields a null search but adds information on mass scales in a specific dissipative model.",
+    "affiliation": "Kavli Institute for Cosmological Physics, University of Chicago",
+    "ratings": {
+      "relevance": 5,
+      "quality": 4,
+      "impact": 4
+    }
+  },
+  {
+    "id": "2612.31329",
+    "title": "Searching for Ultralight Dark Matter with Pulsar Timing Correlations as a Smoking Gun",
+    "authors": "Yonghao Liu, Boris Goncharov, Tao Liu et al.",
+    "cross": false,
+    "summary": "作者联合分析 Parkes pulsars 的 timing correlations，未发现 axion-like dark matter 信号，并开始在低质量区间以 95% credibility 排除它构成全部 local dark matter 的情形。",
+    "affiliation": "Hong Kong University of Science and Technology",
+    "ratings": {
+      "relevance": 1,
+      "quality": 4,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.31326",
+    "title": "Efficient and Accurate Galaxy Catalogs with Massless Aggregation Particles (MAPs)",
+    "authors": "Alexander C. Johnson, Daniel J. Eisenstein",
+    "cross": false,
+    "summary": "Massless Aggregation Particles 在 N-body simulation 中按 phase-space criteria 发生非弹性碰撞，从而跟踪密集的 halo cores 及后续 mergers，支持在 trans-halo scales 生成 mock galaxy catalogs。",
+    "affiliation": "Harvard University",
+    "ratings": {
+      "relevance": 4,
+      "quality": 4,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.31253",
+    "title": "Halo dynamics around umbilic filaments: dependence on filament size and formation time",
+    "authors": "Pablo López, Benjamin Hertzsch, Job Feldbrugge",
+    "cross": false,
+    "summary": "围绕 umbilic filaments 的分析显示，大质量 halos 倾向沿 filament 拉长并保持初始 spin direction，低质量 halos 则部分失去这种记忆。",
+    "affiliation": "Universidad Nacional de Córdoba",
+    "ratings": {
+      "relevance": 3,
+      "quality": 4,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.31232",
+    "title": "From galaxy to PDF shapes: Systematics in the joint weak lensing - galaxy clustering PDF",
+    "authors": "Lina Castiblanco, David Gebauer, Carolyn Mill, Cora Uhlemann, Oliver Friedrich",
+    "cross": false,
+    "score": 99,
+    "topic": "Lensing / Galaxy bias",
+    "summary": "为什么加入 weak lensing 和 galaxy clustering 的 joint one-point PDF 能帮助区分 σ₈、linear galaxy bias 与 multiplicative shear bias？作者把 shape noise、mass mapping、intrinsic alignments、photo-z errors 和 shear calibration 一起纳入 convergence 与 galaxy density 的联合分布。不同效应改变 PDF 形状的方式不同，所以即使它们对 two-point statistics 的影响相近，联合分析仍有机会把它们分开。这也提供了一种直接检验，能判断额外信息主要来自更小尺度，还是来自对systematics的约束。\n\n采用 15 arcmin smoothing 时，模型在 CosmoGridV1 simulations 的 PDF 主体部分达到百分之几的精度。针对 Stage-IV-like survey 的 Fisher 和 DALI forecasts 显示，对所有 systematics 做 marginalization 后，给 tomographic 3×2pt 加入 joint PDF，σ₈ 和 w₀ 的约束分别收紧 2.6 倍和 1.9 倍。固定 systematics 时增益小得多，说明自校准很关键。模拟验证集中在 PDF 主体，这些倍数能否延续到实际数据还取决于尾部建模。",
+    "note": "Remove the tails and vary the smoothing scale while retaining the full cross-covariance. Which bins actually separate galaxy bias from shear calibration?",
+    "digest": "A joint lensing and density distribution responds differently to nuisance parameters that are nearly degenerate at two-point order. In forecasts this extra leverage becomes especially valuable when systematics have to be inferred from the same data.",
+    "affiliation": "Bielefeld University",
+    "ratings": {
+      "relevance": 5,
+      "quality": 4,
+      "impact": 5
+    }
+  },
+  {
+    "id": "2612.31229",
+    "title": "Gauge-field production in hybrid inflation with kinetic coupling",
+    "authors": "Anastasia V. Lysenko, Oleksandr O. Sobol, Stanislav I. Vilchinskii",
+    "cross": false,
+    "summary": "Hybrid inflation 中 gauge field 的 backreaction 虽会推迟 waterfall 的开始，却能改变初始振幅，使两个 benchmark cases 的 inflation 总时长反而缩短约一个 e-fold。",
+    "affiliation": "Taras Shevchenko National University of Kyiv",
+    "ratings": {
+      "relevance": 1,
+      "quality": 3,
+      "impact": 2
+    }
+  },
+  {
+    "id": "2612.31199",
+    "title": "Rule of thumb for tensor perturbations from generic sources during inflation",
+    "authors": "Kai Schmitz, Oleksandr Sobol, Levin Wissing",
+    "cross": false,
+    "summary": "作者给出的简化估算法能用少量物理输入近似复现 axion inflation、first-order phase transitions 等多种来源产生的 tensor spectra。",
+    "affiliation": "University of Münster",
+    "ratings": {
+      "relevance": 2,
+      "quality": 4,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.31178",
+    "title": "A unified reanalysis of cosmic shear from Stage III surveys: understanding intrinsic alignment model preferences",
+    "authors": "S. Samuroff, J. Blazek, C. Georgiou et al.",
+    "cross": false,
+    "score": 92,
+    "topic": "Cosmic shear / Robustness",
+    "summary": "不同 imaging surveys 从 cosmic shear 推断 S₈ 时，结果有多依赖 intrinsic alignment（IA）model？作者用统一的建模流程、priors 和 scale cuts 选取方法重新分析 DES Y3、KiDS-Legacy 与 HSC Y3 的 real-space measurements。他们分别改变 IA model、保留的最小尺度和 two-point statistic，以区分模型自由度与 B-mode 分离能力对结果的影响。统一分析还可以检查，某个样本表现得更稳定，是否仅仅因为它舍弃了更多小尺度数据。\n\n更换 IA model 后，三组数据中 S₈ 均值的变化最大达到 1.5σ，marginalized uncertainty 最多变化 35%。去掉小尺度可减小模型差异，HSC Y3 的结果也更稳定，可能得益于更深的观测和更窄的 redshift distributions。作者再用现有数据允许的部分 TATT parameters 模拟 LSST Y1，发现若只拟合双参数 NLA model，S₈ 偏差可超过 5σ。这个数字描述特定模拟情景，不能当作已观测到的偏差。",
+    "note": "Match the source redshift widths before comparing surveys and repeat the model comparison with a pure E-mode statistic. Does HSC retain its apparent self-calibration advantage?",
+    "digest": "Matched analyses of three shear surveys expose the sensitivity of S₈ to alignment physics, scale selection and B-mode separation. Mock data illustrate how a model adequate for a current survey can fail at higher precision.",
+    "affiliation": "IFAE, Barcelona Institute of Science and Technology",
+    "ratings": {
+      "relevance": 4,
+      "quality": 5,
+      "impact": 5
+    }
+  },
+  {
+    "id": "2612.30948",
+    "title": "An updated CNN finder for damped Lyman-α absorbers and its impact on the one-dimensional power spectrum of the DESI Lyman-α forest",
+    "authors": "T. Tan, E. Armengaud, J. Chaves-Montero et al.",
+    "cross": false,
+    "summary": "更换 DESI DR1 Lyα forest 的 CNN-based DLA catalog 后，P₁D 拟合得到的 Δ²★ 和 n★ 保持稳定，主要变化集中在描述 absorber masking 的 nuisance parameters。",
+    "affiliation": "IRFU, CEA · Université Paris-Saclay",
+    "ratings": {
+      "relevance": 4,
+      "quality": 4,
+      "impact": 4
+    }
+  },
+  {
+    "id": "2612.30936",
+    "title": "Probabilistic Reconstruction of Cosmic Fields from Galaxy Point-Cloud Data",
+    "authors": "Oleg Savchenko, Yannick Wishaupt, Christoph Weniger",
+    "cross": false,
+    "score": 96,
+    "topic": "Field-level reconstruction",
+    "summary": "从稀疏的 galaxy catalog 出发，能否在不要求 simulator 可微的情况下，给出与观测相容的一组 initial conditions？作者直接用 graph neural network 编码 galaxy point cloud，再用 structured Gaussian neural posterior 描述 dark matter initial conditions 的条件分布。针对模拟的 galaxy catalogs，他们把抽样得到的场与真实输入逐一比较，并重新运行 simulation，检查演化后的结构能否复现原来的统计特征。这比只比较初始场的平均功率多检验了一步。\n\n在 z = 127 的初始场上，k ≲ 0.3 h/Mpc 时，transfer function 与 1 的差不超过约 0.1，cross-correlation coefficient 至少约为 0.7。在 z = 0 的重建结果中，相近的表现延伸至 k ≲ 0.5 h/Mpc。两项指标分别检查振幅和相位，说明重建能找回主要结构。但目前验证使用的是模拟样本，这些指标本身也不能保证 Gaussian posterior 在更小尺度上能正确描述不确定性。",
+    "note": "Check posterior coverage after changing the galaxy assignment model while holding the underlying phases fixed. Does the transfer function remain accurate where phase recovery degrades?",
+    "digest": "A graph network converts a sparse point catalog into a distribution over initial density fields without differentiating the simulator. Resimulations test whether the recovered information persists through nonlinear evolution.",
+    "affiliation": "GRAPPA, University of Amsterdam",
+    "ratings": {
+      "relevance": 5,
+      "quality": 4,
+      "impact": 4
+    }
+  },
+  {
+    "id": "2612.30839",
+    "title": "Non-Gaussianity from an upward step in a single-field inflationary potential and its imprint on primordial black holes and scalar-induced gravitational waves",
+    "authors": "Xiang Zhang, Zhao-Huan Yu",
+    "cross": false,
+    "summary": "Single-field inflation 中的微小 upward step 会让 curvature perturbation 的分布尾部呈指数衰减，使 PBH abundance 增加多个数量级，而 induced gravitational-wave spectrum 仅变化几个百分点。",
+    "affiliation": "Sun Yat-sen University",
+    "ratings": {
+      "relevance": 2,
+      "quality": 3,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.30738",
+    "title": "From dark-matter-deficient galaxies toward baryon-consistent clusters: a unified virial analysis of modified gravity",
+    "authors": "S. Shamari, A. Sheykhi, Emmanuel N. Saridakis",
+    "cross": false,
+    "summary": "对五个 dark-matter-deficient galaxy candidates 和 Abell 2029 的统一 virial analysis 显示，MOND、MOG 与 nonlocal gravity 从 galaxy 到 cluster 尺度给出的修正幅度明显不同。",
+    "affiliation": "Shiraz University",
+    "ratings": {
+      "relevance": 2,
+      "quality": 3,
+      "impact": 2
+    }
+  },
+  {
+    "id": "2612.30735",
+    "title": "Probing the birth spin of primordial black holes with the dark-age 21 cm monopole",
+    "authors": "Zixuan Xu",
+    "cross": false,
+    "summary": "对 7–50 MHz 的 21 cm monopole 做 forecast 后，作者发现即使能检出旋转 PBHs 造成的加热，丰度更高的非旋转 PBHs 也可在噪声范围内复现信号，因此难以确定 birth spin。",
+    "affiliation": "Luoyang Institute of Science and Technology",
+    "ratings": {
+      "relevance": 1,
+      "quality": 3,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.30731",
+    "title": "Fast Construction of Continuous Dark Matter Light Cones",
+    "authors": "Yuqi Kang, Bin Hu, Yin Li",
+    "cross": false,
+    "summary": "作者用约 281 CPU hours 和 2.9 GPU hours 构建含 18.1 亿个 particles 的 continuous dark matter light cone，所得 convergence maps 的 one-point PDFs 和 Minkowski functionals 与 HalfDome 大体一致。",
+    "affiliation": "Beijing Normal University",
+    "ratings": {
+      "relevance": 3,
+      "quality": 4,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.30725",
+    "title": "Galaxy multiplet alignments in the effective field theory of large-scale structure",
+    "authors": "Casper Vedder, Nora Elisa Chisari, Henk Hoekstra",
+    "cross": false,
+    "score": 98,
+    "topic": "EFT / Alignment bias",
+    "summary": "由相邻 galaxies 组成的 multiplets 即使没有 gravitational binding，也能作为 spin-2 tracer 测量大尺度的 intrinsic alignments 吗？作者在最大的 FLAMINGO hydrodynamical simulation 里识别 multiplets，测量它们的形状与 matter field 的 two-point 和 three-point correlations，再用 EFT 描述这些信号。他们从 third-order aperture-mass statistic 独立推断 linear alignment amplitude b_K，与线性尺度上的 two-point 结果交叉检验。如果两种测量一致，就有理由用同一个参数把不同阶的统计量联系起来，而无需为每一阶分别拟合。\n\n改变 redshift、galaxy sample 和识别算法后，两种方法得到的 b_K 仍在百分比水平上一致。计入平均 ellipticity 的差异后，模拟中 multiplets 的 alignment 比相近 number density 的观测 galaxy samples 强数倍，与 DESI DR2 multiplets 的振幅相近。但 quadratic bias parameters 和 linear Lagrangian bias 预言的符合程度比使用单个 galaxy shapes 时更差，偏差主要来自成员较少的 multiplets，因此高阶 bias 仍需单独检验。",
+    "note": "Fit the quadratic coefficients in bins of multiplicity and hold the number density fixed. Would a prior calibrated on individual galaxy shapes bias the three-point fit?",
+    "digest": "Simulated galaxy associations yield a consistent linear alignment coefficient from two- and three-point statistics. Their higher-order response, particularly for small associations, is less well described by a simple Lagrangian prescription.",
+    "affiliation": "Leiden Observatory, Leiden University",
+    "ratings": {
+      "relevance": 5,
+      "quality": 4,
+      "impact": 4
+    }
+  },
+  {
+    "id": "2612.30600",
+    "title": "Primordial Black Holes from Subdominant Phase Transitions during Inflation",
+    "authors": "Jose A. R. Cembranos, Jesús Luque, Javier Rubio",
+    "cross": false,
+    "summary": "在 inflation 期间发生次要的 first-order phase transition 时，作者发现 PBH mass 对 bubble nucleation time 呈指数依赖，部分孤立 bubbles 引起的扰动可超过 collapse threshold。",
+    "affiliation": "Universidad Complutense de Madrid",
+    "ratings": {
+      "relevance": 1,
+      "quality": 3,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.30501",
+    "title": "Breaking the First-Order Degeneracy between Type Ia Supernova Luminosity Evolution and Cosmic Distance-Duality Violations with Compact Radio Sources and Galaxy Clusters",
+    "authors": "Jian Hu, Yi Liu, Chen Wang, Jia Zhao, Liangqing Zhu, Jianping Hu",
+    "cross": false,
+    "summary": "联合 87 颗 SNe Ia、50 个 compact radio sources 和 37 个 galaxy clusters 后，各组拟合均与恒定的 SN Ia luminosity 和标准 cosmic distance duality relation 相容。",
+    "affiliation": "Dali University",
+    "ratings": {
+      "relevance": 3,
+      "quality": 4,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.30002",
+    "title": "Local and Global Host-galaxy Environments of Type Ia Supernovae from Full-spectrum Fitting",
+    "authors": "Yuhui Zhang, Xiangcun Meng, Zhengwei Liu et al.",
+    "cross": false,
+    "summary": "与采用整个 host galaxy 的平均年龄相比，用 SN Ia 附近的 local stellar age 拟合得到更明显的 age step、更小的 Hubble residual scatter，并能消除更多 mass step。",
+    "affiliation": "Yunnan Observatories, CAS",
+    "ratings": {
+      "relevance": 3,
+      "quality": 4,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.29809",
+    "title": "North+Lone Star Supernova Host Survey II: Local Host-Galaxy Metallicity and the Hubble Residuals of Type Ia Supernovae",
+    "authors": "Ann M. Isaacs, Patrick L. Kelly, J. Craig Wheeler, Wenlei Chen",
+    "cross": false,
+    "summary": "对 118 个 SN Ia host galaxies 的分析发现，按局部 oxygen abundance 分组得到的 Hubble residual step 为 −0.137 ± 0.038 mag，其显著性从按 global oxygen abundance 分组时的 1.9σ 提高到 3.8σ。",
+    "affiliation": "University of Minnesota",
+    "ratings": {
+      "relevance": 3,
+      "quality": 4,
+      "impact": 4
+    }
+  },
+  {
+    "id": "2612.29519",
+    "title": "Spectrotomographic Weak Lensing of redMaPPer Galaxy Clusters",
+    "authors": "D. Yushchenko, J. Myles, A. Amon et al.",
+    "cross": false,
+    "summary": "作者联合 DES Y3 shapes 与约 150 万个 DESI DR2 spectroscopic redshifts 测量 redMaPPer clusters 的 stacked weak lensing，得到与 photometric 方法一致的振幅比 1.00 ± 0.05。",
+    "affiliation": "Princeton University",
+    "ratings": {
+      "relevance": 4,
+      "quality": 4,
+      "impact": 4
+    }
+  },
+  {
+    "id": "2612.31355",
+    "title": "Stasis in the string landscape",
+    "authors": "Muthusamy Rajaguru, Flavio Tonioni",
+    "cross": true,
+    "summary": "作者发现，即使 modulus potential 很陡，modulus 与逐渐变轻的 particle tower 之间的能量交换仍可维持 cosmic stasis，阻止宇宙进入 radiation domination。",
+    "affiliation": "IFT, UAM–CSIC",
+    "ratings": {
+      "relevance": 1,
+      "quality": 3,
+      "impact": 2
+    }
+  },
+  {
+    "id": "2612.31337",
+    "title": "Determination of Bubble Wall Velocity from Entropy Production",
+    "authors": "Marcela Carena, Aurora Ireland, Benoit Laurent, Tong Ou, Isaac R. Wang",
+    "cross": true,
+    "summary": "在 Z₂-symmetric singlet scalar model 中，用 entropy production 预测的 bubble wall velocity 相对 WallGo 的差异中位数为 2%，低于 local thermal equilibrium approximation 的 21%。",
+    "affiliation": "Perimeter Institute for Theoretical Physics",
+    "ratings": {
+      "relevance": 1,
+      "quality": 4,
+      "impact": 4
+    }
+  },
+  {
+    "id": "2612.31140",
+    "title": "An upper bound on soft gravitational wave emission from the early Universe thermal plasma",
+    "authors": "Satyanarayan Mukhopadhyay",
+    "cross": true,
+    "summary": "作者结合 Weinberg soft graviton theorem 和 partial-wave unitarity，为早期 thermal plasma 的 soft gravitational-wave emission 推导上限，并估算了 scalar scattering 对背景谱的最大贡献。",
+    "affiliation": "Indian Association for the Cultivation of Science",
+    "ratings": {
+      "relevance": 1,
+      "quality": 4,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.31132",
+    "title": "Big Bang Nucleosynthesis Constraints on Pseudo-Dirac Neutrinos",
+    "authors": "Chee Sheng Fong, Stefano Gariazzo, Jaume Moncho, Yago Porto",
+    "cross": true,
+    "summary": "假定 flavor equilibration 并外推 electron neutrino distribution 后，作者估计 primordial helium-4 abundance 对 pseudo-Dirac neutrino mass splitting 的乐观灵敏度可达约 3 × 10⁻¹¹ eV²。",
+    "affiliation": "Universidade Federal do ABC",
+    "ratings": {
+      "relevance": 1,
+      "quality": 4,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.30255",
+    "title": "A Frontier de Sitter model in M theory",
+    "authors": "G. Bruno De Luca, Eva Silverstein, Gonzalo Torroba",
+    "cross": true,
+    "summary": "作者构建了一个 M-theory de Sitter model，估算认为在所考察的 Wilson coefficients 范围内，inhomogeneous fields 弛豫引起的修正仍不足以破坏 potential well。",
+    "affiliation": "LAPTh, Université Savoie Mont Blanc · CNRS",
+    "ratings": {
+      "relevance": 1,
+      "quality": 3,
+      "impact": 4
+    }
+  },
+  {
+    "id": "2612.29716",
+    "title": "How BBN, the CMB and PTAs can constrain the QCD epoch in the early Universe",
+    "authors": "Osvaldo Ferreira",
+    "cross": true,
+    "summary": "作者把 BBN 和 CMB 对 lepton flavor asymmetries 的限制联系到 QCD equation of state，发现 NANOGrav 15-year 数据对较大的 electron–muon asymmetry splitting 只有较弱的排斥。",
+    "affiliation": "Universidade de São Paulo",
+    "ratings": {
+      "relevance": 2,
+      "quality": 4,
+      "impact": 3
+    }
+  },
+  {
+    "id": "2612.29528",
+    "title": "A unified galaxy model for UV and H$α$ emission at z > 4 from JWST to Roman and SPHEREx",
+    "authors": "Sarah Libanore, Adam Lidz, Ely D. Kovetz",
+    "cross": true,
+    "summary": "联合拟合 HST 和 JWST 数据后，作者发现固定 halo mass 时，median star formation efficiency 随 redshift 升高而下降，UV scatter 则增大。",
+    "affiliation": "Ben-Gurion University of the Negev",
+    "ratings": {
+      "relevance": 3,
+      "quality": 4,
+      "impact": 4
+    }
+  },
+  {
+    "id": "2612.29499",
+    "title": "The Protocluster Environments of Little Red Dots",
+    "authors": "Gianluca Castignani, Rosa Calvi, Greta Toni",
+    "cross": true,
+    "summary": "作者发现 Little Red Dots 倾向于分布在 protocluster filaments 中的 group-scale halos，并沿这些视线识别出 11 个显著性为 3.2–7.4σ 的 protocluster candidates。",
+    "affiliation": "INAF · OAS Bologna",
+    "ratings": {
+      "relevance": 2,
+      "quality": 4,
+      "impact": 3
+    }
+  }
+]
