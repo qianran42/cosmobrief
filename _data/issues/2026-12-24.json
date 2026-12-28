@@ -4,35 +4,35 @@
     "title": "JWST weak-lensing analysis pipeline (JEWELS) and its application to seven galaxy clusters imaged for the PEARLS and UNCOVER surveys",
     "authors": "Miriam Golubchik, Ron Peled, Adi Zitrin, Rogier A. Windhorst, Rafael Ortiz III, Anton M. Koekemoer, Jose M. Diego, Tom J. Broadhurst, Lukas J. Furtak, Joseph F. V. Allingham, Gibson B. Bowling, Christopher J. Conselice, Norman A. Grogin, Richard Pan, Massimo Ricotti",
     "cross": false,
-    "summary": "JEWELS 流程用于分析 7 个星系团的 JWST 弱透镜信号，作者通过模拟和已有观测检验了信号恢复效果，并公开了分析程序。"
+    "summary": "作者用 JEWELS pipeline 分析 7 个 galaxy clusters 的 JWST weak lensing 信号，通过模拟和已有观测检验了信号恢复效果，并公开了分析程序。"
   },
   {
     "id": "2612.39677",
     "title": "Supermassive Black Hole--Fuzzy Dark Matter Soliton Binary System",
     "authors": "Ke Wang",
     "cross": false,
-    "summary": "超大质量黑洞若只掠过模糊暗物质孤子边缘，轨道接近开普勒轨道。若深入其内部，则可逐层剥离并最终破坏孤子。"
+    "summary": "Supermassive black hole 若只掠过 fuzzy dark matter soliton 的边缘，运动接近 Keplerian orbit。若深入内部，则可逐层剥离并最终破坏 soliton。"
   },
   {
     "id": "2612.39596",
     "title": "Strongly Lensed Images in Galaxy Clusters from Euclid DR1: A Gold Sample for High-Precision Lens Modelling",
     "authors": "Xianghao Ma, Ran Li, Xiaoyue Cao, Yicheng Lai, Dingfeng Huang, Zheng Fang, Xu Huang, Rui Li, Yunlong Yin",
     "cross": false,
-    "summary": "作者从 Euclid DR1 的 33,101 个星系团视场中筛出 1,051 个强透镜候选体，为星系团质量建模和引力放大的高红移星系研究提供样本。"
+    "summary": "作者从 Euclid DR1 的 33,101 个 galaxy cluster fields 中筛出 1,051 个 strong lens candidates，可用于 cluster mass modeling，也可借助 gravitational magnification 研究 high-z galaxies。"
   },
   {
     "id": "2612.39224",
     "title": "Quantum Machine Learning for Strong Gravitational Lens Finding: A Study of Image Encodings",
     "authors": "Farida Farsian, Francesco Schillirò, Andrea Bulgarelli, Carlo Burigana, Vincenzo Cardone, Massimo Meneghetti, Giuseppe Murante, Nicolò Parmiggiani, Alessandro Rizzo, Giuseppe Sarracino, Roberto Scaramella, Vincenzo Testa, Tiziana Trombetti, Fabio Roberto Vitello",
     "cross": false,
-    "summary": "使用学习得到的图像特征时，变分量子分类器识别强透镜的测试准确率为 92.7%，与卷积网络的 92.1% 接近。结果高度依赖图像的编码方式。"
+    "summary": "使用学习得到的 image features 时，variational quantum classifier 识别 strong lenses 的测试准确率为 92.7%，接近 CNN 的 92.1%。结果高度依赖 image encoding。"
   },
   {
     "id": "2612.39170",
     "title": "Dwarf Galaxy Reticulum II's MeerKAT L-Band Observation II: Constraining Axion-Like Particle Dark Matter",
     "authors": "Phillip Badenhorst, Wen-Qing Guo, Yin-Zhe Ma, Michael Sarkis, Qiang Yuan, Gyula I. G. Józsa, Steven Murray, Nick Houston, Roland M. Crocker",
     "cross": false,
-    "summary": "对 Reticulum II 矮星系的 MeerKAT 射电观测未发现类轴子粒子产生的额外辐射，作者据此限制了 3.6–7.0 μeV 质量区间的光子耦合强度。"
+    "summary": "对 Reticulum II dwarf galaxy 的 MeerKAT 观测未发现 axion-like particles 产生的 radio excess，作者据此限制了 3.6–7.0 μeV 质量区间的 ALP–photon coupling。"
   },
   {
     "id": "2612.39093",
@@ -41,7 +41,7 @@
     "cross": false,
     "score": 73,
     "topic": "Bispectrum",
-    "summary": "沿视线观测宇宙黎明时期的 21 cm 信号时，一个三维体积会混合多个演化阶段。Nasreen 等人对比光锥模拟与同一宇宙时刻的模拟切片，改变 X 射线加热强度和辐射源所在暗晕的质量，考察这种时间混合如何影响亮温的偏度和双谱。\n\n在快速演化阶段，光锥效应通常会压低大尺度等边和挤压构型的双谱。在弱、中、强三种加热情景下，最大压低倍数分别约为 12、25 和 50。双谱为正的阶段还会覆盖更宽的红移范围。用单一有效红移描述整段观测，可能同时误判信号的振幅和发生时间。这些数值对加热史很敏感。",
+    "summary": "沿 line of sight 观测 Cosmic Dawn 的 21 cm signal 时，同一个三维体积会混合多个演化阶段。Nasreen 等人比较 light-cone simulations 和同一时刻的 coeval snapshots，并改变 X-ray heating 强度和辐射源宿主 halo 的质量，研究这种混合如何影响 brightness temperature 的 skewness 和 bispectrum。\n\n在快速演化阶段，light-cone effect 通常会压低大尺度 equilateral 和 squeezed configurations 下的 bispectrum。在弱、中、强三种 X-ray heating 情景下，最大压低倍数分别约为 12、25 和 50。bispectrum 为正的阶段也会覆盖更宽的 redshift range。因此，用单一 effective redshift 描述整段观测，可能同时误判信号的振幅和出现时间。具体数值对 heating history 很敏感。",
     "note": "The transferable test is to compare squeezed responses in thin slices and wide redshift windows. The numerical suppression factors depend on the heating history and cannot be applied directly to galaxy PNG.",
     "digest": "A three-dimensional 21 cm survey samples different stages of cosmic dawn along the line of sight. Nasreen and collaborators compare simulated light cones with volumes evaluated at a single cosmic time to isolate how that mixing changes skewness and the bispectrum. They vary X-ray heating and the masses of the halos hosting the radiation sources.\n\nDuring rapid evolution, the light-cone signal usually has a smaller large-scale bispectrum in both squeezed and equilateral triangles. The largest suppression factors reach about 12, 25 and 50 in their weak, moderate and strong heating scenarios, respectively. The positive phase of the bispectrum also extends over a wider redshift interval. A single effective redshift can therefore misrepresent both the amplitude and timing of the signal."
   },
@@ -50,28 +50,28 @@
     "title": "Testing general relativity inside massive galaxies with resolved stellar kinematics and the first Euclid strong lenses",
     "authors": "Jing-Zhao Qi, Xin Zhang",
     "cross": false,
-    "summary": "作者联合强透镜与空间分辨恒星运动学，比较光和恒星感受到的引力。当前约束主要来自恒星运动学，Euclid 透镜样本提供了一致性检验。"
+    "summary": "作者联合 strong lensing 与 spatially resolved stellar kinematics，比较光和恒星感受到的引力。当前约束主要来自 stellar kinematics，Euclid lenses 提供了一致性检验。"
   },
   {
     "id": "2612.39678",
     "title": "Turbulent magnetic decay at low Reynolds numbers across cosmic recombination",
     "authors": "Jonathan Schiff, Axel Brandenburg",
     "cross": true,
-    "summary": "作者研究复合时期低雷诺数磁湍流的衰减，发现磁岛频繁合并会激发间歇性流体运动，并产生近似 k⁻² 的动能谱。"
+    "summary": "作者研究 recombination 期间低 Reynolds number 下磁湍流的衰减，发现 magnetic islands 的频繁合并会激发间歇性流体运动，并产生近似 k⁻² 的 kinetic energy spectrum。"
   },
   {
     "id": "2612.39419",
     "title": "A complete calculation of the inflationary one-loop power spectrum with enhanced small-scale fluctuations",
     "authors": "Matteo Braglia, Sebastián Céspedes, Lucas Pinol",
     "cross": true,
-    "summary": "完整单圈计算表明，小尺度涨落增强对长波功率谱的修正受到波数平方压制，但在小尺度上仍可借此限制振荡特征的强度。"
+    "summary": "完整的 one-loop 计算表明，小尺度涨落增强对长波 power spectrum 的修正受到 k² 压制，但在小尺度上仍可利用 perturbativity 限制 oscillatory features 的强度。"
   },
   {
     "id": "2612.39354",
     "title": "ALP-meson phenomenology: mixing, decays and scattering amplitudes",
     "authors": "Noé Duarte-González, Rafel Escribano, Pablo Sanchez-Puertas",
     "cross": true,
-    "summary": "作者在统一框架下计算类轴子粒子与介子的混合、衰变和散射，在混合关系与反应振幅中一致地计入同位旋破缺。"
+    "summary": "作者在统一框架下计算 axion-like particles 与 mesons 的 mixing、decay 和 scattering，并在 mixing 和反应振幅中一致地计入 isospin breaking。"
   },
   {
     "id": "2612.39326",
@@ -80,7 +80,7 @@
     "cross": true,
     "score": 86,
     "topic": "Inference / Selection",
-    "summary": "JWST 极高红移候选体的测光往往同时允许两种解释，一种是高红移莱曼断裂，另一种来自较低红移的星系。作者用 11 个 z ≈ 15–32 的候选体和 10 个光谱对照源，比较红移均匀先验与尺度因子均匀先验。切换到后者后，高红移解相对于低红移解的后验赔率降至原来的约 1%–18%。\n\n弱通量的处理同样关键。在 EAZY 拟合中，保留实测值时有 2 个候选体达到作者的稳健性标准。将低信噪比通量置零并保留原误差后，这个数增至 5 个。两种先验给出的概率上下界只对指定的先验族和固定似然成立。即便通过这项检验，光谱模板或噪声模型失配仍可能造成误判。",
+    "summary": "同一组 JWST photometry 既可以用 high-z Lyman break 解释，也可能对应一个 low-z galaxy。作者用 11 个 z ≈ 15–32 的候选体和 10 个 spectroscopic controls，比较对 redshift 和对 scale factor 分别取 uniform prior 的结果。改用后者后，high-z 解相对于 low-z 解的 posterior odds 降至原来的约 1%–18%。\n\n如何处理低 S/N 的 flux 同样关键。在 EAZY 拟合中，保留实测 flux 时有 2 个候选体达到稳健性标准。把微弱的 flux 置零而保留原误差后，这个数增至 5 个。两种 priors 给出的概率上下界只在指定的 prior family 和固定 likelihood 下成立。即便通过这项检验，SED templates 或 noise model 失配仍可能造成 false positives。",
     "note": "For extreme-value statistics, propagate both redshift solutions into the inferred mass distribution. A threshold on the preferred redshift alone can hide the sensitivity of the high-mass tail to the likelihood.",
     "digest": "For very distant JWST candidates, a high-redshift Lyman break can compete with a lower-redshift explanation of the same photometry. Haridasu and collaborators study eleven candidates at z ≈ 15–32 and ten spectroscopic controls. Changing from a prior uniform in redshift to one uniform in scale factor multiplies the odds of the high-redshift solution by roughly 0.01–0.18 across the competing solutions.\n\nHow the fit handles faint measurements matters too. In EAZY, two of eleven candidates clear the authors’ probability threshold when weak fluxes retain their measured values. Setting those fluxes to zero at the same uncertainty increases the count to five. The two priors bound the probability within a specified prior family for a fixed likelihood, but even a candidate that passes both checks can be a false positive."
   },
@@ -89,28 +89,28 @@
     "title": "Evolution in the UV-optical spectra of the Little Red Dots",
     "authors": "Thaisa Storchi-Bergmann, Suresh Parekh, Rogerio Riffel, Bruna L. de Castro Araujo, Augusto E. Lassen, Gabriel R. Hauschild-Roier, Pedro Candeia, Rogemar A. Riffel",
     "cross": true,
-    "summary": "作者将小红点的紫外至光学光谱分解为星暴、黑洞包层和吸积盘成分，提出包层逐渐消散、吸积盘逐步显露的演化图景。"
+    "summary": "作者把 Little Red Dots 的 UV–optical spectra 分解为 starburst、black hole envelope 和 accretion disk 三部分，提出 envelope 逐渐消散、accretion disk 逐步显露的演化图景。"
   },
   {
     "id": "2612.38051",
     "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
     "authors": "Andrius Tamošiūnas",
     "cross": true,
-    "summary": "在理论物理和数学基准上，多智能体系统的表现与成本都取决于协作方式。一种逐级检查答案一致性的方案以最佳单模型约 33%–61% 的成本取得了相近表现。"
+    "summary": "在理论物理和数学测试中，multi-agent systems 的表现和成本都取决于协作方式。名为 agreement cascade 的方案以最佳单模型约 33%–61% 的成本取得了相近表现。"
   },
   {
     "id": "2612.37830",
     "title": "Nonlinear dynamics of vortex and string networks in a pseudo-Hermitian theory",
     "authors": "R. A. Battye, S. J. Cotterill, P. Millington",
     "cross": true,
-    "summary": "数值模拟显示，包括宇宙膨胀产生的哈勃阻尼在内，足够强的摩擦可抑制赝厄米场论中涡旋和弦网络的异常动力学行为。"
+    "summary": "数值模拟显示，包括 Hubble damping 在内的摩擦作用足够强时，可以抑制 pseudo-Hermitian field theory 中 vortex 和 string networks 的异常动力学行为。"
   },
   {
     "id": "2612.37808",
     "title": "Pulsating stars as detectors of meV dark photon dark matter",
     "authors": "Jae Hyeok Chang, Kylar Greene, Taegyu Kang, Hyung Do Kim, Jaeyoung Park",
     "cross": true,
-    "summary": "作者估算暗光子暗物质对恒星脉动的影响，预报高暗物质密度环境下的脉动变星有望探测 meV 质量区间内低于现有太阳约束的动能混合。"
+    "summary": "作者估算 dark photon dark matter 对 stellar pulsations 的影响，预报高 dark matter density 环境中的 pulsating stars 有望探测 meV 质量区间内低于现有太阳约束的 kinetic mixing。"
   },
   {
     "id": "2612.37785",
@@ -119,7 +119,7 @@
     "cross": true,
     "score": 89,
     "topic": "Peculiar velocities",
-    "summary": "如果本星系群的质心位置估错了，附近星系会不会看起来像在做相干运动？Wagner 等人研究了本星系群质心周围 5 Mpc 内 78 个孤立星系的径向速度和红巨星分支顶端距离。作者选取其中 2.75 Mpc 内的 25 个星系，用嵌入膨胀宇宙背景的球对称模型同时拟合局域膨胀和本星系群的引力作用。\n\n拟合得到局域哈勃常数 72.7 ± 3.3 km s⁻¹ Mpc⁻¹，绕哈勃流的径向速度弥散为 31.1 ± 3.5 km s⁻¹。样本中未检出显著的整体流。分析还表明，质心位置偏差可以产生表观整体流，而附近大质量星系的吸引会影响局域膨胀率的估计。",
+    "summary": "如果把 Local Group 的 barycentre 放错了位置，会不会得到虚假的 bulk flow？Wagner 等人研究了距 barycentre 5 Mpc 以内的 78 个 isolated galaxies，结合 radial velocities 和 tip of the red giant branch（TRGB）测得的距离。作者选出 2.75 Mpc 以内的 25 个 galaxies，用嵌入 Friedmann background 的 spherical model 同时拟合 local expansion 和 Local Group 的引力作用。\n\n拟合得到 local Hubble constant 为 72.7 ± 3.3 km s⁻¹ Mpc⁻¹，围绕 Hubble flow 的 radial velocity dispersion 为 31.1 ± 3.5 km s⁻¹。样本中没有显著的 bulk flow。作者还发现，两种效应会影响不同的观测量。barycentre 定位偏差可以制造表观 bulk flow，而邻近 massive galaxies 的引力会影响 local expansion rate 的估计。",
     "note": "Try shifting the assumed reference frame in a mock catalogue and measuring the density–velocity dipole again. This small volume samples a particular environment, so its dispersion is a poor default for survey-scale damping.",
     "digest": "Could a coherent motion of nearby galaxies be an artifact of where we place the Local Group’s centre of mass? Wagner and collaborators examine radial velocities and distances from the tip of the red giant branch for 78 isolated galaxies within 5 Mpc. They fit the 25 galaxies within 2.75 Mpc with a spherical model that includes the Local Group’s gravity in an expanding background.\n\nThe fit gives a local expansion rate of 72.7 ± 3.3 km s⁻¹ Mpc⁻¹ and a radial velocity dispersion of 31.1 ± 3.5 km s⁻¹. The authors find no significant bulk velocity. They show how an incorrect barycentre can generate an apparent flow, while the attraction of nearby massive galaxies can bias the inferred local expansion."
   },
@@ -128,13 +128,13 @@
     "title": "Rise of the Lepto-axion: Dark Matter and Baryogenesis with Lepton Flavor Instantons, Monopoles and Sphalerons",
     "authors": "Maximilian Berbig, Seth Koren",
     "cross": true,
-    "summary": "作者研究轻子轴子与重子不对称的起源，提出受禁闭磁单极子的湮灭或轻子轴子的衰变可释放熵，缓解右手中微子带来的暗辐射限制。"
+    "summary": "作者研究 lepto-axion 和 baryon asymmetry 的起源，提出受禁闭的 magnetic monopoles 湮灭或 lepto-axion 衰变可释放熵，缓解 right-handed neutrinos 带来的 dark radiation 限制。"
   },
   {
     "id": "2612.36068",
     "title": "Quantum stress of an axion fluid",
     "authors": "Jai-chan Hwang, Donghui Jeong, Hyerim Noh",
     "cross": true,
-    "summary": "作者推导相干振荡轴子场的后牛顿流体方程，说明量子应力如何产生金斯尺度，以及振荡压强如何驱动引力势振荡。"
+    "summary": "作者用 post-Newtonian fluid equations 描述相干振荡的 axion field，说明 quantum stress 如何产生 Jeans scale，以及 pressure oscillations 如何驱动 gravitational potential 振荡。"
   }
 ]

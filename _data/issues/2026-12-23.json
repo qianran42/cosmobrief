@@ -6,7 +6,7 @@
     "cross": false,
     "score": 100,
     "topic": "EFT / Galaxy bias",
-    "summary": "Ivanov 和 Philcox 在同一套有效场论框架下计算了红移空间星系功率谱的双圈修正，以及双谱、三谱的单圈修正。暗物质应力张量的反项已能吸收所有空间非局域的紫外发散，星系统计量剩余的发散只需局域算符处理。混合随机与确定性偏置算符则可以理解为噪声关联函数对长波场的响应。\n\n固定暗物质应力张量的时间依赖后，只拟合功率谱需要 51 个自由参数，加入双谱增至 66 个，再加入三谱达到 148 个。在 z = 0.61 的 PT Challenge 模拟中，双圈模型能把星系功率谱拟合到 k = 0.39 h Mpc⁻¹，但 σ₈ 约束没有显著改善。能可靠拟合的尺度范围扩大，实际增加的增长信息仍可能有限。",
+    "summary": "Ivanov 和 Philcox 在统一的 EFT 框架下计算了 redshift space 中的 two-loop galaxy power spectrum、one-loop bispectrum 和 one-loop trispectrum。dark matter stress tensor 的 counterterms 已能吸收所有空间非局域的 UV divergences，galaxy statistics 中剩余的发散只需 local operators 处理。混合 stochastic–deterministic bias operators 则源于 noise correlators 对 long-wavelength fields 的响应。\n\n固定 dark matter stress tensor 的时间依赖后，单独拟合 power spectrum 需要 51 个自由参数，加入 bispectrum 后增至 66 个，再加入 trispectrum 达到 148 个。在 z = 0.61 的 PT Challenge simulation 中，two-loop model 能把 galaxy power spectrum 拟合到 k = 0.39 h Mpc⁻¹，但 σ₈ 约束没有显著改善。提高 kₘₐₓ 实际能增加多少独立的 growth information，仍值得检验。",
     "note": "Which nuisance directions overlap with the response to σ₈ as kₘₐₓ increases? Comparing marginalized information with the fixed-nuisance result would help distinguish parameter degeneracies from a lack of independent growth information.",
     "digest": "Ivanov and Philcox derive a consistent effective field theory for the two-loop galaxy power spectrum and the one-loop bispectrum and trispectrum in redshift space. They show that dark matter stress-tensor counterterms already absorb spatially nonlocal ultraviolet divergences. The remaining galaxy terms are local. They also connect mixed stochastic and deterministic bias operators to the way long-wavelength fields modulate noise correlations.\n\nWith the time dependence of the dark matter stress tensor fixed, the power spectrum model has 51 free parameters. Adding the bispectrum brings the total to 66, and including the trispectrum raises it to 148. At z = 0.61, the two-loop model fits the PT Challenge galaxy spectrum out to k = 0.39 h Mpc⁻¹, yet the σ₈ constraint improves little."
   },
@@ -15,63 +15,63 @@
     "title": "Bounds on 3+1 active-sterile neutrino oscillations in very low reheating scenarios",
     "authors": "Nicola Barbieri, Thejs Brinckmann, Mario Fernández Navarro, Stefano Gariazzo, Massimiliano Lattanzi, Sergio Pastor, Ofelia Pisanti",
     "cross": false,
-    "summary": "低再加热温度能抑制惰性中微子的产生，但电子中微子的耗减仍会改变中子与质子的转化率，因此仅让有效中微子数回到标准值还不足以满足原初氦丰度约束。"
+    "summary": "较低的 reheating temperature 能抑制 sterile neutrino 的产生，但 electron neutrino 的耗减仍会改变 neutron–proton conversion rates，因此即使 N_eff 恢复标准值，也未必能满足 primordial helium abundance 的约束。"
   },
   {
     "id": "2612.37548",
     "title": "Backreaction Effects on the Observed Celestial Sphere",
     "authors": "Pierre Béchaz, Francesco Ferrarin, Giovanni Marozzi",
     "cross": false,
-    "summary": "作者计算宇宙非均匀性对可观测天球演化的反作用，考察天球偏离均匀背景演化时会怎样影响哈勃常数的推断。"
+    "summary": "作者计算 cosmic inhomogeneities 对观测到的 celestial sphere 演化的 backreaction，考察这种偏离背景演化的效应如何影响 H₀ 的推断。"
   },
   {
     "id": "2612.37528",
     "title": "Black hole seeds from self-interacting dark matter I: Gravothermal evolution, the role of baryons and velocity-dependent cross sections",
     "authors": "Roberto Caiozzo, Dominic Agius, Daniele Gaggero, Gianfranco Bertone",
     "cross": false,
-    "summary": "数值模拟和自相似解显示，若暗物质自相互作用截面在高速下按速度的负四次方衰减，暗晕核心在短平均自由程阶段的坍缩会明显加快。"
+    "summary": "数值模拟和 self-similar solutions 显示，若 self-interacting dark matter 的 scattering cross section 在高速下按 v⁻⁴ 衰减，halo core 在 short-mean-free-path 阶段的坍缩会明显加快。"
   },
   {
     "id": "2612.37388",
     "title": "Probing Galaxy Cluster Outskirts with eROSITA, Planck, and SPT: Thermodynamic profiles out to $R_{200}$",
     "authors": "Alpish Srivastava, Federico De Luca, Pasquale Mazzotta, Hervé Bourdin, Iacopo Bartalucci, Thomas H. Reiprich, Angie Veronica, Ang Liu, Y. Emre Bahar, Vittorio Ghirardini, Jeremy Sanders, Esra Bulbul, Miriam E. Ramos-Ceja",
     "cross": false,
-    "summary": "联合 eROSITA 的 X 射线观测与 Planck、SPT 的 SZ 信号，作者在缺少 X 射线光谱温度剖面的情况下将星系团热力学和质量剖面重建至 R₂₀₀。"
+    "summary": "作者联合 eROSITA 的 X-ray 数据与 Planck、SPT 的 SZ signal，无需 X-ray spectroscopic temperature profiles，就能把 intracluster medium 的 thermodynamic profiles 和星系团的 mass profiles 重建至 R₂₀₀。"
   },
   {
     "id": "2612.37366",
     "title": "The Halo Tabulation Method on Multiple Galaxy Tracers",
     "authors": "Alexander Menegas, Carlos S. Frenk, Adrian Jenkins, Willem Elbers",
     "cross": false,
-    "summary": "作者将暗晕查表法扩展到多示踪体星表，并用 DESI DR1 拟合暗晕占据模型。加入发射线星系的协同效应（conformity）和次级偏置后，模拟与观测的聚类差异缩小，但仍有残差。"
+    "summary": "作者把 halo tabulation method 扩展到 multi-tracer mocks，并用 DESI DR1 拟合 HOD。加入 ELG conformity 和 secondary bias 后，模拟与观测的 clustering 更吻合，但仍有残差。"
   },
   {
     "id": "2612.37349",
     "title": "Double Thermal Inflation with a PeV-Scale Flaton: Moduli Dilution and Gravitational Wave Signatures",
     "authors": "Hyukjung Kim, Heeseung Zoe",
     "cross": false,
-    "summary": "两阶段热暴胀模型可稀释模量场遗迹。第二次退出暴胀时的引力波峰值频率约为 1.5–1.7 Hz，预报信噪比对是否计入反射粒子形成的壳层很敏感。"
+    "summary": "Double thermal inflation 可以稀释 moduli 遗迹。第二次退出 inflation 时的 gravitational-wave spectrum 在 1.5–1.7 Hz 附近达到峰值，预报的 S/N 对是否计入 reflected-particle shells 很敏感。"
   },
   {
     "id": "2612.37263",
     "title": "Primordial Black Holes from Hyperinflation to Slow-Roll Inflation and Back",
     "authors": "Amjad Ashoorioon, Navid Talebizadeh",
     "cross": false,
-    "summary": "模型预言原初黑洞质量分布在约 2.6 × 10¹⁸ 克处达到峰值。按文中采用的 Press–Schechter 估算，它们能否构成全部暗物质取决于坍缩阈值和计数约定。"
+    "summary": "模型预言 primordial black holes 的 mass function 在约 2.6 × 10¹⁸ g 处达到峰值。按文中的 Press–Schechter 估算，它们能否构成全部 dark matter 取决于 collapse threshold 和计数约定。"
   },
   {
     "id": "2612.37128",
     "title": "Probing Short-Wavelength Primordial Gravitational Waves through Scalar CMB Anisotropies",
     "authors": "Anastasios Avgoustidis, Edmund J. Copeland, Adam Moss, Juhan Raidal",
     "cross": false,
-    "summary": "波矢近乎相反的短波原初引力波能在更大尺度上产生有效应力，从而通过 CMB 标量各向异性约束原本难以直接探测的引力波谱峰。"
+    "summary": "波矢近乎相反的两列短波 primordial gravitational waves 能在更大尺度上产生 effective stress，从而通过 CMB scalar anisotropies 约束难以直接探测的谱峰。"
   },
   {
     "id": "2612.37109",
     "title": "A novel probe of axion dark energy with fast radio bursts",
     "authors": "Ke-Jia Lu, Chang Feng, Zi-Gao Dai, Filipe B. Abdalla",
     "cross": false,
-    "summary": "作者用快速射电暴的色散量约束超轻轴子暗能量，并指出在约 10⁻³² eV 的质量窗口，这种方法有望提高对低轴子丰度的灵敏度。"
+    "summary": "作者用 fast radio bursts（FRBs）的 dispersion measures 约束 ultralight axion dark energy，指出这种方法在约 10⁻³² eV 的质量窗口有望探测更低的 axion abundance。"
   },
   {
     "id": "2612.36655",
@@ -80,7 +80,7 @@
     "cross": false,
     "score": 96,
     "topic": "DESI / Reconstruction",
-    "summary": "作者用 MadEvolve 在具有真实巡天边界的模拟星表上搜索 BAO 重建算法。得到的 TWIST 用类 Wiener 滤波代替高斯平滑，对选择函数做正则化，引入二阶潮汐修正，并分两次估计位移场。在独立模拟上，各向同性伸缩参数的误差缩小 8%–11%，各向异性畸变参数的误差缩小 10%–14%。\n\n应用于 DESI DR1 亮红星系样本时，两项误差最多分别缩小 12% 和 15%。联合 CMB 与超新星数据后，对动态暗能量的偏好反而降低了 0.5σ，随超新星样本不同落在 2.0–3.3σ 之间。作者发现变化主要来自 BAO 最佳拟合值的移动，说明评价重建方法时还要跟踪中心值的稳定性。",
+    "summary": "作者用 MadEvolve 在具有真实 survey geometry 的 mock catalogues 上搜索 BAO reconstruction 算法。得到的 TWIST 用 Wiener-like filter 代替 Gaussian smoothing，对 selection function 做 regularization，引入 second-order tidal correction，并分两次估计 displacement field。在独立 mocks 上，α_iso 的误差缩小 8%–11%，α_AP 的误差缩小 10%–14%。\n\n应用于 DESI DR1 的 LRG 样本后，两个参数的误差最多分别缩小 12% 和 15%。联合 CMB 与 SN Ia 数据后，对 dynamical dark energy 的偏好反而下降了 0.5σ，随 SN Ia 样本不同落在 2.0–3.3σ 之间。作者发现这主要是因为 BAO best-fit values 发生了移动。评价 reconstruction 时，除了看误差缩小多少，还要跟踪中心值是否稳定。",
     "note": "An informative comparison would switch the filter, selection treatment and tidal correction on separately. Track shifts in the fitted distances and coverage on held-out mocks alongside the change in precision.",
     "digest": "Can a search over reconstruction algorithms recover more BAO information than standard Gaussian smoothing? The authors use MadEvolve to explore changes on mock catalogues with realistic survey boundaries. The resulting algorithm, TWIST, combines a Wiener-like filter, a regularized selection function, a second-order tidal correction and a two-pass displacement estimate. On independent mocks, errors fall by 8–11% for isotropic dilation and 10–14% for anisotropic distortion.\n\nIn the DESI DR1 luminous red galaxy sample, the reductions reach 12% and 15%, respectively. Combining the revised BAO measurements with CMB and supernova data lowers the reported preference for evolving dark energy by 0.5σ, to 2.0–3.3σ depending on the supernova sample. The authors attribute most of this change to shifts in the central BAO values."
   },
@@ -89,35 +89,35 @@
     "title": "Pop-III Stars and their Remnant Black Holes: The First Joint Constraints from JWST and LIGO-Virgo-KAGRA Stochastic Gravitational Wave Background",
     "authors": "Harsh Mehta, Mohit Raj Sah, Suvodip Mukherjee",
     "cross": false,
-    "summary": "作者联合 JWST 高红移观测与 LIGO、Virgo、KAGRA 的随机引力波背景数据，用第三星族恒星的紫外辐射和遗留黑洞两条线索共同约束其形成史。"
+    "summary": "作者联合 JWST 的 high-z 观测与 LIGO、Virgo、KAGRA 的 stochastic gravitational-wave background 数据，用 Population III stars 的 UV 辐射及其遗留的 black holes 共同约束 star formation history。"
   },
   {
     "id": "2612.36317",
     "title": "Extreme Cusp Lensing Anomalies as Probes of Dense Dark Matter Subhalos",
     "authors": "Shucheng Xiang, Daneng Yang, Siyuan Hou, Lei Lei, Guoliang Li, Yi-Zhong Fan",
     "cross": false,
-    "summary": "深度核心坍缩的暗物质子晕更容易产生极端的尖点引力透镜通量比异常，因此这类系统可用于检验子晕在哪个质量尺度发生引力热坍缩。"
+    "summary": "经历深度 core collapse 的 dark matter subhalos 更容易造成极端的 cusp flux-ratio anomalies，因此这类 strong lenses 可用于检验 subhalos 在什么质量尺度发生 gravothermal collapse。"
   },
   {
     "id": "2612.35840",
     "title": "Fast Radio Bursts as a Calibration Standard for Feedback in Cosmological Simulations",
     "authors": "Megan Wang, Shion Andrew, Haochen Wang, Ryan Raikman, Josh Borrow, Kiyoshi W. Masui",
     "cross": false,
-    "summary": "快速射电暴色散量与星系位置的交叉功率谱有望区分 FLAMINGO 模拟中的不同反馈模型，把气体分布的校准扩展到现有 X 射线观测难以覆盖的区域。"
+    "summary": "FRB dispersion measures 与 galaxy positions 的 cross-power spectrum 有望区分 FLAMINGO 模拟中的不同 feedback models，把 gas distribution 的校准扩展到现有 X-ray 观测难以覆盖的区域。"
   },
   {
     "id": "2612.35731",
     "title": "RomanXYZ III. A First Look at the Intergalactic Medium-Galaxy Connection at Cosmic Noon with Roman Grism Spectroscopy",
     "authors": "Yongda Zhu, Jiani Ding, Minghao Yue et al.",
     "cross": false,
-    "summary": "作者结合 Roman 星系光谱和 DESI 类星体吸收谱，发现 z = 0.8–1.9 的星系在 Mg II 吸收体附近聚集，并探索了星系性质与周围气体吸收的关系。"
+    "summary": "联合 Roman galaxy spectra 与 DESI quasar absorption spectra，作者发现 z = 0.8–1.9 的 galaxies 在 Mg II absorbers 附近聚集，并探讨了 galaxy properties 与周围气体吸收的关系。"
   },
   {
     "id": "2612.35703",
     "title": "Breaking the Mass-Sheet Degeneracy with Gaia Quasar Variability",
     "authors": "Namu Kroupa",
     "cross": false,
-    "summary": "作者利用 Gaia 类星体光变约束强透镜的质量片简并。要把参数误差降至 2%，关键在于处理 Gaia 与地面监测的系统偏移和透镜间的额外散布。"
+    "summary": "作者用 Gaia quasar variability 约束 strong lensing 中的 mass-sheet degeneracy。要把参数误差降到 2%，关键在于处理 Gaia 与地面监测之间的 systematic offset 和不同 lenses 之间的额外 scatter。"
   },
   {
     "id": "2612.35633",
@@ -126,7 +126,7 @@
     "cross": false,
     "score": 92,
     "topic": "Galaxy bias",
-    "summary": "即使两个暗晕的大尺度偏置相近，周围物质沿不同方向的分布也可能很不一样。作者以各暗晕的长轴为极轴，用球谐函数加权单个示踪体与物质场的傅里叶互相关。单极矩恢复通常的逐对象偏置，四极矩则区分分布沿长轴拉长还是压扁。作者先用解析高斯轮廓验证了符号约定。\n\n在 TNG300 模拟 z = 0 的中心星系中，长轴的两端无法区分，因此平均偶极矩与零相容。各类环境中的平均四极矩都为负，说明物质倾向于沿暗晕长轴延伸。随暗晕质量增加，四极矩绝对值从约 0.1 升至 1.2，节点和纤维中的信号最强。这里的参考方向是暗晕主轴，与观测视线有别。",
+    "summary": "即使两个 halos 的 large-scale bias 相近，周围物质沿不同方向的分布也可能很不一样。作者以每个 halo 的 major axis 为极轴，用 spherical harmonics 加权单个 tracer 与 matter field 的 Fourier-space cross-correlation。monopole 恢复通常的逐对象 bias，quadrupole 则能区分物质沿 major axis拉长还是压扁。作者先用解析 Gaussian profiles 验证了符号约定。\n\n在 TNG300 模拟 z = 0 的 central galaxies 中，major axis 的两端无法区分，因此平均 dipole 与零相容。各类环境中的平均 quadrupole 都为负，说明物质倾向于沿 halo 的 major axis 延伸。随 halo mass 增加，quadrupole 的绝对值从约 0.1 升至 1.2，在 nodes 和 filaments 中最强。这里的参考方向是 halo major axis，与观测的 line of sight 有别。",
     "note": "The estimator uses each halo’s own axis. To relate it to a redshift-space quadrupole, model how shape selection changes the distribution of orientations relative to the observer.",
     "digest": "Two halos with similar large-scale bias can sit in very different tidal environments. Soto-Suárez and collaborators measure that direction dependence by weighting each halo’s Fourier-space correlation with the matter field using spherical harmonics aligned with its major axis. The monopole recovers ordinary object-by-object bias. Tests on Gaussian profiles show that elongated and flattened distributions give opposite signs for the quadrupole.\n\nFor central galaxies in TNG300 at z = 0, the mean dipole is consistent with zero, as expected when the two ends of an axis are indistinguishable. The mean quadrupole is negative in every environment, indicating preferential elongation along the halo major axis. Its magnitude rises from about 0.1 to 1.2 over the mass range studied and is strongest in nodes and filaments."
   },
@@ -135,35 +135,35 @@
     "title": "Identifying extremely high-redshift black holes with LISA",
     "authors": "Sophia Yi, Valerio De Luca, Loris Del Grosso, Gabriele Franciolini, Konstantinos Kritos, Emanuele Berti",
     "cross": false,
-    "summary": "计入弱透镜误差后，作者预报 LISA 仍有机会识别红移接近 100、质量为数万太阳质量的黑洞并合，并用红移分布区分不同原初双星形成机制。"
+    "summary": "计入 weak lensing 的不确定性后，作者预报 LISA 仍有机会识别 z 接近 100、质量为数万 M☉ 的 black hole mergers，并用 redshift distribution 区分不同的 primordial binary 形成机制。"
   },
   {
     "id": "2612.37732",
     "title": "On the naturalness of gravitational waves from strong first-order phase transitions",
     "authors": "Fabio Bernardo, Andrea Ianniccari, Antonio Junior Iovino, Philipp Schicho",
     "cross": true,
-    "summary": "强一级相变产生的引力波信号对模型参数很敏感。作者推导规范不变的有效势和成核率，解释这种敏感性为何也可能使探测结果精确限制特定参数组合。"
+    "summary": "强烈的 first-order phase transition 产生的 gravitational-wave signal 对模型参数很敏感。作者推导 gauge-invariant effective potential 和 nucleation rate，解释为何这种敏感性有助于精确限制特定参数组合。"
   },
   {
     "id": "2612.37658",
     "title": "How fast does an orbiting companion erode a dark matter spike? Depletion timescales and dynamical friction from $N$-body simulations",
     "authors": "Francesca Scarcella, Bradley J. Kavanagh",
     "cross": true,
-    "summary": "N 体模拟显示，绕行伴星逐渐耗尽黑洞附近的暗物质密度尖峰后，动力摩擦不再随局域密度同步变化，需追踪整个相空间分布。"
+    "summary": "N-body simulations 显示，伴星逐渐耗尽 black hole 附近的 dark matter spike 后，dynamical friction 不再随 local density 同步变化，需追踪完整的 phase-space distribution。"
   },
   {
     "id": "2612.37416",
     "title": "Distributed sequential simulation-based inference for massive black hole binaries",
     "authors": "Huifang Lyu, James Alvey, Philippa S. Cole, Valerie Domcke, Paraskevas Lampropoulos, Mauro Pieroni, Christoph Weniger",
     "cross": true,
-    "summary": "分布式序贯模拟推断能联合分析相互重叠的大质量黑洞双星信号。作者在两个和三个信号的测试中发现，所需模拟数随信号源数量温和增加。"
+    "summary": "Distributed sequential simulation-based inference 可以联合分析相互重叠的 massive black hole binary 信号。在双源和三源测试中，模拟需求随信号源数量温和增加。"
   },
   {
     "id": "2612.37393",
     "title": "Flattened Axion Monodromy Inflation in the Large Volume Scenario",
     "authors": "Michele Cicoli, Francesco Cominelli, Alexander Westphal",
     "cross": true,
-    "summary": "在大体积紧致化情景下，轴子单值延拓暴胀势变平，使标量谱指数约为 0.965 时预言的张标比从约 0.07 降至 0.047。"
+    "summary": "在 Large Volume Scenario 下，axion monodromy inflation 的势能曲线变平，使 n_s ≈ 0.965 时预言的 tensor-to-scalar ratio 从约 0.07 降至 0.047。"
   },
   {
     "id": "2612.37245",
@@ -172,7 +172,7 @@
     "cross": true,
     "score": 79,
     "topic": "Inference",
-    "summary": "如果一个网络同时学习物理过程和探测器响应，更新其中一段理论计算可能要重做整套模拟。作者提出 TI-SBI，把中间物理状态的发生概率与给定该状态时的观测响应拆开。只要中间变量充分描述了下游响应对上游过程的依赖，就可以更新理论计算并复用已经训练好的响应模型。\n\n在希格斯产生模拟中，作者用三个描述部分子簇射的变量作为条件，更新辐射模型时无需重新训练。若仍按旧辐射分布平均，推断出的产生率偏移连方向都会算反。在把引力波信号注入实测噪声的另一项测试中，更精细的波形能否改善双星取向估计，还取决于数据压缩时是否保留了相应信息。",
+    "summary": "如果一个 neural network 同时学习物理过程和 detector response，更新一段理论计算就可能要重做整套模拟。作者提出 theory-improved simulation-based inference（TI-SBI），把 intermediate state 的发生概率与给定该状态时的 conditional response 拆开。只要中间变量充分保留了下游响应对上游过程的依赖，就能更新理论计算并复用训练好的 response model。\n\n在 Higgs production 模拟中，作者用三个描述 parton shower 的变量作为条件，更新 radiation model 时无需重新训练。若仍按旧的 radiation patterns 取平均，推断出的 production rate 偏移连方向都会算反。另一项测试把 gravitational waves 注入实测噪声。更精细的 waveform 能否改善对 binary orientation 的估计，还取决于 data compression 是否保留了相关信息。",
     "note": "For survey selection, a useful stress test is to recalibrate the response at one cosmology and vary the input clustering. Residual changes at fixed intermediate variables would identify what the conditioning set misses.",
     "digest": "A network trained on a complete simulation can tie a detector calibration to one particular theory of how events are produced. Ngairangbam and Spannowsky separate the probability of an intermediate physical state from the response conditional on that state. The resulting likelihood lets them update a calculable stage and reuse a learned response if the intermediate variables capture the relevant dependencies.\n\nIn a simulated Higgs analysis, conditioning the response on three parton-shower properties lets the authors revise the radiation model without retraining. Averaging over the original radiation patterns predicts the wrong direction of the rate shift. In a second test using gravitational waves injected into measured noise, the choice of data compression determines whether a more accurate waveform improves the inferred binary orientation."
   },
@@ -181,69 +181,69 @@
     "title": "Impact of Dark-Matter Subhalos on Relaxation and Extreme-Mass-Ratio Inspiral Formation",
     "authors": "Chen Feng, Mu-Chun Chen",
     "cross": true,
-    "summary": "致密暗物质子晕能加快星系核内的轨道弛豫。在基准模型最初 10 万年内，致密天体补给增加使极端质量比旋近事件的平均发生率升至原来的 3.75 倍。"
+    "summary": "致密的 dark matter subhalos 能加快 galactic nuclei 中的 orbital relaxation。在基准模型最初 10⁵ 年里，compact objects 的补给增加使 extreme mass-ratio inspiral（EMRI）的平均发生率升至原来的 3.75 倍。"
   },
   {
     "id": "2612.37125",
     "title": "Starobinsky Natural$^2$ Inflation",
     "authors": "M. Curia, L. Delle Rose, M. De Vito, A. Racioppi",
     "cross": true,
-    "summary": "作者研究带非最小耦合的自然暴胀模型，发现适当的耦合强度能缓解慢滚条件受到的限制，使低于普朗克尺度的周期参数也可与观测相容。"
+    "summary": "在 natural inflation 模型中，适当的 non-minimal coupling 能缓解 slow-roll conditions 受到的限制，使低于 Planck scale 的 periodicity scale 也能与观测相容。"
   },
   {
     "id": "2612.36940",
     "title": "How isotropic is the nanohertz sky? Anisotropies and their detectability with pulsar timing arrays",
     "authors": "Giulia Cusin, Cyril Pitrou",
     "cross": true,
-    "summary": "预报显示，若脉冲星计时精度达到 30 ns 且噪声已知，SKAO 计时阵列有望在十年内以约 4 的信噪比检出未分辨引力波源的散粒噪声。"
+    "summary": "预报显示，若 pulsar timing precision 达到 30 ns 且噪声已知，SKAO pulsar timing array 有望在十年内以约 4 的 S/N 检出未分辨 gravitational-wave sources 的 shot noise。"
   },
   {
     "id": "2612.36746",
     "title": "The Origin of High-Energy Neutrinos in Starburst Galaxies and non-jetted Active Galactic Nuclei",
     "authors": "Enrico Peretti",
     "cross": true,
-    "summary": "这篇综述比较星暴星系与无喷流活动星系核中的粒子加速和相互作用环境，讨论伽马射线吸收如何影响高能中微子源的多信使识别。"
+    "summary": "这篇综述比较 starburst galaxies 与 non-jetted AGN 中的 particle acceleration 和相互作用环境，讨论 gamma-ray absorption 如何影响对 high-energy neutrino sources 的多信使识别。"
   },
   {
     "id": "2612.35969",
     "title": "Dwarfs in nearby voids: results of SALT spectroscopy - II",
     "authors": "S.A.Pustilnik, A.Y.Kniazev, A.L.Tepliakova, Y.A.Perepelitsyna",
     "cross": true,
-    "summary": "SALT 光谱复测发现 7 个候选矮星系的原有径向速度有误，实际并不属于近邻空洞。作者还讨论了两个金属丰度异常的星系与冷气体吸积的关系。"
+    "summary": "SALT 光谱复测发现 7 个候选 dwarf galaxies 的 radial velocities 有误，实际并不属于 nearby voids。作者还探讨了另外两个星系的异常 metallicity 是否与 cold accretion 有关。"
   },
   {
     "id": "2612.35891",
     "title": "Galactic constraints on dark matter forces",
     "authors": "P. B. Barbosa, E. Boero, S. Landau, A. Martínez-Pedreño, C. J. A. P. Martins, M. T. Murphy",
     "cross": true,
-    "summary": "银河系内精细结构常数的测量单独给出的暗物质长程第五力限制较弱。加入质子与电子质量比数据后，在额外假设下可达到与实验室相近的约束水平。"
+    "summary": "仅用银河系内 fine-structure constant 的测量，对 dark matter long-range fifth force 的限制较弱。加入 proton-to-electron mass ratio 数据后，在额外假设下可达到与实验室相近的约束水平。"
   },
   {
     "id": "2612.35744",
     "title": "Cosmological Implications of the Interacting Metastability in Emergent Dark Energy",
     "authors": "Himanshu Chaudhary, Salvatore Capozziello, Dhruba Jyoti Gogoi, G. Mustafa, Chengxun Yuan",
     "cross": true,
-    "summary": "部分数据在统计上偏好作者研究的涌现暗能量模型，但所有数据组合给出的暗扇区相互作用参数都在 1σ 内与零相容，哈勃常数张力也依然存在。"
+    "summary": "部分数据在统计上偏好文中的 emergent dark energy model，但所有数据组合给出的 dark-sector coupling 都在 1σ 内与零相容，Hubble tension 仍未解决。"
   },
   {
     "id": "2612.35667",
     "title": "Fast intermediate-mass black hole growth via repeated mergers of Population III and II stellar black holes",
     "authors": "Manuel Arca Sedda, Alessandro Lupi",
     "cross": true,
-    "summary": "作者提出，早期第三星族恒星留下的黑洞可被稍后形成的星团俘获，经多次并合快速长成约一万太阳质量的中等质量黑洞，从而降低对持续高速吸积的要求。"
+    "summary": "作者提出，Population III stars 留下的 black holes 可被稍后形成的 star clusters 俘获，经多次并合迅速长成约 10⁴ M☉ 的 intermediate-mass black holes，从而降低对持续高速 accretion 的要求。"
   },
   {
     "id": "2612.35644",
     "title": "Low recoil energy direct detection of dark disk and solar system trapped dark matter",
     "authors": "Raghuveer Garani, Thomas Hambye, Jorge Peñarrubia",
     "cross": true,
-    "summary": "假想暗盘和被太阳引力俘获的低速暗物质都会增加低能反冲事例。在某些轻媒介子情景下，预期事例数可提高一个数量级以上。"
+    "summary": "假想的 dark disk 和太阳引力俘获的低速 dark matter 都会增加低能 recoil events。在某些 light mediator 情景下，预期事例数可提高一个数量级以上。"
   },
   {
     "id": "2612.35634",
     "title": "Towards a theory of dissipative Dark Matter II: exact results",
     "authors": "Garance Lankester--Broche, Josef Pradler",
     "cross": true,
-    "summary": "作者对六种耗散型自相互作用暗物质情景中的自由辐射散射做量子力学计算，给出可直接用于估算宏观冷却率的能量损失公式。"
+    "summary": "作者在六种 dissipative self-interacting dark matter 情景下对 free-free radiative scattering 做量子力学计算，给出可直接用于估算宏观 cooling rates 的能量损失公式。"
   }
 ]
