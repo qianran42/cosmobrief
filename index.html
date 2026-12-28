@@ -36,6 +36,13 @@ dialog{color:inherit;background:var(--bg);border:1px solid var(--line);padding:2
 .abstract-body{border-left:2px solid var(--line);margin-top:9px;padding:2px 0 2px 16px;overflow-wrap:anywhere}
 .original{font-family:Georgia,"Times New Roman",serif;font-size:1.08rem;line-height:1.65;color:var(--text);white-space:pre-line;margin:0 0 9px}
 .abstract-body a{color:var(--accent)}.fallback{margin:10px 0 3px}.links{margin-top:10px}
+.affiliation{margin-top:2px;font-size:.84rem;line-height:1.5}
+.ratings{margin:10px 0 0;display:flex;flex-wrap:wrap;gap:4px 20px;color:var(--muted);font-size:.84rem;font-variant-numeric:tabular-nums}
+.ratings span{white-space:nowrap}.ratings b{color:var(--fg);font-weight:600;margin-left:4px}
+.ratings span:first-child b{color:var(--accent)}
+.scale{margin:0 0 10px}.scale summary{width:fit-content;color:var(--accent);gap:6px}
+.scale summary::before{content:'+'}.scale[open] summary::before{content:'−'}.scale p{max-width:72ch;margin:4px 0}
+@media(max-width:500px){.ratings{font-size:.78rem;column-gap:12px}.ratings b{margin-left:2px}.affiliation{font-size:.8rem}}
 </style>
 </head>
 <body>
@@ -47,18 +54,20 @@ dialog{color:inherit;background:var(--bg);border:1px solid var(--line);padding:2
 <button id="theme" title="Toggle theme" aria-label="Toggle theme"><svg viewBox="0 0 24 24"><path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/></svg></button>
 </div>
 </header>
-<input type="search" id="find" hidden aria-label="Search all issues" placeholder="Search in English or Chinese, by author or arXiv ID">
+<input type="search" id="find" hidden aria-label="Search all issues" placeholder="Search papers, authors, affiliations or arXiv IDs">
 <main>
 <p class="small" hidden id="error">Could not refresh. Showing the last available issue. <a href="https://arxiv.org/list/astro-ph.CO/new">Check arXiv</a></p>
-<div id="day"><h1 id="title">December 25, 2026</h1><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg><select id="issue" aria-label="Choose issue"></select></div>
+<div id="day"><h1 id="title">December 25, 2026</h1><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg><select id="issue" aria-label="Choose one of the latest five issues"></select></div>
 <p id="caption" aria-live="polite">Daily arXiv · astro-ph.CO</p>
 <nav aria-label="Reading lists"><div class="tabs"><button data-view="picks" aria-pressed="true">Picks</button><button data-view="all">All papers</button><button data-view="saved">Saved</button></div><label id="unread"><input type="checkbox" id="filter">Unread</label></nav>
-<section id="feed"><article><div class="topic">kSZ / Velocities</div><h2><a href="https://arxiv.org/abs/2612.40305">Multi-Tracer Analysis of Galaxy Clustering and the Kinetic Sunyaev-Zel'dovich Effect for Future Cosmological Surveys</a></h2><div class="meta">Zhuoyang Li, Yi Zheng</div><div lang="zh-Hans" class="summary"><p class="desc">Galaxy clustering 和 kSZ 都能探测 velocity field。把两者联合起来，能额外提取多少信息？Li 和 Zheng 用 nonlinear model 描述 redshift-space galaxy clustering 和 galaxy–kSZ cross-power spectrum，比较了标准 BAO + RSD、ShapeFit 和 full-shape analysis。Fisher forecast 显示，DESI 联合 CMB-S4 后，对 dynamical dark energy parameters 的约束最多可改善约 20%。</p><p class="desc">增益有两个来源。两个 tracers 覆盖同一片 survey volume，可以部分抵消 cosmic variance。另一方面，density field 和 velocity field 的非线性演化带来不同的 scale dependence，有助于打破 optical depth 与 growth rate 之间的 degeneracy。增益取决于 sky overlap、galaxy number density 和 CMB noise。作者对 galaxy bias 和 nonlinear velocities 做了简化，仍需用 realistic mocks 检验。</p></div><a href="https://arxiv.org/abs/2612.40305">English abstract on arXiv</a><details><summary>Reading note</summary>To isolate the source of the gain, compare forecasts with and without the cross-covariance, then vary the optical-depth prior. Distance-based velocity measurements have a different calibration uncertainty.</details><a href="https://arxiv.org/pdf/2612.40305">PDF</a></article>
-<article><div class="topic">DESI / BAO</div><h2><a href="https://arxiv.org/abs/2612.40422">Measuring the redshift derivatives of cosmic distances using baryon acoustic oscillations</a></h2><div class="meta">Gong-Bo Zhao</div><div lang="zh-Hans" class="summary"><p class="desc">用一个 effective redshift 代表整个 redshift bin，会丢掉多少距离随 redshift 演化的信息？Zhao 在常规 galaxy pair counts 之外，还计算了 pair counts 的 first redshift moment，借此追踪 BAO peak 在 bin 内的移动。这样就能分别估计 transverse distance 和 radial distance 对 redshift 的导数，无需预先指定 expansion history 的参数形式。作者用 light-cone mocks 检验了这个 estimator。</p><p class="desc">DESI DR1 测得的 10 个 distance slopes 均与 Planck ΛCDM 相容。横向 comoving distance 对 redshift 的导数与 Hubble distance 之比 D_M′/D_H 为 1.17 ± 0.13，与 spatial flatness 预期的 1 相容。采用宽松的 priors 时，加入这些 slopes 后，BAO-only 的 w₀–wₐ 95% contour 面积的倒数增加了 50%，相当于面积缩小约三分之一。</p></div><a href="https://arxiv.org/abs/2612.40422">English abstract on arXiv</a><details><summary>Reading note</summary>Check how the analysis models the covariance of distances and slopes measured from the same pairs. A similar redshift weight could test the effective-redshift approximation for velocity multipoles.</details><a href="https://arxiv.org/pdf/2612.40422">PDF</a></article>
-<article><div class="topic">Lensing / Reconstruction</div><h2><a href="https://arxiv.org/abs/2612.40901">Analytic Matter Power Spectrum Inference</a></h2><div class="meta">Shiming Gu, Ziang Yan, Ludovic van Waerbeke</div><div lang="zh-Hans" class="summary"><p class="desc">Cosmic shear 沿 line of sight 叠加了不同距离处的 matter fluctuations。如何把观测到的差异定位到具体的物理尺度？Gu 等人从 tomographic cosmic shear 反演三维 matter power spectrum。固定 projection geometry、growth history 和 covariance 后，Gaussian log-likelihood 是 band powers 的二次函数，加上 regularization 就能直接求解。</p><p class="desc">构建好 projection operator 后，每次 reconstruction 连同 covariance propagation 都不到一秒。在 noiseless tests 中，0.04 &lt; k &lt; 1.7 Mpc⁻¹ 范围内的 fractional residuals 低于 2.5%。但在 KiDS-Legacy 数据里，大尺度功率对 covariance 的选取很敏感。在已验证的范围内，两种 reconstruction 都没有发现相对于 dark-matter-only 基准的 power suppression 随 k 持续增强。</p></div><a href="https://arxiv.org/abs/2612.40901">English abstract on arXiv</a><details><summary>Reading note</summary>The speed makes this a useful sensitivity test. Vary the covariance and regularization independently before extrapolating the method to the much longer wavelengths used for local PNG.</details><a href="https://arxiv.org/pdf/2612.40901">PDF</a></article>
-<article><div class="topic">DESI / Geometry</div><h2><a href="https://arxiv.org/abs/2612.40706">Differential Alcock-Paczyński-Ethrington tests: Joint analysis using a Gaussian Process based semi-parametric approach</a></h2><div class="meta">Pankaj Chavan, Tapomoy Guha Sarkar</div><div lang="zh-Hans" class="summary"><p class="desc">不同的 expansion histories 可能在某个 redshift 给出相同的 Alcock–Paczyński（AP）ratio。作者以 z = 0.51 为 pivot，追踪 AP ratio 相对于拟合的 flat ΛCDM model 如何随 redshift 变化。DESI DR2 的 anisotropic BAO 数据显示，从 pivot 到 z ≈ 1 附近的谷底，relative AP distortion 下降约 9%。</p><p class="desc">作者用 Gaussian process 联合重建 differential AP statistic 和 distance-duality relation，保留两者的 covariance。取对数后相加，transverse BAO distance 恰好消去。在 z ≈ 0.8 处，SN Ia distance 落在两种 BAO distance 估计之间的 posterior probability 达到 97%–98%。这个概率描述的是距离排序。对于 AP 曲线的谷底，两种 resampling 方法给出的 local significance 分别为 2.8σ 和 2.0σ。</p></div><a href="https://arxiv.org/abs/2612.40706">English abstract on arXiv</a><details><summary>Reading note</summary>The ordering probability and the significance of the dip answer different questions. Check how the pivot and the search over redshift affect any global claim about evolving dark energy.</details><a href="https://arxiv.org/pdf/2612.40706">PDF</a></article></section>
+<section id="feed"><article><div class="topic">kSZ / Velocities</div><h2><a href="https://arxiv.org/abs/2612.40305">Multi-Tracer Analysis of Galaxy Clustering and the Kinetic Sunyaev-Zel'dovich Effect for Future Cosmological Surveys</a></h2><div class="meta">Zhuoyang Li, Yi Zheng</div><div class="meta affiliation">First author affiliation · Tsinghua University</div><div class="ratings" role="group" aria-label="Editorial ratings out of five"><span>Relevance <b>5/5</b></span><span>Quality <b>4/5</b></span><span>Field impact <b>4/5</b></span></div><div lang="zh-Hans" class="summary"><p class="desc">Galaxy clustering 和 kSZ 都能探测 velocity field。把两者联合起来，能额外提取多少信息？Li 和 Zheng 用 nonlinear model 描述 redshift-space galaxy clustering 和 galaxy–kSZ cross-power spectrum，比较了标准 BAO + RSD、ShapeFit 和 full-shape analysis。Fisher forecast 显示，DESI 联合 CMB-S4 后，对 dynamical dark energy parameters 的约束最多可改善约 20%。</p><p class="desc">增益有两个来源。两个 tracers 覆盖同一片 survey volume，可以部分抵消 cosmic variance。另一方面，density field 和 velocity field 的非线性演化带来不同的 scale dependence，有助于打破 optical depth 与 growth rate 之间的 degeneracy。增益取决于 sky overlap、galaxy number density 和 CMB noise。作者对 galaxy bias 和 nonlinear velocities 做了简化，仍需用 realistic mocks 检验。</p></div><a href="https://arxiv.org/abs/2612.40305">English abstract on arXiv</a><details><summary>Reading note</summary>To isolate the source of the gain, compare forecasts with and without the cross-covariance, then vary the optical-depth prior. Distance-based velocity measurements have a different calibration uncertainty.</details><a href="https://arxiv.org/pdf/2612.40305">PDF</a></article>
+<article><div class="topic">DESI / BAO</div><h2><a href="https://arxiv.org/abs/2612.40422">Measuring the redshift derivatives of cosmic distances using baryon acoustic oscillations</a></h2><div class="meta">Gong-Bo Zhao</div><div class="meta affiliation">First author affiliation · CASSACA, National Astronomical Observatories, CAS</div><div class="ratings" role="group" aria-label="Editorial ratings out of five"><span>Relevance <b>5/5</b></span><span>Quality <b>4/5</b></span><span>Field impact <b>5/5</b></span></div><div lang="zh-Hans" class="summary"><p class="desc">用一个 effective redshift 代表整个 redshift bin，会丢掉多少距离随 redshift 演化的信息？Zhao 在常规 galaxy pair counts 之外，还计算了 pair counts 的 first redshift moment，借此追踪 BAO peak 在 bin 内的移动。这样就能分别估计 transverse distance 和 radial distance 对 redshift 的导数，无需预先指定 expansion history 的参数形式。作者用 light-cone mocks 检验了这个 estimator。</p><p class="desc">DESI DR1 测得的 10 个 distance slopes 均与 Planck ΛCDM 相容。横向 comoving distance 对 redshift 的导数与 Hubble distance 之比 D_M′/D_H 为 1.17 ± 0.13，与 spatial flatness 预期的 1 相容。采用宽松的 priors 时，加入这些 slopes 后，BAO-only 的 w₀–wₐ 95% contour 面积的倒数增加了 50%，相当于面积缩小约三分之一。</p></div><a href="https://arxiv.org/abs/2612.40422">English abstract on arXiv</a><details><summary>Reading note</summary>Check how the analysis models the covariance of distances and slopes measured from the same pairs. A similar redshift weight could test the effective-redshift approximation for velocity multipoles.</details><a href="https://arxiv.org/pdf/2612.40422">PDF</a></article>
+<article><div class="topic">Lensing / Reconstruction</div><h2><a href="https://arxiv.org/abs/2612.40901">Analytic Matter Power Spectrum Inference</a></h2><div class="meta">Shiming Gu, Ziang Yan, Ludovic van Waerbeke</div><div class="meta affiliation">First author affiliation · Tsung-Dao Lee Institute, Shanghai Jiao Tong University</div><div class="ratings" role="group" aria-label="Editorial ratings out of five"><span>Relevance <b>5/5</b></span><span>Quality <b>4/5</b></span><span>Field impact <b>4/5</b></span></div><div lang="zh-Hans" class="summary"><p class="desc">Cosmic shear 沿 line of sight 叠加了不同距离处的 matter fluctuations。如何把观测到的差异定位到具体的物理尺度？Gu 等人从 tomographic cosmic shear 反演三维 matter power spectrum。固定 projection geometry、growth history 和 covariance 后，Gaussian log-likelihood 是 band powers 的二次函数，加上 regularization 就能直接求解。</p><p class="desc">构建好 projection operator 后，每次 reconstruction 连同 covariance propagation 都不到一秒。在 noiseless tests 中，0.04 &lt; k &lt; 1.7 Mpc⁻¹ 范围内的 fractional residuals 低于 2.5%。但在 KiDS-Legacy 数据里，大尺度功率对 covariance 的选取很敏感。在已验证的范围内，两种 reconstruction 都没有发现相对于 dark-matter-only 基准的 power suppression 随 k 持续增强。</p></div><a href="https://arxiv.org/abs/2612.40901">English abstract on arXiv</a><details><summary>Reading note</summary>The speed makes this a useful sensitivity test. Vary the covariance and regularization independently before extrapolating the method to the much longer wavelengths used for local PNG.</details><a href="https://arxiv.org/pdf/2612.40901">PDF</a></article>
+<article><div class="topic">DESI / Geometry</div><h2><a href="https://arxiv.org/abs/2612.40706">Differential Alcock-Paczyński-Ethrington tests: Joint analysis using a Gaussian Process based semi-parametric approach</a></h2><div class="meta">Pankaj Chavan, Tapomoy Guha Sarkar</div><div class="meta affiliation">First author affiliation · BITS Pilani</div><div class="ratings" role="group" aria-label="Editorial ratings out of five"><span>Relevance <b>4/5</b></span><span>Quality <b>3/5</b></span><span>Field impact <b>3/5</b></span></div><div lang="zh-Hans" class="summary"><p class="desc">不同的 expansion histories 可能在某个 redshift 给出相同的 Alcock–Paczyński（AP）ratio。作者以 z = 0.51 为 pivot，追踪 AP ratio 相对于拟合的 flat ΛCDM model 如何随 redshift 变化。DESI DR2 的 anisotropic BAO 数据显示，从 pivot 到 z ≈ 1 附近的谷底，relative AP distortion 下降约 9%。</p><p class="desc">作者用 Gaussian process 联合重建 differential AP statistic 和 distance-duality relation，保留两者的 covariance。取对数后相加，transverse BAO distance 恰好消去。在 z ≈ 0.8 处，SN Ia distance 落在两种 BAO distance 估计之间的 posterior probability 达到 97%–98%。这个概率描述的是距离排序。对于 AP 曲线的谷底，两种 resampling 方法给出的 local significance 分别为 2.8σ 和 2.0σ。</p></div><a href="https://arxiv.org/abs/2612.40706">English abstract on arXiv</a><details><summary>Reading note</summary>The ordering probability and the significance of the dip answer different questions. Check how the pivot and the search over redshift affect any global claim about evolving dark energy.</details><a href="https://arxiv.org/pdf/2612.40706">PDF</a></article></section>
 </main>
-<footer><a href="https://arxiv.org/list/astro-ph.CO/recent" target="_blank" rel="noopener">arXiv · astro-ph.CO</a> &nbsp;·&nbsp; New submissions and cross-lists. Reading history stays in this browser.<br>English abstracts load on demand from DataCite or arXiv.</footer>
+<footer><details class="scale"><summary>How ratings work</summary>
+<p>Each score is an editorial estimate from 1 to 5. Relevance measures the fit to this feed’s research interests. Quality reflects how well the methods, checks and limitations support the conclusions. Field impact estimates how widely the result or method could change research practice.</p>
+<p>1 indicates limited support or reach, 3 is solid and 5 is exceptional. These ratings reflect the available preprint evidence. They are provisional and independent of your keyword settings. Affiliations show the first listed institution of the first named author.</p></details><a href="https://arxiv.org/list/astro-ph.CO/recent" target="_blank" rel="noopener">arXiv · astro-ph.CO</a> &nbsp;·&nbsp; New submissions and cross-lists. Reading history stays in this browser.<br>English abstracts load on demand from DataCite or arXiv.</footer>
 <dialog id="prefs"><form id="options">
 <div class="row"><h2>Reading preferences</h2><button id="close" type="button" aria-label="Close">Close</button></div>
 <p class="small">Picks favor large-scale structure, primordial non-Gaussianity, survey systematics, velocities and inference. Adjust the shortlist with comma-separated terms.</p>
@@ -207,15 +216,556 @@ const tokens=s=>s.split(',').map(norm).filter(Boolean);
 function get(key,fallback){try{return JSON.parse(localStorage.getItem('cosmobrief.'+key))??fallback}catch{return fallback}}
 function put(key,value){try{localStorage.setItem('cosmobrief.'+key,JSON.stringify(value))}catch{$('caption').textContent='Browser storage unavailable. Changes last for this visit.'}}
 const fmt=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'UTC'});
-let days=Object.keys(archive).sort().reverse();
+// Metadata for the three original issues. Subsequent issues carry these fields inline.
+const originalMetadata={
+ "2612.37701": {
+  "affiliation": "MIT · Center for Theoretical Physics",
+  "ratings": {
+   "relevance": 5,
+   "quality": 5,
+   "impact": 5
+  }
+ },
+ "2612.37631": {
+  "affiliation": "IFIC, CSIC–Universitat de València",
+  "ratings": {
+   "relevance": 1,
+   "quality": 4,
+   "impact": 3
+  }
+ },
+ "2612.37548": {
+  "affiliation": "University of Pisa",
+  "ratings": {
+   "relevance": 2,
+   "quality": 3,
+   "impact": 3
+  }
+ },
+ "2612.37528": {
+  "affiliation": "SISSA",
+  "ratings": {
+   "relevance": 1,
+   "quality": 4,
+   "impact": 4
+  }
+ },
+ "2612.37388": {
+  "affiliation": "University of Rome Tor Vergata",
+  "ratings": {
+   "relevance": 2,
+   "quality": 4,
+   "impact": 4
+  }
+ },
+ "2612.37366": {
+  "affiliation": "Durham University",
+  "ratings": {
+   "relevance": 4,
+   "quality": 4,
+   "impact": 4
+  }
+ },
+ "2612.37349": {
+  "affiliation": "Lunit Inc.",
+  "ratings": {
+   "relevance": 1,
+   "quality": 3,
+   "impact": 2
+  }
+ },
+ "2612.37263": {
+  "affiliation": "Institute for Research in Fundamental Sciences (IPM)",
+  "ratings": {
+   "relevance": 1,
+   "quality": 3,
+   "impact": 2
+  }
+ },
+ "2612.37128": {
+  "affiliation": "University of Nottingham",
+  "ratings": {
+   "relevance": 3,
+   "quality": 4,
+   "impact": 4
+  }
+ },
+ "2612.37109": {
+  "affiliation": "University of Science and Technology of China",
+  "ratings": {
+   "relevance": 2,
+   "quality": 3,
+   "impact": 3
+  }
+ },
+ "2612.36655": {
+  "affiliation": "University of Wisconsin–Madison",
+  "ratings": {
+   "relevance": 5,
+   "quality": 4,
+   "impact": 4
+  }
+ },
+ "2612.36375": {
+  "affiliation": "Tata Institute of Fundamental Research",
+  "ratings": {
+   "relevance": 2,
+   "quality": 4,
+   "impact": 4
+  }
+ },
+ "2612.36317": {
+  "affiliation": "Purple Mountain Observatory, CAS",
+  "ratings": {
+   "relevance": 2,
+   "quality": 4,
+   "impact": 3
+  }
+ },
+ "2612.35840": {
+  "affiliation": "MIT",
+  "ratings": {
+   "relevance": 3,
+   "quality": 4,
+   "impact": 4
+  }
+ },
+ "2612.35731": {
+  "affiliation": "Steward Observatory, University of Arizona",
+  "ratings": {
+   "relevance": 3,
+   "quality": 4,
+   "impact": 3
+  }
+ },
+ "2612.35703": {
+  "affiliation": "Cavendish Laboratory, University of Cambridge",
+  "ratings": {
+   "relevance": 3,
+   "quality": 3,
+   "impact": 3
+  }
+ },
+ "2612.35633": {
+  "affiliation": "Universidad Técnica Federico Santa María",
+  "ratings": {
+   "relevance": 5,
+   "quality": 4,
+   "impact": 4
+  }
+ },
+ "2612.35602": {
+  "affiliation": "Johns Hopkins University",
+  "ratings": {
+   "relevance": 2,
+   "quality": 3,
+   "impact": 3
+  }
+ },
+ "2612.37732": {
+  "affiliation": "Gravitational Wave Science Center, Geneva",
+  "ratings": {
+   "relevance": 1,
+   "quality": 4,
+   "impact": 3
+  }
+ },
+ "2612.37658": {
+  "affiliation": "Instituto de Física de Cantabria (UC–CSIC)",
+  "ratings": {
+   "relevance": 1,
+   "quality": 4,
+   "impact": 3
+  }
+ },
+ "2612.37416": {
+  "affiliation": "GRAPPA, University of Amsterdam",
+  "ratings": {
+   "relevance": 3,
+   "quality": 4,
+   "impact": 4
+  }
+ },
+ "2612.37393": {
+  "affiliation": "University of Bologna",
+  "ratings": {
+   "relevance": 1,
+   "quality": 3,
+   "impact": 2
+  }
+ },
+ "2612.37245": {
+  "affiliation": "Karlsruhe Institute of Technology",
+  "ratings": {
+   "relevance": 4,
+   "quality": 4,
+   "impact": 4
+  }
+ },
+ "2612.37135": {
+  "affiliation": "University of Chinese Academy of Sciences",
+  "ratings": {
+   "relevance": 1,
+   "quality": 3,
+   "impact": 2
+  }
+ },
+ "2612.37125": {
+  "affiliation": "University of Calabria",
+  "ratings": {
+   "relevance": 1,
+   "quality": 3,
+   "impact": 2
+  }
+ },
+ "2612.36940": {
+  "affiliation": "Institut d’Astrophysique de Paris",
+  "ratings": {
+   "relevance": 3,
+   "quality": 4,
+   "impact": 3
+  }
+ },
+ "2612.36746": {
+  "affiliation": "INAF · Osservatorio Astrofisico di Arcetri",
+  "ratings": {
+   "relevance": 1,
+   "quality": 3,
+   "impact": 3
+  }
+ },
+ "2612.35969": {
+  "affiliation": "Special Astrophysical Observatory, RAS",
+  "ratings": {
+   "relevance": 2,
+   "quality": 4,
+   "impact": 2
+  }
+ },
+ "2612.35891": {
+  "affiliation": "Universidade do Porto",
+  "ratings": {
+   "relevance": 1,
+   "quality": 3,
+   "impact": 3
+  }
+ },
+ "2612.35744": {
+  "affiliation": "Babeș-Bolyai University",
+  "ratings": {
+   "relevance": 2,
+   "quality": 3,
+   "impact": 2
+  }
+ },
+ "2612.35667": {
+  "affiliation": "Gran Sasso Science Institute",
+  "ratings": {
+   "relevance": 1,
+   "quality": 3,
+   "impact": 3
+  }
+ },
+ "2612.35644": {
+  "affiliation": "IIT Madras",
+  "ratings": {
+   "relevance": 1,
+   "quality": 3,
+   "impact": 3
+  }
+ },
+ "2612.35634": {
+  "affiliation": "Austrian Academy of Sciences",
+  "ratings": {
+   "relevance": 1,
+   "quality": 4,
+   "impact": 3
+  }
+ },
+ "2612.39760": {
+  "affiliation": "Ben-Gurion University of the Negev",
+  "ratings": {
+   "relevance": 3,
+   "quality": 4,
+   "impact": 4
+  }
+ },
+ "2612.39677": {
+  "affiliation": "Liaoning Normal University",
+  "ratings": {
+   "relevance": 1,
+   "quality": 3,
+   "impact": 2
+  }
+ },
+ "2612.39596": {
+  "affiliation": "National Astronomical Observatories, CAS",
+  "ratings": {
+   "relevance": 2,
+   "quality": 4,
+   "impact": 4
+  }
+ },
+ "2612.39224": {
+  "affiliation": "INAF · Catania",
+  "ratings": {
+   "relevance": 2,
+   "quality": 3,
+   "impact": 2
+  }
+ },
+ "2612.39170": {
+  "affiliation": "Stellenbosch University",
+  "ratings": {
+   "relevance": 1,
+   "quality": 4,
+   "impact": 3
+  }
+ },
+ "2612.39093": {
+  "affiliation": "Jadavpur University",
+  "ratings": {
+   "relevance": 4,
+   "quality": 4,
+   "impact": 3
+  }
+ },
+ "2612.38368": {
+  "affiliation": "Northeastern University, Shenyang",
+  "ratings": {
+   "relevance": 3,
+   "quality": 4,
+   "impact": 3
+  }
+ },
+ "2612.39678": {
+  "affiliation": "UC Santa Barbara",
+  "ratings": {
+   "relevance": 1,
+   "quality": 4,
+   "impact": 3
+  }
+ },
+ "2612.39419": {
+  "affiliation": "CERN",
+  "ratings": {
+   "relevance": 3,
+   "quality": 4,
+   "impact": 4
+  }
+ },
+ "2612.39354": {
+  "affiliation": "Universitat Autònoma de Barcelona",
+  "ratings": {
+   "relevance": 1,
+   "quality": 4,
+   "impact": 3
+  }
+ },
+ "2612.39326": {
+  "affiliation": "SISSA",
+  "ratings": {
+   "relevance": 4,
+   "quality": 4,
+   "impact": 4
+  }
+ },
+ "2612.38766": {
+  "affiliation": "Universidade Federal do Rio Grande do Sul",
+  "ratings": {
+   "relevance": 2,
+   "quality": 3,
+   "impact": 3
+  }
+ },
+ "2612.38051": {
+  "affiliation": "University of Oslo",
+  "ratings": {
+   "relevance": 2,
+   "quality": 3,
+   "impact": 3
+  }
+ },
+ "2612.37830": {
+  "affiliation": "University of Manchester",
+  "ratings": {
+   "relevance": 1,
+   "quality": 3,
+   "impact": 2
+  }
+ },
+ "2612.37808": {
+  "affiliation": null,
+  "ratings": {
+   "relevance": 1,
+   "quality": 3,
+   "impact": 3
+  }
+ },
+ "2612.37785": {
+  "affiliation": "Helsinki Institute of Physics, University of Helsinki",
+  "ratings": {
+   "relevance": 4,
+   "quality": 4,
+   "impact": 3
+  }
+ },
+ "2612.37779": {
+  "affiliation": "IFIC, CSIC–Universitat de València",
+  "ratings": {
+   "relevance": 1,
+   "quality": 3,
+   "impact": 3
+  }
+ },
+ "2612.36068": {
+  "affiliation": "Institute for Basic Science, Daejeon",
+  "ratings": {
+   "relevance": 2,
+   "quality": 4,
+   "impact": 3
+  }
+ },
+ "2612.41327": {
+  "affiliation": "University of Science and Technology of China",
+  "ratings": {
+   "relevance": 1,
+   "quality": 2,
+   "impact": 2
+  }
+ },
+ "2612.41266": {
+  "affiliation": "ICTS, Tata Institute of Fundamental Research",
+  "ratings": {
+   "relevance": 1,
+   "quality": 3,
+   "impact": 3
+  }
+ },
+ "2612.41105": {
+  "affiliation": "Universidade Federal de Campina Grande",
+  "ratings": {
+   "relevance": 2,
+   "quality": 3,
+   "impact": 2
+  }
+ },
+ "2612.40901": {
+  "affiliation": "Tsung-Dao Lee Institute, Shanghai Jiao Tong University",
+  "ratings": {
+   "relevance": 5,
+   "quality": 4,
+   "impact": 4
+  }
+ },
+ "2612.40811": {
+  "affiliation": "Government First Grade College Shikaripura",
+  "ratings": {
+   "relevance": 2,
+   "quality": 3,
+   "impact": 2
+  }
+ },
+ "2612.40706": {
+  "affiliation": "BITS Pilani",
+  "ratings": {
+   "relevance": 4,
+   "quality": 3,
+   "impact": 3
+  }
+ },
+ "2612.40664": {
+  "affiliation": "Cadi Ayyad University",
+  "ratings": {
+   "relevance": 1,
+   "quality": 3,
+   "impact": 3
+  }
+ },
+ "2612.40422": {
+  "affiliation": "CASSACA, National Astronomical Observatories, CAS",
+  "ratings": {
+   "relevance": 5,
+   "quality": 4,
+   "impact": 5
+  }
+ },
+ "2612.40305": {
+  "affiliation": "Tsinghua University",
+  "ratings": {
+   "relevance": 5,
+   "quality": 4,
+   "impact": 4
+  }
+ },
+ "2612.41389": {
+  "affiliation": "Tsung-Dao Lee Institute, Shanghai Jiao Tong University",
+  "ratings": {
+   "relevance": 3,
+   "quality": 4,
+   "impact": 3
+  }
+ },
+ "2612.41196": {
+  "affiliation": "Sun Yat-sen University",
+  "ratings": {
+   "relevance": 1,
+   "quality": 3,
+   "impact": 2
+  }
+ },
+ "2612.40178": {
+  "affiliation": "Caltech",
+  "ratings": {
+   "relevance": 2,
+   "quality": 3,
+   "impact": 3
+  }
+ },
+ "2612.39898": {
+  "affiliation": "University of North Carolina at Chapel Hill",
+  "ratings": {
+   "relevance": 1,
+   "quality": 3,
+   "impact": 3
+  }
+ },
+ "2612.39803": {
+  "affiliation": "Kavli Institute for Astronomy and Astrophysics, Peking University",
+  "ratings": {
+   "relevance": 3,
+   "quality": 3,
+   "impact": 3
+  }
+ },
+ "2612.37786": {
+  "affiliation": "University of Rome Tor Vergata",
+  "ratings": {
+   "relevance": 1,
+   "quality": 3,
+   "impact": 2
+  }
+ },
+ "2612.35615": {
+  "affiliation": "University of Rome Tor Vergata",
+  "ratings": {
+   "relevance": 1,
+   "quality": 4,
+   "impact": 3
+  }
+ }
+};
+const withMetadata=p=>({...originalMetadata[p.id],...p});
+const latestDays=()=>Object.keys(archive).sort().reverse().slice(0,5);
+let days=latestDays();
 let day=days[0],view='picks',read=get('read',{}),saved=get('saved',{}),prefs=get('prefs',['','']),openIds=new Set(),rows=[];
 const chevron='<svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>';
 const bookmark='<svg viewBox="0 0 24 24"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4.5L6 21Z"/></svg>';
 function papers(d){
  const boost=tokens(prefs[0]),mute=tokens(prefs[1]);
- return archive[d].map(p=>{
+ return archive[d].map(withMetadata).map(p=>{
   const topic=p.topic||'';
-  const text=norm([p.id,p.authors,p.title,topic,p.summary||'',p.note||'',p.digest||''].join(' '));
+  const text=norm([p.id,p.authors,p.affiliation||'',p.title,topic,p.summary||'',p.note||'',p.digest||''].join(' '));
   let score=p.score??0;
   if(boost.some(t=>text.includes(t)))score+=300;
   if(mute.some(t=>text.includes(t)))score=-1;
@@ -296,6 +846,17 @@ function abstractPanel(p){
  return '<div class="small">Loading abstract… · '+link+'</div>';
 }
 
+function publicationInfo(p){
+ const institution=p.affiliation?esc(p.affiliation):'Not verified';
+ const details='<div class="meta affiliation">First author affiliation · '+institution+'</div>';
+ const criteria=[['relevance','Relevance'],['quality','Quality'],['impact','Field impact']];
+ const scores=criteria.map(([key,label])=>{
+  const value=p.ratings?.[key];
+  const display=Number.isInteger(value)&&value>=1&&value<=5?value+'/5':'—';
+  return '<span>'+label+' <b>'+display+'</b></span>';
+ });
+ return details+'<div class="ratings" role="group" aria-label="Editorial ratings out of five">'+scores.join('')+'</div>';
+}
 function article(p){
  const {id,title,authors,topic,date,summary,question}=p,opened=openIds.has(id);
  const marked=!!saved[id],done=!!read[id],detail=p.note||question,description=summary;
@@ -305,6 +866,7 @@ function article(p){
  let byline=authors.length>98&&!opened&&(detail||authors.includes(','))?authors.split(',').slice(0,2).join(', ')+' et al.':authors;
  return '<article data-id="'+id+'" class="'+(done?'read':'')+'"><div class="topic"><span>'+esc(topic||(p.cross?'Cross-list':'astro-ph.CO'))+'</span><button class="bookmark" aria-label="'+(marked?'Unsave ':'Save ')+id+'" title="'+(marked?'Unsave':'Save')+'" aria-pressed="'+marked+'" data-action="save">'+bookmark+'</button></div>'+
  '<h2><a href="'+url+'" target="_blank" rel="noopener">'+esc(title)+'</a></h2><div class="meta">'+esc(byline)+' &nbsp;·&nbsp; '+(view==='saved'||$('find').value?fmt(date)+' &nbsp;·&nbsp; ':'')+id+'</div>'+
+ publicationInfo(p)+
  (description?'<div class="summary" lang="zh-Hans"><p class="desc">'+(p.excerpt?'<span class="small">Abstract excerpt &nbsp; </span>':'')+(shortened?paragraphs.slice(0,1):paragraphs).map(esc).join('</p><p class="desc">')+'</p></div>':'')+
  '<div class="abstract"><button data-action="abstract" aria-expanded="'+expanded.has(id)+'" aria-controls="abstract-'+id+'">English abstract'+chevron+'</button>'+
  '<div class="abstract-body" lang="en" id="abstract-'+id+'" aria-live="polite"'+(expanded.has(id)?'>'+abstractPanel(p):' hidden>')+'</div></div>'+
@@ -316,12 +878,12 @@ function article(p){
 function render(){
  const q=norm($('find').value.replace(/^arxiv\s*:\s*/i,'')),current=papers(day);
  const picks=current.filter(p=>p.score>=20).slice(0,5);
- let list=q?days.flatMap(papers).filter(p=>q.split(' ').every(w=>p.text.includes(w))):
- view==='saved'?Object.values(saved).map(p=>({...p,...archive[p.date]?.find(item=>item.id===p.id)})).sort((a,b)=>b.at-a.at):view==='all'?current:picks;
+ let list=q?Object.keys(archive).sort().reverse().flatMap(papers).filter(p=>q.split(' ').every(w=>p.text.includes(w))):
+ view==='saved'?Object.values(saved).map(p=>withMetadata({...p,...archive[p.date]?.find(item=>item.id===p.id)})).sort((a,b)=>b.at-a.at):view==='all'?current:picks;
  if($('filter').checked)list=list.filter(p=>!read[p.id]);
  rows=list;
  $('day').hidden=!!q||view==='saved';$('title').textContent=fmt(day);$('issue').value=day;
- $('caption').textContent=q?list.length+' results across '+days.length+' issues':view==='saved'?list.length+' saved papers in this browser':'astro-ph.CO  ·  '+picks.length+' picks from '+current.length+' papers';
+ $('caption').textContent=q?list.length+' results across '+Object.keys(archive).length+' issues':view==='saved'?list.length+' saved papers in this browser':'astro-ph.CO  ·  '+picks.length+' picks from '+current.length+' papers';
  document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',!q&&b.dataset.view===view));
  $('feed').innerHTML=list.map(article).join('')||'<p class="empty">'+(q?'No matches.':$('filter').checked?'No unread papers here.':view==='saved'?'Use the bookmark beside a paper to save it here.':'No close matches in this issue.')+' <button data-action="clear">Show all papers</button></p>';
 }
@@ -371,8 +933,8 @@ async function sync(){
   }
   const onLatest=day===days[0]&&view==='picks'&&!$('find').value&&!openIds.size&&!expanded.size&&window.scrollY<120;
   Object.assign(archive,issues);
-  days=Object.keys(archive).sort().reverse();
-  if(onLatest)day=days[0];
+  days=latestDays();
+  if(onLatest||!days.includes(day))day=days[0];
   $('issue').innerHTML=days.map(d=>'<option value="'+d+'">'+fmt(d)+'</option>').join('');
   render();
   $('error').hidden=true;
