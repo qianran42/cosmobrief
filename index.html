@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>CosmoBrief · Daily arXiv</title>
+<style>
+:root{color-scheme:light;--bg:#fff;--fg:#18212f;--text:#333e4e;--muted:#616c7a;--line:#e0e5eb;--accent:#2555ad;--bg2:#f4f7fb}
+:root.dark{color-scheme:dark;--bg:#1b1c1f;--fg:#f4f4f6;--text:#d4d7df;--muted:#a8b0be;--line:#393d43;--accent:#98bbff;--bg2:#26292e}
+*{box-sizing:border-box}
+body{margin:0 auto;background:var(--bg);color:var(--fg);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;width:min(820px,90%);padding-bottom:3rem}
+button,a,summary,select{cursor:pointer}button,input,select{color:inherit;font:inherit}button{background:none;border:0;padding:0}
+a,button,summary{text-decoration:none;color:var(--muted)}a:hover,button:hover,summary:hover,[aria-pressed=true]{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}svg{display:block;width:20px;height:20px;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;fill:none}
+header,.row,nav,.links,.logo,.toolbar,.topic,summary,.tabs{display:flex;align-items:center}header,.row,nav,.topic{justify-content:space-between;gap:10px}
+header{padding:25px 0;border-bottom:1px solid var(--line)}.logo{font:600 25px Georgia,serif;color:var(--fg);letter-spacing:-1px;gap:9px}.logo svg{width:32px;height:32px;color:var(--accent)}
+.toolbar{gap:11px}.toolbar button,.bookmark{padding:6px}.toolbar svg{width:19px}.bookmark{margin-right:-5px}.bookmark[aria-pressed=true] svg{fill:currentColor}
+main{margin-top:38px}#day{display:flex;align-items:center;position:relative;gap:12px;width:fit-content}
+h1,h2,p{margin:0}h1{font:normal clamp(31px,5vw,44px)/1.15 Georgia,serif;letter-spacing:-1.5px}#day select{position:absolute;inset:0;width:100%;opacity:0;appearance:none}#day:focus-within{outline:2px solid var(--accent)}#day svg{color:var(--muted)}
+#caption,footer,.meta,.links,.small{font-size:.89rem;color:var(--muted)}#caption{margin:8px 0 22px}#caption a{color:var(--accent)}
+nav{border-bottom:1px solid var(--line);font-size:.94rem}.tabs{gap:27px}.tabs button{padding:9px 0 12px;position:relative}.tabs [aria-pressed=true]{font-weight:600;color:var(--fg)}.tabs [aria-pressed=true]:after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:2px;background:var(--accent)}
+#unread{font-size:.88rem;display:flex;align-items:center;gap:6px}input[type=checkbox]{accent-color:var(--accent);margin:0;width:15px;height:15px}
+article{border-bottom:1px solid var(--line);padding:25px 0 27px}article.read h2 a{color:var(--muted)}
+.topic{font-size:.77rem;letter-spacing:1.25px;color:var(--accent);text-transform:uppercase;font-weight:650;line-height:1.5}
+h2{font:600 clamp(22px,3.2vw,26px)/1.22 Georgia,serif;letter-spacing:-.4px;max-width:765px;margin:4px 0 8px;overflow-wrap:anywhere}h2 a{color:inherit}.meta{overflow-wrap:anywhere}
+.desc,.detail{margin-top:12px;max-width:76ch;color:var(--text);line-height:1.64;overflow-wrap:anywhere}.detail{padding:14px 17px;background:var(--bg2);border-radius:6px}.detail p+p{margin-top:10px}
+.links{gap:19px;margin-top:15px;flex-wrap:wrap}.links a,.links .more{color:var(--accent)}.links .more{display:flex;gap:4px;align-items:center}.more svg{width:14px;height:14px}.more[aria-expanded=true] svg{transform:rotate(180deg)}.links .done{margin-left:auto}
+#find,input[type=text]{padding:10px 12px;width:100%;background:var(--bg);border:1px solid var(--line);border-radius:6px}#find{margin-top:16px}
+footer{margin:25px 0;line-height:1.8}.empty{padding:50px 0;color:var(--muted)}.empty button{color:var(--accent);margin-left:8px}
+dialog{color:inherit;background:var(--bg);border:1px solid var(--line);padding:25px;border-radius:12px;width:min(440px,94%)}dialog::backdrop{background:#14264950}dialog h2{font-size:24px}dialog label{display:block;margin:15px 0;font-size:.93rem}dialog input{margin-top:5px!important}dialog .row{margin-top:15px}dialog .apply{padding:7px 17px;background:var(--accent);color:var(--bg);border-radius:6px}
+[hidden]{display:none!important}
+@media(max-width:550px){header{padding:17px 0}.logo{font-size:22px}.logo svg{width:27px}.toolbar{gap:5px}main{margin-top:27px}.tabs{gap:17px}nav,.links,#unread{font-size:.84rem}.links{gap:14px}.meta{font-size:.845rem}article{padding:20px 0 22px}.desc{margin-top:10px}#caption{margin-bottom:15px}.links .done{margin-left:0}}
+</style>
+</head>
+<body>
+<header>
+<a class="logo" href="./" id="home"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="12"/><ellipse cx="18" cy="18" rx="18" ry="5.4" transform="rotate(-38 18 18)"/><circle cx="27" cy="8" r="2.1" fill="currentColor"/></svg>CosmoBrief</a>
+<div class="toolbar">
+<button id="search" title="Search all issues (/)" aria-label="Search all issues"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button>
+<button id="settings" title="Reading preferences" aria-label="Reading preferences"><svg viewBox="0 0 24 24"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></svg></button>
+<button id="theme" title="Toggle theme" aria-label="Toggle theme"><svg viewBox="0 0 24 24"><path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/></svg></button>
+</div>
+</header>
+<input type="search" id="find" hidden aria-label="Search all issues" placeholder="Search by title, author, topic or arXiv ID">
+<main>
+<p class="small" hidden id="error">Could not refresh. Showing the last available issue. <a href="https://arxiv.org/list/astro-ph.CO/new">Check arXiv</a></p>
+<div id="day"><h1 id="title">December 25, 2026</h1><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg><select id="issue" aria-label="Choose issue"></select></div>
+<p id="caption" aria-live="polite">Daily arXiv · astro-ph.CO</p>
+<nav aria-label="Reading lists"><div class="tabs"><button data-view="picks" aria-pressed="true">Picks</button><button data-view="all">All papers</button><button data-view="saved">Saved</button></div><label id="unread"><input type="checkbox" id="filter">Unread</label></nav>
+<section id="feed"><article><div class="topic">kSZ / Velocities</div><h2><a href="https://arxiv.org/abs/2612.40305">Multi-Tracer Analysis of Galaxy Clustering and the Kinetic Sunyaev-Zel&#x27;dovich Effect for Future Cosmological Surveys</a></h2><div class="meta">Zhuoyang Li, Yi Zheng</div><p class="desc">How much can a second tracer tell us about growth? Li and Zheng forecast joint constraints from galaxy clustering and the kinematic Sunyaev–Zel’dovich effect for two spectroscopic survey designs.</p><details><summary>Reading note</summary>The Fisher analysis models nonlinear redshift-space distortions and kSZ. Check how much of the gain survives when the optical-depth prior is relaxed. Distance-based peculiar velocities have a different calibration uncertainty.</details><a href="https://arxiv.org/pdf/2612.40305">PDF</a></article>
+<article><div class="topic">DESI / BAO</div><h2><a href="https://arxiv.org/abs/2612.40422">Measuring the redshift derivatives of cosmic distances using baryon acoustic oscillations</a></h2><div class="meta">Gong-Bo Zhao</div><p class="desc">A first redshift moment of galaxy pair counts recovers distance slopes inside a BAO bin. With broad priors, the DR1 slopes reduce the area of the 95% w₀–wₐ contour by about a third.</p><details><summary>Reading note</summary>The paper reports a 50% increase in inverse area. Check the covariance with standard BAO distances before treating the slopes as additional information. A similar moment could test how much a single effective redshift hides in a velocity analysis.</details><a href="https://arxiv.org/pdf/2612.40422">PDF</a></article>
+<article><div class="topic">Lensing / Reconstruction</div><h2><a href="https://arxiv.org/abs/2612.40901">Analytic Matter Power Spectrum Inference</a></h2><div class="meta">Shiming Gu, Ziang Yan, Ludovic van Waerbeke</div><p class="desc">A closed-form inversion turns tomographic shear into a 3D matter spectrum. On the largest scales in KiDS-Legacy, the inferred power depends strongly on the covariance model.</p><details><summary>Reading note</summary>Geometry, growth and covariance are held fixed. The noiseless amplitude test covers 0.04 &lt; k &lt; 1.7 Mpc⁻¹. Extrapolating that accuracy to the longest modes used for local PNG needs a separate test.</details><a href="https://arxiv.org/pdf/2612.40901">PDF</a></article>
+<article><div class="topic">DESI / Geometry</div><h2><a href="https://arxiv.org/abs/2612.40706">Differential Alcock-Paczyński-Ethrington tests: Joint analysis using a Gaussian Process based semi-parametric approach</a></h2><div class="meta">Pankaj Chavan, Tapomoy Guha Sarkar</div><p class="desc">The authors track relative Alcock–Paczyński distortions across redshift and compare BAO distances with supernovae. A dip near z ≈ 1 changes significance with the resampling method.</p><details><summary>Reading note</summary>The two local significances are 2.8σ and 2.0σ. Check how much the choice of pivot and the search across redshifts affect the result.</details><a href="https://arxiv.org/pdf/2612.40706">PDF</a></article>
+</section>
+</main>
+<footer><a href="https://arxiv.org/list/astro-ph.CO/recent" target="_blank" rel="noopener">arXiv · astro-ph.CO</a> &nbsp;·&nbsp; New submissions and cross-lists. Reading history stays in this browser.</footer>
+<dialog id="prefs"><form id="options">
+<div class="row"><h2>Reading preferences</h2><button id="close" type="button" aria-label="Close">Close</button></div>
+<p class="small">Picks favor large-scale structure, primordial non-Gaussianity, survey systematics, velocities and inference. Adjust the shortlist with comma-separated terms.</p>
+<label>Prioritize keywords or authors<input id="include" type="text" placeholder="SPHEREx, bias hardening"></label>
+<label>Hide from Picks<input id="exclude" type="text" placeholder="Strong lensing, axions"></label>
+<div class="row"><button type="reset">Reset</button><button class="apply">Apply</button></div>
+</form></dialog>
+<script>
+const archive={
+  "2026-12-25": [
+    {
+      "id": "2612.41327",
+      "title": "Nonlocal Scalar Coherence as a Common Source of Inflation and Late-Time Acceleration",
+      "authors": "Zhicheng He, Bo Wang, Youhua Xu",
+      "cross": false
+    },
+    {
+      "id": "2612.41266",
+      "title": "Galaxy-Cluster Cool Cores as Calorimeters of Evaporating Primordial Black Holes",
+      "authors": "Ramananda Santra, Samik Mitra",
+      "cross": false
+    },
+    {
+      "id": "2612.41105",
+      "title": "A Macroscopic Thermodynamic Representation of Dynamical Dark Energy: Bayesian Constraints from Late-Time Data and Planck Distance Priors",
+      "authors": "Lázaro L. Sales, Amilcar R. Queiroz, K. E. L. de Farias, Bruno W. N. Ribeiro",
+      "cross": false
+    },
+    {
+      "id": "2612.40901",
+      "title": "Analytic Matter Power Spectrum Inference",
+      "authors": "Shiming Gu, Ziang Yan, Ludovic van Waerbeke",
+      "cross": false,
+      "score": 95,
+      "topic": "Lensing / Reconstruction",
+      "summary": "A closed-form inversion turns tomographic shear into a 3D matter spectrum. On the largest scales in KiDS-Legacy, the inferred power depends strongly on the covariance model.",
+      "note": "Geometry, growth and covariance are held fixed. The noiseless amplitude test covers 0.04 \u003c k \u003c 1.7 Mpc⁻¹. Extrapolating that accuracy to the longest modes used for local PNG needs a separate test."
+    },
+    {
+      "id": "2612.40811",
+      "title": "Linear perturbations, fifth-force bounds and structure growth in axion-monopole interacting dark energy",
+      "authors": "Devaraja Mallesha Naik, Emmanuel N. Saridakis",
+      "cross": false
+    },
+    {
+      "id": "2612.40706",
+      "title": "Differential Alcock-Paczyński-Ethrington tests: Joint analysis using a Gaussian Process based semi-parametric approach",
+      "authors": "Pankaj Chavan, Tapomoy Guha Sarkar",
+      "cross": false,
+      "score": 82,
+      "topic": "DESI / Geometry",
+      "summary": "The authors track relative Alcock–Paczyński distortions across redshift and compare BAO distances with supernovae. A dip near z ≈ 1 changes significance with the resampling method.",
+      "note": "The two local significances are 2.8σ and 2.0σ. Check how much the choice of pivot and the search across redshifts affect the result."
+    },
+    {
+      "id": "2612.40664",
+      "title": "Scalar-Induced Gravitational Waves from the Reheating of Multimodal, Spinning Primordial Black Holes",
+      "authors": "Y. Ouchhaine, T. Toghrai, A. Daassou, R. Benbrik",
+      "cross": false
+    },
+    {
+      "id": "2612.40422",
+      "title": "Measuring the redshift derivatives of cosmic distances using baryon acoustic oscillations",
+      "authors": "Gong-Bo Zhao",
+      "cross": false,
+      "score": 98,
+      "topic": "DESI / BAO",
+      "summary": "A first redshift moment of galaxy pair counts recovers distance slopes inside a BAO bin. With broad priors, the DR1 slopes reduce the area of the 95% w₀–wₐ contour by about a third.",
+      "note": "The paper reports a 50% increase in inverse area. Check the covariance with standard BAO distances before treating the slopes as additional information. A similar moment could test how much a single effective redshift hides in a velocity analysis."
+    },
+    {
+      "id": "2612.40305",
+      "title": "Multi-Tracer Analysis of Galaxy Clustering and the Kinetic Sunyaev-Zel'dovich Effect for Future Cosmological Surveys",
+      "authors": "Zhuoyang Li, Yi Zheng",
+      "cross": false,
+      "score": 99,
+      "topic": "kSZ / Velocities",
+      "summary": "How much can a second tracer tell us about growth? Li and Zheng forecast joint constraints from galaxy clustering and the kinematic Sunyaev–Zel’dovich effect for two spectroscopic survey designs.",
+      "note": "The Fisher analysis models nonlinear redshift-space distortions and kSZ. Check how much of the gain survives when the optical-depth prior is relaxed. Distance-based peculiar velocities have a different calibration uncertainty."
+    },
+    {
+      "id": "2612.41389",
+      "title": "Analytic Full-Shape Primordial Bispectrum from Fermion Loop at Finite Chemical Potential",
+      "authors": "Jingtao You, Linghao Song, Hong-Jian He, Xingang Chen, Yi Wang",
+      "cross": true
+    },
+    {
+      "id": "2612.41196",
+      "title": "Exothermic Scalar Dark Matter from $A_4\\times U(1)_D$ Symmetry Breaking",
+      "authors": "An Liu, Hong-Hao Zhang",
+      "cross": true
+    },
+    {
+      "id": "2612.40178",
+      "title": "On the Observability of a Covariant Natural UV Cutoff in Primordial Power Spectra",
+      "authors": "Robin Y. Wen, Aidan Chatwin-Davies, Achim Kempf",
+      "cross": true
+    },
+    {
+      "id": "2612.39898",
+      "title": "The Core-Cusp Problem and the Cascading Dark Matter Tower",
+      "authors": "David Fulcher, Georges Obied, Cumrun Vafa, David H. Wu, Oliver Zier",
+      "cross": true
+    },
+    {
+      "id": "2612.39803",
+      "title": "Little Red Dots Reside in Low-Mass Dark-Matter Halos",
+      "authors": "Fangzhou Jiang, Zixiang Jia, Luis C. Ho, Zihao Wang",
+      "cross": true
+    },
+    {
+      "id": "2612.37786",
+      "title": "(Multi-)Field Inflation and Reheating in Unimodular Quadratic Gravity",
+      "authors": "Alberto Salvio",
+      "cross": true
+    },
+    {
+      "id": "2612.35615",
+      "title": "Peccei-Quinn Supercooled Phase transitions, Gravity and Radiative Symmetry Breaking",
+      "authors": "Hamdan Ahmad, Filippo Cutrona, Alberto Salvio",
+      "cross": true
+    }
+  ]
+};
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+const tokens=s=>s.split(',').map(norm).filter(Boolean);
+function get(key,fallback){try{return JSON.parse(localStorage.getItem('cosmobrief.'+key))??fallback}catch{return fallback}}
+function put(key,value){try{localStorage.setItem('cosmobrief.'+key,JSON.stringify(value))}catch{$('caption').textContent='Browser storage unavailable. Changes last for this visit.'}}
+const fmt=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'UTC'});
+let days=Object.keys(archive).sort().reverse();
+let day=days[0],view='picks',read=get('read',{}),saved=get('saved',{}),prefs=get('prefs',['','']),openIds=new Set(),rows=[];
+const chevron='<svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>';
+const bookmark='<svg viewBox="0 0 24 24"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4.5L6 21Z"/></svg>';
+function papers(d){
+ const boost=tokens(prefs[0]),mute=tokens(prefs[1]);
+ return archive[d].map(p=>{
+  const topic=p.topic||'';
+  const text=norm([p.id,p.authors,p.title,topic,p.summary||'',p.note||''].join(' '));
+  let score=p.score??0;
+  if(boost.some(t=>text.includes(t)))score+=300;
+  if(mute.some(t=>text.includes(t)))score=-1;
+  return {...p,score,text,topic,date:d}
+ }).sort((a,b)=>b.score-a.score);
+}
+function article(p){
+ const {id,title,authors,topic,date,summary,question}=p,opened=openIds.has(id);
+ const marked=!!saved[id],done=!!read[id],detail=p.note||question,description=summary;
+ const url='https://arxiv.org/abs/'+id;
+ let byline=authors.length>98&&!opened&&(detail||authors.includes(','))?authors.split(',').slice(0,2).join(', ')+' et al.':authors;
+ return '<article data-id="'+id+'" class="'+(done?'read':'')+'"><div class="topic"><span>'+esc(topic||(p.cross?'Cross-list':'astro-ph.CO'))+'</span><button class="bookmark" aria-label="'+(marked?'Unsave ':'Save ')+id+'" title="'+(marked?'Unsave':'Save')+'" aria-pressed="'+marked+'" data-action="save">'+bookmark+'</button></div>'+
+ '<h2><a href="'+url+'" target="_blank" rel="noopener">'+esc(title)+'</a></h2><div class="meta">'+esc(byline)+' &nbsp;·&nbsp; '+(view==='saved'||$('find').value?fmt(date)+' &nbsp;·&nbsp; ':'')+id+'</div>'+
+ (description?'<p class="desc">'+(p.excerpt?'<span class="small">Abstract excerpt &nbsp; </span>':'')+esc(description)+'</p>':'')+
+ (opened&&detail?'<div class="detail" id="note-'+id+'">'+esc(detail)+'</div>':'')+
+ '<div class="links">'+(detail?'<button data-action="more" class="more" aria-expanded="'+opened+'">'+(opened?'Less':p.note?'Reading note':'Reading question')+chevron+'</button>':'')+
+ '<a href="'+url+'" target="_blank" rel="noopener">arXiv</a><a href="https://arxiv.org/pdf/'+id+'" target="_blank" rel="noopener">PDF</a>'+
+ '<button class="done" data-action="read" aria-pressed="'+done+'">'+(done?'✓ Read':'Mark read')+'</button></div></article>';
+}
+function render(){
+ const q=norm($('find').value.replace(/^arxiv\s*:\s*/i,'')),current=papers(day);
+ const picks=current.filter(p=>p.score>=20).slice(0,5);
+ let list=q?days.flatMap(papers).filter(p=>q.split(' ').every(w=>p.text.includes(w))):
+ view==='saved'?Object.values(saved).sort((a,b)=>b.at-a.at):view==='all'?current:picks;
+ if($('filter').checked)list=list.filter(p=>!read[p.id]);
+ rows=list;
+ $('day').hidden=!!q||view==='saved';$('title').textContent=fmt(day);$('issue').value=day;
+ $('caption').textContent=q?list.length+' results across '+days.length+' issues':view==='saved'?list.length+' saved papers in this browser':'astro-ph.CO  ·  '+picks.length+' picks from '+current.length+' papers';
+ document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',!q&&b.dataset.view===view));
+ $('feed').innerHTML=list.map(article).join('')||'<p class="empty">'+(q?'No matches.':$('filter').checked?'No unread papers here.':view==='saved'?'Use the bookmark beside a paper to save it here.':'No close matches in this issue.')+' <button data-action="clear">Show all papers</button></p>';
+}
+function go(next,d=day){view=next;day=d;$('find').value='';$('find').hidden=true;$('filter').checked=false;openIds.clear();render()}
+$('issue').innerHTML=days.map(d=>'<option value="'+d+'">'+fmt(d)+'</option>').join('');
+$('issue').onchange=e=>go(view,e.target.value);
+$('home').onclick=e=>{e.preventDefault();go('picks',days[0])};
+document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>go(b.dataset.view));
+$('filter').onchange=render;$('find').oninput=render;
+$('search').onclick=()=>{if(!$('find').hidden){$('find').value='';$('find').hidden=true;render()}else{$('find').hidden=false;$('find').focus()}};
+document.addEventListener('keydown',e=>{if($('prefs').open)return;if(e.key==='/'&&e.target.tagName!=='INPUT'){e.preventDefault();$('find').hidden=false;$('find').focus()}if(e.key==='Escape')go(view)});
+$('feed').onclick=e=>{
+ const b=e.target.closest('[data-action]');if(!b)return;
+ const a=b.dataset.action;if(a==='clear')return go('all');
+ const el=b.closest('article'),id=el.dataset.id,p=rows.find(p=>p.id===id);
+ if(a==='more'){openIds.has(id)?openIds.delete(id):openIds.add(id);el.outerHTML=article(p);return}
+ if(a==='read'){if(read[id])delete read[id];else read[id]=true;put('read',read)}
+ if(a==='save'){if(saved[id])delete saved[id];else saved[id]={...p,at:Date.now()};put('saved',saved)}
+ render();
+};
+$('settings').onclick=()=>{$('include').value=prefs[0];$('exclude').value=prefs[1];$('prefs').showModal()};
+$('close').onclick=()=>$('prefs').close();
+$('options').onsubmit=e=>{e.preventDefault();prefs=[$('include').value,$('exclude').value];put('prefs',prefs);$('prefs').close();go('picks')};
+document.documentElement.classList.toggle('dark',get('dark',false));
+$('theme').onclick=()=>put('dark',document.documentElement.classList.toggle('dark'));
+render();
+async function sync(){
+ if(location.protocol==='file:')return;
+ try{
+  const res=await fetch('./issues.json',{cache:'no-cache',signal:AbortSignal.timeout(12000)});
+  if(!res.ok)throw Error();
+  const issues=await res.json();
+  const entries=Object.entries(issues);
+  if(!entries.length)throw Error();
+  for(const [date,rows] of entries){
+   if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||!Array.isArray(rows)||!rows.length||
+     rows.some(p=>!/^\d{4}\.\d{4,5}$/.test(p.id)||typeof p.title!=='string'||typeof p.authors!=='string'))throw Error();
+  }
+  const onLatest=day===days[0]&&view==='picks'&&!$('find').value&&!openIds.size&&window.scrollY<120;
+  Object.assign(archive,issues);
+  days=Object.keys(archive).sort().reverse();
+  if(onLatest)day=days[0];
+  $('issue').innerHTML=days.map(d=>'<option value="'+d+'">'+fmt(d)+'</option>').join('');
+  render();
+  $('error').hidden=true;
+ }catch{$('error').hidden=false}
+}
+sync();
+setInterval(()=>{if(!document.hidden)sync()},3600000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync()});
+</script>
+</body>
+</html>

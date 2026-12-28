@@ -1,0 +1,216 @@
+[
+  {
+    "id": "2612.37701",
+    "title": "Two-Loop Power Spectrum, One-Loop Bispectrum, and One-Loop Trispectrum of Galaxies in Redshift Space",
+    "authors": "Mikhail M. Ivanov, Oliver H. E. Philcox",
+    "cross": false,
+    "score": 100,
+    "topic": "EFT / Galaxy bias",
+    "summary": "The calculation spans the two-loop redshift-space galaxy power spectrum and the one-loop bispectrum and trispectrum.",
+    "note": "Reading question based on the title alone. Which counterterms are shared across the three statistics, and which enter the covariance of a quadratic estimator?"
+  },
+  {
+    "id": "2612.37631",
+    "title": "Bounds on 3+1 active-sterile neutrino oscillations in very low reheating scenarios",
+    "authors": "Nicola Barbieri, Thejs Brinckmann, Mario Fernández Navarro, Stefano Gariazzo, Massimiliano Lattanzi, Sergio Pastor, Ofelia Pisanti",
+    "cross": false
+  },
+  {
+    "id": "2612.37548",
+    "title": "Backreaction Effects on the Observed Celestial Sphere",
+    "authors": "Pierre Béchaz, Francesco Ferrarin, Giovanni Marozzi",
+    "cross": false
+  },
+  {
+    "id": "2612.37528",
+    "title": "Black hole seeds from self-interacting dark matter I: Gravothermal evolution, the role of baryons and velocity-dependent cross sections",
+    "authors": "Roberto Caiozzo, Dominic Agius, Daniele Gaggero, Gianfranco Bertone",
+    "cross": false
+  },
+  {
+    "id": "2612.37388",
+    "title": "Probing Galaxy Cluster Outskirts with eROSITA, Planck, and SPT: Thermodynamic profiles out to $R_{200}$",
+    "authors": "Alpish Srivastava, Federico De Luca, Pasquale Mazzotta, Hervé Bourdin, Iacopo Bartalucci, Thomas H. Reiprich, Angie Veronica, Ang Liu, Y. Emre Bahar, Vittorio Ghirardini, Jeremy Sanders, Esra Bulbul, Miriam E. Ramos-Ceja",
+    "cross": false
+  },
+  {
+    "id": "2612.37366",
+    "title": "The Halo Tabulation Method on Multiple Galaxy Tracers",
+    "authors": "Alexander Menegas, Carlos S. Frenk, Adrian Jenkins, Willem Elbers",
+    "cross": false
+  },
+  {
+    "id": "2612.37349",
+    "title": "Double Thermal Inflation with a PeV-Scale Flaton: Moduli Dilution and Gravitational Wave Signatures",
+    "authors": "Hyukjung Kim, Heeseung Zoe",
+    "cross": false
+  },
+  {
+    "id": "2612.37263",
+    "title": "Primordial Black Holes from Hyperinflation to Slow-Roll Inflation and Back",
+    "authors": "Amjad Ashoorioon, Navid Talebizadeh",
+    "cross": false
+  },
+  {
+    "id": "2612.37128",
+    "title": "Probing Short-Wavelength Primordial Gravitational Waves through Scalar CMB Anisotropies",
+    "authors": "Anastasios Avgoustidis, Edmund J. Copeland, Adam Moss, Juhan Raidal",
+    "cross": false
+  },
+  {
+    "id": "2612.37109",
+    "title": "A novel probe of axion dark energy with fast radio bursts",
+    "authors": "Ke-Jia Lu, Chang Feng, Zi-Gao Dai, Filipe B. Abdalla",
+    "cross": false
+  },
+  {
+    "id": "2612.36655",
+    "title": "MadEvolve: LLM-Optimized BAO Reconstruction and Cosmological Constraints from DESI DR1",
+    "authors": "Shihui Zang, Adrian E. Bayer, Moritz Münchmeyer",
+    "cross": false,
+    "score": 96,
+    "topic": "DESI / Reconstruction",
+    "summary": "In independent mocks, TWIST cuts the uncertainty on isotropic BAO dilation by 8–11% and on anisotropic distortion by 10–14%.",
+    "note": "The method changes smoothing, selection-function regularization and tidal corrections together. Test each separately. A shift in the best fit can affect the dark energy interpretation even when the error bars shrink."
+  },
+  {
+    "id": "2612.36375",
+    "title": "Pop-III Stars and their Remnant Black Holes: The First Joint Constraints from JWST and LIGO-Virgo-KAGRA Stochastic Gravitational Wave Background",
+    "authors": "Harsh Mehta, Mohit Raj Sah, Suvodip Mukherjee",
+    "cross": false
+  },
+  {
+    "id": "2612.36317",
+    "title": "Extreme Cusp Lensing Anomalies as Probes of Dense Dark Matter Subhalos",
+    "authors": "Shucheng Xiang, Daneng Yang, Siyuan Hou, Lei Lei, Guoliang Li, Yi-Zhong Fan",
+    "cross": false
+  },
+  {
+    "id": "2612.35840",
+    "title": "Fast Radio Bursts as a Calibration Standard for Feedback in Cosmological Simulations",
+    "authors": "Megan Wang, Shion Andrew, Haochen Wang, Ryan Raikman, Josh Borrow, Kiyoshi W. Masui",
+    "cross": false
+  },
+  {
+    "id": "2612.35731",
+    "title": "RomanXYZ III. A First Look at the Intergalactic Medium-Galaxy Connection at Cosmic Noon with Roman Grism Spectroscopy",
+    "authors": "Yongda Zhu, Jiani Ding, Minghao Yue et al.",
+    "cross": false
+  },
+  {
+    "id": "2612.35703",
+    "title": "Breaking the Mass-Sheet Degeneracy with Gaia Quasar Variability",
+    "authors": "Namu Kroupa",
+    "cross": false
+  },
+  {
+    "id": "2612.35633",
+    "title": "A multipolar expansion of halo-by-halo bias to probe large-scale anisotropies",
+    "authors": "Constanza A. Soto-Suárez, Antonio D. Montero-Dorta, Aseem Paranjape, Ravi K. Sheth, Ignacio G. Alfaro, Andrés Balaguera-Antolínez",
+    "cross": false,
+    "score": 92,
+    "topic": "Galaxy bias",
+    "summary": "Weighting the halo–matter cross-correlation by spherical harmonics separates isotropic bias from directional information about a halo’s environment.",
+    "note": "The expansion uses the tracer’s major axis. Connecting it to the observed redshift-space quadrupole requires modeling orientation selection relative to the line of sight."
+  },
+  {
+    "id": "2612.35602",
+    "title": "Identifying extremely high-redshift black holes with LISA",
+    "authors": "Sophia Yi, Valerio De Luca, Loris Del Grosso, Gabriele Franciolini, Konstantinos Kritos, Emanuele Berti",
+    "cross": false
+  },
+  {
+    "id": "2612.37732",
+    "title": "On the naturalness of gravitational waves from strong first-order phase transitions",
+    "authors": "Fabio Bernardo, Andrea Ianniccari, Antonio Junior Iovino, Philipp Schicho",
+    "cross": true
+  },
+  {
+    "id": "2612.37658",
+    "title": "How fast does an orbiting companion erode a dark matter spike? Depletion timescales and dynamical friction from $N$-body simulations",
+    "authors": "Francesca Scarcella, Bradley J. Kavanagh",
+    "cross": true
+  },
+  {
+    "id": "2612.37416",
+    "title": "Distributed sequential simulation-based inference for massive black hole binaries",
+    "authors": "Huifang Lyu, James Alvey, Philippa S. Cole, Valerie Domcke, Paraskevas Lampropoulos, Mauro Pieroni, Christoph Weniger",
+    "cross": true
+  },
+  {
+    "id": "2612.37393",
+    "title": "Flattened Axion Monodromy Inflation in the Large Volume Scenario",
+    "authors": "Michele Cicoli, Francesco Cominelli, Alexander Westphal",
+    "cross": true
+  },
+  {
+    "id": "2612.37245",
+    "title": "Theory-Improved Simulation-Based Inference: Calculate What You Can, Learn the Rest",
+    "authors": "Vishal Ngairangbam, Michael Spannowsky",
+    "cross": true,
+    "score": 79,
+    "topic": "Inference",
+    "summary": "A modular likelihood separates calculable physical processes from learned responses, allowing some calibrations to survive a model change.",
+    "note": "The demonstration includes simulated Higgs production. For imaging systematics, the key question is whether control samples can isolate the selection response from cosmology."
+  },
+  {
+    "id": "2612.37135",
+    "title": "Impact of Dark-Matter Subhalos on Relaxation and Extreme-Mass-Ratio Inspiral Formation",
+    "authors": "Chen Feng, Mu-Chun Chen",
+    "cross": true
+  },
+  {
+    "id": "2612.37125",
+    "title": "Starobinsky Natural$^2$ Inflation",
+    "authors": "M. Curia, L. Delle Rose, M. De Vito, A. Racioppi",
+    "cross": true
+  },
+  {
+    "id": "2612.36940",
+    "title": "How isotropic is the nanohertz sky? Anisotropies and their detectability with pulsar timing arrays",
+    "authors": "Giulia Cusin, Cyril Pitrou",
+    "cross": true
+  },
+  {
+    "id": "2612.36746",
+    "title": "The Origin of High-Energy Neutrinos in Starburst Galaxies and non-jetted Active Galactic Nuclei",
+    "authors": "Enrico Peretti",
+    "cross": true
+  },
+  {
+    "id": "2612.35969",
+    "title": "Dwarfs in nearby voids: results of SALT spectroscopy - II",
+    "authors": "S.A.Pustilnik, A.Y.Kniazev, A.L.Tepliakova, Y.A.Perepelitsyna",
+    "cross": true
+  },
+  {
+    "id": "2612.35891",
+    "title": "Galactic constraints on dark matter forces",
+    "authors": "P. B. Barbosa, E. Boero, S. Landau, A. Martínez-Pedreño, C. J. A. P. Martins, M. T. Murphy",
+    "cross": true
+  },
+  {
+    "id": "2612.35744",
+    "title": "Cosmological Implications of the Interacting Metastability in Emergent Dark Energy",
+    "authors": "Himanshu Chaudhary, Salvatore Capozziello, Dhruba Jyoti Gogoi, G. Mustafa, Chengxun Yuan",
+    "cross": true
+  },
+  {
+    "id": "2612.35667",
+    "title": "Fast intermediate-mass black hole growth via repeated mergers of Population III and II stellar black holes",
+    "authors": "Manuel Arca Sedda, Alessandro Lupi",
+    "cross": true
+  },
+  {
+    "id": "2612.35644",
+    "title": "Low recoil energy direct detection of dark disk and solar system trapped dark matter",
+    "authors": "Raghuveer Garani, Thomas Hambye, Jorge Peñarrubia",
+    "cross": true
+  },
+  {
+    "id": "2612.35634",
+    "title": "Towards a theory of dissipative Dark Matter II: exact results",
+    "authors": "Garance Lankester--Broche, Josef Pradler",
+    "cross": true
+  }
+]

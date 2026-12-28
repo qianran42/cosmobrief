@@ -1,0 +1,122 @@
+[
+  {
+    "id": "2612.39760",
+    "title": "JWST weak-lensing analysis pipeline (JEWELS) and its application to seven galaxy clusters imaged for the PEARLS and UNCOVER surveys",
+    "authors": "Miriam Golubchik, Ron Peled, Adi Zitrin, Rogier A. Windhorst, Rafael Ortiz III, Anton M. Koekemoer, Jose M. Diego, Tom J. Broadhurst, Lukas J. Furtak, Joseph F. V. Allingham, Gibson B. Bowling, Christopher J. Conselice, Norman A. Grogin, Richard Pan, Massimo Ricotti",
+    "cross": false
+  },
+  {
+    "id": "2612.39677",
+    "title": "Supermassive Black Hole--Fuzzy Dark Matter Soliton Binary System",
+    "authors": "Ke Wang",
+    "cross": false
+  },
+  {
+    "id": "2612.39596",
+    "title": "Strongly Lensed Images in Galaxy Clusters from Euclid DR1: A Gold Sample for High-Precision Lens Modelling",
+    "authors": "Xianghao Ma, Ran Li, Xiaoyue Cao, Yicheng Lai, Dingfeng Huang, Zheng Fang, Xu Huang, Rui Li, Yunlong Yin",
+    "cross": false
+  },
+  {
+    "id": "2612.39224",
+    "title": "Quantum Machine Learning for Strong Gravitational Lens Finding: A Study of Image Encodings",
+    "authors": "Farida Farsian, Francesco Schillirò, Andrea Bulgarelli, Carlo Burigana, Vincenzo Cardone, Massimo Meneghetti, Giuseppe Murante, Nicolò Parmiggiani, Alessandro Rizzo, Giuseppe Sarracino, Roberto Scaramella, Vincenzo Testa, Tiziana Trombetti, Fabio Roberto Vitello",
+    "cross": false
+  },
+  {
+    "id": "2612.39170",
+    "title": "Dwarf Galaxy Reticulum II's MeerKAT L-Band Observation II: Constraining Axion-Like Particle Dark Matter",
+    "authors": "Phillip Badenhorst, Wen-Qing Guo, Yin-Zhe Ma, Michael Sarkis, Qiang Yuan, Gyula I. G. Józsa, Steven Murray, Nick Houston, Roland M. Crocker",
+    "cross": false
+  },
+  {
+    "id": "2612.39093",
+    "title": "Light-cone effects on the non-Gaussian HI 21-cm signal during Cosmic Dawn",
+    "authors": "Iffat Nasreen, Kanan K. Datta, Raghunath Ghara, Abinash Kumar Shaw, Arnab Mishra, Snehasish Saha",
+    "cross": false,
+    "score": 73,
+    "topic": "Bispectrum",
+    "summary": "Evolution across the light cone can suppress the squeezed 21 cm bispectrum during cosmic dawn. Comparing narrow and broad redshift slices would isolate the effect.",
+    "note": "The signal here is astrophysical. Its amplitude cannot be transferred directly to a primordial non-Gaussianity analysis."
+  },
+  {
+    "id": "2612.38368",
+    "title": "Testing general relativity inside massive galaxies with resolved stellar kinematics and the first Euclid strong lenses",
+    "authors": "Jing-Zhao Qi, Xin Zhang",
+    "cross": false
+  },
+  {
+    "id": "2612.39678",
+    "title": "Turbulent magnetic decay at low Reynolds numbers across cosmic recombination",
+    "authors": "Jonathan Schiff, Axel Brandenburg",
+    "cross": true
+  },
+  {
+    "id": "2612.39419",
+    "title": "A complete calculation of the inflationary one-loop power spectrum with enhanced small-scale fluctuations",
+    "authors": "Matteo Braglia, Sebastián Céspedes, Lucas Pinol",
+    "cross": true
+  },
+  {
+    "id": "2612.39354",
+    "title": "ALP-meson phenomenology: mixing, decays and scattering amplitudes",
+    "authors": "Noé Duarte-González, Rafel Escribano, Pablo Sanchez-Puertas",
+    "cross": true
+  },
+  {
+    "id": "2612.39326",
+    "title": "Ultra-high-z JWST galaxy candidates: Redshift prior and likelihood choices in photometric selection",
+    "authors": "Sandeep Haridasu, Giovanni Gandolfi, Andrea Lapi",
+    "cross": true,
+    "score": 86,
+    "topic": "Inference / Selection",
+    "summary": "High-redshift odds for JWST candidates fall when the prior is uniform in scale factor. The treatment of low-significance fluxes also changes which candidates survive.",
+    "note": "The proposed bounds hold within a specified family of priors at fixed likelihood. Propagate the competing redshift solutions before assigning an extreme-value significance."
+  },
+  {
+    "id": "2612.38766",
+    "title": "Evolution in the UV-optical spectra of the Little Red Dots",
+    "authors": "Thaisa Storchi-Bergmann, Suresh Parekh, Rogerio Riffel, Bruna L. de Castro Araujo, Augusto E. Lassen, Gabriel R. Hauschild-Roier, Pedro Candeia, Rogemar A. Riffel",
+    "cross": true
+  },
+  {
+    "id": "2612.38051",
+    "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
+    "authors": "Andrius Tamošiūnas",
+    "cross": true
+  },
+  {
+    "id": "2612.37830",
+    "title": "Nonlinear dynamics of vortex and string networks in a pseudo-Hermitian theory",
+    "authors": "R. A. Battye, S. J. Cotterill, P. Millington",
+    "cross": true
+  },
+  {
+    "id": "2612.37808",
+    "title": "Pulsating stars as detectors of meV dark photon dark matter",
+    "authors": "Jae Hyeok Chang, Kylar Greene, Taegyu Kang, Hyung Do Kim, Jaeyoung Park",
+    "cross": true
+  },
+  {
+    "id": "2612.37785",
+    "title": "Local Line Dance: Tracing the Local Group motion with the Hubble Flow",
+    "authors": "Jenny Wagner, Igor D. Karachentsev, Alisa A. Popova, David Benisty",
+    "cross": true,
+    "score": 89,
+    "topic": "Peculiar velocities",
+    "summary": "A misplaced Local Group barycentre can mimic a bulk flow. The authors find no significant bulk velocity in their nearby sample.",
+    "note": "A useful mock test would shift the assumed reference frame and measure the resulting density–velocity dipole. The local dispersion need not describe damping on survey scales."
+  },
+  {
+    "id": "2612.37779",
+    "title": "Rise of the Lepto-axion: Dark Matter and Baryogenesis with Lepton Flavor Instantons, Monopoles and Sphalerons",
+    "authors": "Maximilian Berbig, Seth Koren",
+    "cross": true
+  },
+  {
+    "id": "2612.36068",
+    "title": "Quantum stress of an axion fluid",
+    "authors": "Jai-chan Hwang, Donghui Jeong, Hyerim Noh",
+    "cross": true
+  }
+]

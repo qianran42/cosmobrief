@@ -1,0 +1,114 @@
+[
+  {
+    "id": "2612.41327",
+    "title": "Nonlocal Scalar Coherence as a Common Source of Inflation and Late-Time Acceleration",
+    "authors": "Zhicheng He, Bo Wang, Youhua Xu",
+    "cross": false
+  },
+  {
+    "id": "2612.41266",
+    "title": "Galaxy-Cluster Cool Cores as Calorimeters of Evaporating Primordial Black Holes",
+    "authors": "Ramananda Santra, Samik Mitra",
+    "cross": false
+  },
+  {
+    "id": "2612.41105",
+    "title": "A Macroscopic Thermodynamic Representation of Dynamical Dark Energy: Bayesian Constraints from Late-Time Data and Planck Distance Priors",
+    "authors": "Lázaro L. Sales, Amilcar R. Queiroz, K. E. L. de Farias, Bruno W. N. Ribeiro",
+    "cross": false
+  },
+  {
+    "id": "2612.40901",
+    "title": "Analytic Matter Power Spectrum Inference",
+    "authors": "Shiming Gu, Ziang Yan, Ludovic van Waerbeke",
+    "cross": false,
+    "score": 95,
+    "topic": "Lensing / Reconstruction",
+    "summary": "A closed-form inversion turns tomographic shear into a 3D matter spectrum. On the largest scales in KiDS-Legacy, the inferred power depends strongly on the covariance model.",
+    "note": "Geometry, growth and covariance are held fixed. The noiseless amplitude test covers 0.04 \u003c k \u003c 1.7 Mpc⁻¹. Extrapolating that accuracy to the longest modes used for local PNG needs a separate test."
+  },
+  {
+    "id": "2612.40811",
+    "title": "Linear perturbations, fifth-force bounds and structure growth in axion-monopole interacting dark energy",
+    "authors": "Devaraja Mallesha Naik, Emmanuel N. Saridakis",
+    "cross": false
+  },
+  {
+    "id": "2612.40706",
+    "title": "Differential Alcock-Paczyński-Ethrington tests: Joint analysis using a Gaussian Process based semi-parametric approach",
+    "authors": "Pankaj Chavan, Tapomoy Guha Sarkar",
+    "cross": false,
+    "score": 82,
+    "topic": "DESI / Geometry",
+    "summary": "The authors track relative Alcock–Paczyński distortions across redshift and compare BAO distances with supernovae. A dip near z ≈ 1 changes significance with the resampling method.",
+    "note": "The two local significances are 2.8σ and 2.0σ. Check how much the choice of pivot and the search across redshifts affect the result."
+  },
+  {
+    "id": "2612.40664",
+    "title": "Scalar-Induced Gravitational Waves from the Reheating of Multimodal, Spinning Primordial Black Holes",
+    "authors": "Y. Ouchhaine, T. Toghrai, A. Daassou, R. Benbrik",
+    "cross": false
+  },
+  {
+    "id": "2612.40422",
+    "title": "Measuring the redshift derivatives of cosmic distances using baryon acoustic oscillations",
+    "authors": "Gong-Bo Zhao",
+    "cross": false,
+    "score": 98,
+    "topic": "DESI / BAO",
+    "summary": "A first redshift moment of galaxy pair counts recovers distance slopes inside a BAO bin. With broad priors, the DR1 slopes reduce the area of the 95% w₀–wₐ contour by about a third.",
+    "note": "The paper reports a 50% increase in inverse area. Check the covariance with standard BAO distances before treating the slopes as additional information. A similar moment could test how much a single effective redshift hides in a velocity analysis."
+  },
+  {
+    "id": "2612.40305",
+    "title": "Multi-Tracer Analysis of Galaxy Clustering and the Kinetic Sunyaev-Zel'dovich Effect for Future Cosmological Surveys",
+    "authors": "Zhuoyang Li, Yi Zheng",
+    "cross": false,
+    "score": 99,
+    "topic": "kSZ / Velocities",
+    "summary": "How much can a second tracer tell us about growth? Li and Zheng forecast joint constraints from galaxy clustering and the kinematic Sunyaev–Zel’dovich effect for two spectroscopic survey designs.",
+    "note": "The Fisher analysis models nonlinear redshift-space distortions and kSZ. Check how much of the gain survives when the optical-depth prior is relaxed. Distance-based peculiar velocities have a different calibration uncertainty."
+  },
+  {
+    "id": "2612.41389",
+    "title": "Analytic Full-Shape Primordial Bispectrum from Fermion Loop at Finite Chemical Potential",
+    "authors": "Jingtao You, Linghao Song, Hong-Jian He, Xingang Chen, Yi Wang",
+    "cross": true
+  },
+  {
+    "id": "2612.41196",
+    "title": "Exothermic Scalar Dark Matter from $A_4\\times U(1)_D$ Symmetry Breaking",
+    "authors": "An Liu, Hong-Hao Zhang",
+    "cross": true
+  },
+  {
+    "id": "2612.40178",
+    "title": "On the Observability of a Covariant Natural UV Cutoff in Primordial Power Spectra",
+    "authors": "Robin Y. Wen, Aidan Chatwin-Davies, Achim Kempf",
+    "cross": true
+  },
+  {
+    "id": "2612.39898",
+    "title": "The Core-Cusp Problem and the Cascading Dark Matter Tower",
+    "authors": "David Fulcher, Georges Obied, Cumrun Vafa, David H. Wu, Oliver Zier",
+    "cross": true
+  },
+  {
+    "id": "2612.39803",
+    "title": "Little Red Dots Reside in Low-Mass Dark-Matter Halos",
+    "authors": "Fangzhou Jiang, Zixiang Jia, Luis C. Ho, Zihao Wang",
+    "cross": true
+  },
+  {
+    "id": "2612.37786",
+    "title": "(Multi-)Field Inflation and Reheating in Unimodular Quadratic Gravity",
+    "authors": "Alberto Salvio",
+    "cross": true
+  },
+  {
+    "id": "2612.35615",
+    "title": "Peccei-Quinn Supercooled Phase transitions, Gravity and Radiative Symmetry Breaking",
+    "authors": "Hamdan Ahmad, Filippo Cutrona, Alberto Salvio",
+    "cross": true
+  }
+]
