@@ -40,6 +40,7 @@ dialog{color:inherit;background:var(--bg);border:1px solid var(--line);padding:2
 .ratings{margin:10px 0 0;display:flex;flex-wrap:wrap;gap:4px 20px;color:var(--muted);font-size:.84rem;font-variant-numeric:tabular-nums}
 .ratings span{white-space:nowrap}.ratings b{color:var(--fg);font-weight:600;margin-left:4px}
 .ratings span:first-child b{color:var(--accent)}
+.assessment{margin-top:9px;font-size:.91rem;line-height:1.55;color:var(--text);overflow-wrap:anywhere}.assessment strong{color:var(--fg);font-weight:600;margin-right:.35em}.assessment a{color:var(--accent);white-space:nowrap;font-size:.85rem}.reviewed{color:var(--accent)}
 .scale{margin:0 0 10px}.scale summary{width:fit-content;color:var(--accent);gap:6px}
 .scale summary::before{content:'+'}.scale[open] summary::before{content:'−'}.scale p{max-width:72ch;margin:4px 0}
 @media(max-width:500px){.ratings{font-size:.78rem;column-gap:12px}.ratings b{margin-left:2px}.affiliation{font-size:.8rem}}
@@ -60,17 +61,19 @@ dialog{color:inherit;background:var(--bg);border:1px solid var(--line);padding:2
 <div id="day"><h1 id="title">December 25, 2026</h1><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg><select id="issue" aria-label="Choose one of the latest five issues"></select></div>
 <p id="caption" aria-live="polite">Daily arXiv · astro-ph.CO</p>
 <nav aria-label="Reading lists"><div class="tabs"><button data-view="picks" aria-pressed="true">Picks</button><button data-view="all">All papers</button><button data-view="saved">Saved</button></div><label id="unread"><input type="checkbox" id="filter">Unread</label></nav>
-<section id="feed"><article><div class="topic">kSZ / Velocities</div><h2><a href="https://arxiv.org/abs/2612.40305">Multi-Tracer Analysis of Galaxy Clustering and the Kinetic Sunyaev-Zel'dovich Effect for Future Cosmological Surveys</a></h2><div class="meta">Zhuoyang Li, Yi Zheng</div><div class="meta affiliation">First author affiliation · Tsinghua University</div><div class="ratings" role="group" aria-label="Editorial ratings out of five"><span>Relevance <b>5/5</b></span><span>Quality <b>4/5</b></span><span>Field impact <b>4/5</b></span></div><div lang="zh-Hans" class="summary"><p class="desc">Galaxy clustering 和 kSZ 都能探测 velocity field。把两者联合起来，能额外提取多少信息？Li 和 Zheng 用 nonlinear model 描述 redshift-space galaxy clustering 和 galaxy–kSZ cross-power spectrum，比较了标准 BAO + RSD、ShapeFit 和 full-shape analysis。Fisher forecast 显示，DESI 联合 CMB-S4 后，对 dynamical dark energy parameters 的约束最多可改善约 20%。</p><p class="desc">增益有两个来源。两个 tracers 覆盖同一片 survey volume，可以部分抵消 cosmic variance。另一方面，density field 和 velocity field 的非线性演化带来不同的 scale dependence，有助于打破 optical depth 与 growth rate 之间的 degeneracy。增益取决于 sky overlap、galaxy number density 和 CMB noise。作者对 galaxy bias 和 nonlinear velocities 做了简化，仍需用 realistic mocks 检验。</p></div><a href="https://arxiv.org/abs/2612.40305">English abstract on arXiv</a><details><summary>Reading note</summary>To isolate the source of the gain, compare forecasts with and without the cross-covariance, then vary the optical-depth prior. Distance-based velocity measurements have a different calibration uncertainty.</details><a href="https://arxiv.org/pdf/2612.40305">PDF</a></article>
-<article><div class="topic">DESI / BAO</div><h2><a href="https://arxiv.org/abs/2612.40422">Measuring the redshift derivatives of cosmic distances using baryon acoustic oscillations</a></h2><div class="meta">Gong-Bo Zhao</div><div class="meta affiliation">First author affiliation · CASSACA, National Astronomical Observatories, CAS</div><div class="ratings" role="group" aria-label="Editorial ratings out of five"><span>Relevance <b>5/5</b></span><span>Quality <b>4/5</b></span><span>Field impact <b>5/5</b></span></div><div lang="zh-Hans" class="summary"><p class="desc">用一个 effective redshift 代表整个 redshift bin，会丢掉多少距离随 redshift 演化的信息？Zhao 在常规 galaxy pair counts 之外，还计算了 pair counts 的 first redshift moment，借此追踪 BAO peak 在 bin 内的移动。这样就能分别估计 transverse distance 和 radial distance 对 redshift 的导数，无需预先指定 expansion history 的参数形式。作者用 light-cone mocks 检验了这个 estimator。</p><p class="desc">DESI DR1 测得的 10 个 distance slopes 均与 Planck ΛCDM 相容。横向 comoving distance 对 redshift 的导数与 Hubble distance 之比 D_M′/D_H 为 1.17 ± 0.13，与 spatial flatness 预期的 1 相容。采用宽松的 priors 时，加入这些 slopes 后，BAO-only 的 w₀–wₐ 95% contour 面积的倒数增加了 50%，相当于面积缩小约三分之一。</p></div><a href="https://arxiv.org/abs/2612.40422">English abstract on arXiv</a><details><summary>Reading note</summary>Check how the analysis models the covariance of distances and slopes measured from the same pairs. A similar redshift weight could test the effective-redshift approximation for velocity multipoles.</details><a href="https://arxiv.org/pdf/2612.40422">PDF</a></article>
-<article><div class="topic">Lensing / Reconstruction</div><h2><a href="https://arxiv.org/abs/2612.40901">Analytic Matter Power Spectrum Inference</a></h2><div class="meta">Shiming Gu, Ziang Yan, Ludovic van Waerbeke</div><div class="meta affiliation">First author affiliation · Tsung-Dao Lee Institute, Shanghai Jiao Tong University</div><div class="ratings" role="group" aria-label="Editorial ratings out of five"><span>Relevance <b>5/5</b></span><span>Quality <b>4/5</b></span><span>Field impact <b>4/5</b></span></div><div lang="zh-Hans" class="summary"><p class="desc">Cosmic shear 沿 line of sight 叠加了不同距离处的 matter fluctuations。如何把观测到的差异定位到具体的物理尺度？Gu 等人从 tomographic cosmic shear 反演三维 matter power spectrum。固定 projection geometry、growth history 和 covariance 后，Gaussian log-likelihood 是 band powers 的二次函数，加上 regularization 就能直接求解。</p><p class="desc">构建好 projection operator 后，每次 reconstruction 连同 covariance propagation 都不到一秒。在 noiseless tests 中，0.04 &lt; k &lt; 1.7 Mpc⁻¹ 范围内的 fractional residuals 低于 2.5%。但在 KiDS-Legacy 数据里，大尺度功率对 covariance 的选取很敏感。在已验证的范围内，两种 reconstruction 都没有发现相对于 dark-matter-only 基准的 power suppression 随 k 持续增强。</p></div><a href="https://arxiv.org/abs/2612.40901">English abstract on arXiv</a><details><summary>Reading note</summary>The speed makes this a useful sensitivity test. Vary the covariance and regularization independently before extrapolating the method to the much longer wavelengths used for local PNG.</details><a href="https://arxiv.org/pdf/2612.40901">PDF</a></article>
-<article><div class="topic">DESI / Geometry</div><h2><a href="https://arxiv.org/abs/2612.40706">Differential Alcock-Paczyński-Ethrington tests: Joint analysis using a Gaussian Process based semi-parametric approach</a></h2><div class="meta">Pankaj Chavan, Tapomoy Guha Sarkar</div><div class="meta affiliation">First author affiliation · BITS Pilani</div><div class="ratings" role="group" aria-label="Editorial ratings out of five"><span>Relevance <b>4/5</b></span><span>Quality <b>3/5</b></span><span>Field impact <b>3/5</b></span></div><div lang="zh-Hans" class="summary"><p class="desc">不同的 expansion histories 可能在某个 redshift 给出相同的 Alcock–Paczyński（AP）ratio。作者以 z = 0.51 为 pivot，追踪 AP ratio 相对于拟合的 flat ΛCDM model 如何随 redshift 变化。DESI DR2 的 anisotropic BAO 数据显示，从 pivot 到 z ≈ 1 附近的谷底，relative AP distortion 下降约 9%。</p><p class="desc">作者用 Gaussian process 联合重建 differential AP statistic 和 distance-duality relation，保留两者的 covariance。取对数后相加，transverse BAO distance 恰好消去。在 z ≈ 0.8 处，SN Ia distance 落在两种 BAO distance 估计之间的 posterior probability 达到 97%–98%。这个概率描述的是距离排序。对于 AP 曲线的谷底，两种 resampling 方法给出的 local significance 分别为 2.8σ 和 2.0σ。</p></div><a href="https://arxiv.org/abs/2612.40706">English abstract on arXiv</a><details><summary>Reading note</summary>The ordering probability and the significance of the dip answer different questions. Check how the pivot and the search over redshift affect any global claim about evolving dark energy.</details><a href="https://arxiv.org/pdf/2612.40706">PDF</a></article></section>
+<section id="feed"><article><div class="topic">kSZ / Velocities</div><h2><a href="https://arxiv.org/abs/2612.40305">Multi-Tracer Analysis of Galaxy Clustering and the Kinetic Sunyaev-Zel'dovich Effect for Future Cosmological Surveys</a></h2><div class="meta">Zhuoyang Li, Yi Zheng</div><div class="meta affiliation">First author affiliation · Tsinghua University</div><div class="ratings" role="group" aria-label="Editorial ratings out of five"><span>Relevance <b>5/5</b></span><span>Quality <b>3/5</b></span><span>Field impact <b>4/5</b></span><span class="reviewed">Full text reviewed</span></div><p class="assessment" lang="en"><strong>Critical assessment</strong> Using the same galaxies isolates the benefit of adding kSZ, but the nonlinear model predicts negative kSZ auto-power at high k, forcing the forecast to use linear theory for that spectrum. <a href="https://arxiv.org/pdf/2612.40305v1#page=9" target="_blank" rel="noopener" title="See evidence in the reviewed PDF">v1 · p. 9</a></p><div lang="zh-Hans" class="summary"><p class="desc">Galaxy clustering 和 kSZ 都能探测 velocity field。把两者联合起来，能额外提取多少信息？Li 和 Zheng 用 nonlinear model 描述 redshift-space galaxy clustering 和 galaxy–kSZ cross-power spectrum，比较了标准 BAO + RSD、ShapeFit 和 full-shape analysis。Fisher forecast 显示，DESI 联合 CMB-S4 后，对 dynamical dark energy parameters 的约束最多可改善约 20%。</p><p class="desc">增益有两个来源。两个 tracers 覆盖同一片 survey volume，可以部分抵消 cosmic variance。另一方面，density field 和 velocity field 的非线性演化带来不同的 scale dependence，有助于打破 optical depth 与 growth rate 之间的 degeneracy。增益取决于 sky overlap、galaxy number density 和 CMB noise。作者对 galaxy bias 和 nonlinear velocities 做了简化，仍需用 realistic mocks 检验。</p></div><a href="https://arxiv.org/abs/2612.40305">English abstract on arXiv</a><details><summary>Reading note</summary>To isolate the source of the gain, compare forecasts with and without the cross-covariance, then vary the optical-depth prior. Distance-based velocity measurements have a different calibration uncertainty.</details><a href="https://arxiv.org/pdf/2612.40305">PDF</a></article>
+<article><div class="topic">DESI / BAO</div><h2><a href="https://arxiv.org/abs/2612.40422">Measuring the redshift derivatives of cosmic distances using baryon acoustic oscillations</a></h2><div class="meta">Gong-Bo Zhao</div><div class="meta affiliation">First author affiliation · CASSACA, National Astronomical Observatories, CAS</div><div class="ratings" role="group" aria-label="Editorial ratings out of five"><span>Relevance <b>5/5</b></span><span>Quality <b>4/5</b></span><span>Field impact <b>4/5</b></span><span class="reviewed">Full text reviewed</span></div><p class="assessment" lang="en"><strong>Critical assessment</strong> Adding BAO slopes increased the inverse contour area by 50% in DESI DR1, but only 6% of simulations achieved that gain, making the 17% median a better benchmark for forecasts. <a href="https://arxiv.org/pdf/2612.40422v1#page=19" target="_blank" rel="noopener" title="See evidence in the reviewed PDF">v1 · p. 19</a></p><div lang="zh-Hans" class="summary"><p class="desc">用一个 effective redshift 代表整个 redshift bin，会丢掉多少距离随 redshift 演化的信息？Zhao 在常规 galaxy pair counts 之外，还计算了 pair counts 的 first redshift moment，借此追踪 BAO peak 在 bin 内的移动。这样就能分别估计 transverse distance 和 radial distance 对 redshift 的导数，无需预先指定 expansion history 的参数形式。作者用 light-cone mocks 检验了这个 estimator。</p><p class="desc">DESI DR1 测得的 10 个 distance slopes 均与 Planck ΛCDM 相容。横向 comoving distance 对 redshift 的导数与 Hubble distance 之比 D_M′/D_H 为 1.17 ± 0.13，与 spatial flatness 预期的 1 相容。采用宽松的 priors 时，加入这些 slopes 后，BAO-only 的 w₀–wₐ 95% contour 面积的倒数增加了 50%，相当于面积缩小约三分之一。</p></div><a href="https://arxiv.org/abs/2612.40422">English abstract on arXiv</a><details><summary>Reading note</summary>Check how the analysis models the covariance of distances and slopes measured from the same pairs. A similar redshift weight could test the effective-redshift approximation for velocity multipoles.</details><a href="https://arxiv.org/pdf/2612.40422">PDF</a></article>
+<article><div class="topic">Lensing / Reconstruction</div><h2><a href="https://arxiv.org/abs/2612.40901">Analytic Matter Power Spectrum Inference</a></h2><div class="meta">Shiming Gu, Ziang Yan, Ludovic van Waerbeke</div><div class="meta affiliation">First author affiliation · Tsung-Dao Lee Institute, Shanghai Jiao Tong University</div><div class="ratings" role="group" aria-label="Editorial ratings out of five"><span>Relevance <b>4/5</b></span><span>Quality <b>4/5</b></span><span>Field impact <b>4/5</b></span><span class="reviewed">Full text reviewed</span></div><p class="assessment" lang="en"><strong>Critical assessment</strong> Smooth spectra pass the noiseless recovery test, but regularization keeps only 52% of a localized perturbation in its original band at k = 1 Mpc⁻¹, limiting sensitivity to sharp features. <a href="https://arxiv.org/pdf/2612.40901v1#page=10" target="_blank" rel="noopener" title="See evidence in the reviewed PDF">v1 · p. 10</a></p><div lang="zh-Hans" class="summary"><p class="desc">Cosmic shear 沿 line of sight 叠加了不同距离处的 matter fluctuations。如何把观测到的差异定位到具体的物理尺度？Gu 等人从 tomographic cosmic shear 反演三维 matter power spectrum。固定 projection geometry、growth history 和 covariance 后，Gaussian log-likelihood 是 band powers 的二次函数，加上 regularization 就能直接求解。</p><p class="desc">构建好 projection operator 后，每次 reconstruction 连同 covariance propagation 都不到一秒。在 noiseless tests 中，0.04 &lt; k &lt; 1.7 Mpc⁻¹ 范围内的 fractional residuals 低于 2.5%。但在 KiDS-Legacy 数据里，大尺度功率对 covariance 的选取很敏感。在已验证的范围内，两种 reconstruction 都没有发现相对于 dark-matter-only 基准的 power suppression 随 k 持续增强。</p></div><a href="https://arxiv.org/abs/2612.40901">English abstract on arXiv</a><details><summary>Reading note</summary>The speed makes this a useful sensitivity test. Vary the covariance and regularization independently before extrapolating the method to the much longer wavelengths used for local PNG.</details><a href="https://arxiv.org/pdf/2612.40901">PDF</a></article>
+<article><div class="topic">DESI / Geometry</div><h2><a href="https://arxiv.org/abs/2612.40706">Differential Alcock-Paczyński-Ethrington tests: Joint analysis using a Gaussian Process based semi-parametric approach</a></h2><div class="meta">Pankaj Chavan, Tapomoy Guha Sarkar</div><div class="meta affiliation">First author affiliation · BITS Pilani</div><div class="ratings" role="group" aria-label="Editorial ratings out of five"><span>Relevance <b>4/5</b></span><span>Quality <b>3/5</b></span><span>Field impact <b>3/5</b></span><span class="reviewed">Full text reviewed</span></div><p class="assessment" lang="en"><strong>Critical assessment</strong> The joint reconstruction preserves distance covariance, yet moving the pivot from z = 0.510 to 0.706 cuts support for the same distance ordering at z = 0.934 from 93% to 25%. <a href="https://arxiv.org/pdf/2612.40706v1#page=21" target="_blank" rel="noopener" title="See evidence in the reviewed PDF">v1 · p. 21</a></p><div lang="zh-Hans" class="summary"><p class="desc">不同的 expansion histories 可能在某个 redshift 给出相同的 Alcock–Paczyński（AP）ratio。作者以 z = 0.51 为 pivot，追踪 AP ratio 相对于拟合的 flat ΛCDM model 如何随 redshift 变化。DESI DR2 的 anisotropic BAO 数据显示，从 pivot 到 z ≈ 1 附近的谷底，relative AP distortion 下降约 9%。</p><p class="desc">作者用 Gaussian process 联合重建 differential AP statistic 和 distance-duality relation，保留两者的 covariance。取对数后相加，transverse BAO distance 恰好消去。在 z ≈ 0.8 处，SN Ia distance 落在两种 BAO distance 估计之间的 posterior probability 达到 97%–98%。这个概率描述的是距离排序。对于 AP 曲线的谷底，两种 resampling 方法给出的 local significance 分别为 2.8σ 和 2.0σ。</p></div><a href="https://arxiv.org/abs/2612.40706">English abstract on arXiv</a><details><summary>Reading note</summary>The ordering probability and the significance of the dip answer different questions. Check how the pivot and the search over redshift affect any global claim about evolving dark energy.</details><a href="https://arxiv.org/pdf/2612.40706">PDF</a></article></section>
 </main>
 <footer><details class="scale"><summary>How ratings work</summary>
 <p>Each score is an editorial estimate from 1 to 5. Relevance measures the fit to this feed’s research interests. Quality reflects how well the methods, checks and limitations support the conclusions. Field impact estimates how widely the result or method could change research practice.</p>
-<p>1 indicates limited support or reach, 3 is solid and 5 is exceptional. These ratings reflect the available preprint evidence. They are provisional and independent of your keyword settings. Affiliations show the first listed institution of the first named author.</p></details><a href="https://arxiv.org/list/astro-ph.CO/recent" target="_blank" rel="noopener">arXiv · astro-ph.CO</a> &nbsp;·&nbsp; New submissions and cross-lists. Reading history stays in this browser.<br>English abstracts load on demand from DataCite or arXiv.</footer>
+<p>1 indicates limited support or reach, 3 is solid and 5 is exceptional. Scores are independent of keyword settings.</p>
+<p>Picks are scored after a full read, including figures, tables and appendices. Each critical assessment links to evidence in the reviewed PDF. The reading note suggests a follow-up test.</p>
+<p>Preliminary scores use the abstract, introduction and conclusions or discussion. Earlier scores are marked “Legacy” because reading coverage was not recorded. Missing evidence leaves scores blank. Affiliations show the first listed institution of the first named author.</p></details><a href="https://arxiv.org/list/astro-ph.CO/recent" target="_blank" rel="noopener">arXiv · astro-ph.CO</a> &nbsp;·&nbsp; New submissions and cross-lists. Reading history stays in this browser.<br>English abstracts load on demand from DataCite or arXiv.</footer>
 <dialog id="prefs"><form id="options">
 <div class="row"><h2>Reading preferences</h2><button id="close" type="button" aria-label="Close">Close</button></div>
-<p class="small">Picks favor large-scale structure, primordial non-Gaussianity, survey systematics, velocities and inference. Adjust the shortlist with comma-separated terms.</p>
+<p class="small">Picks favor large-scale structure, primordial non-Gaussianity, survey systematics, velocities and inference. Use comma-separated terms to reorder or hide reviewed Picks. Keywords cannot promote an unreviewed paper.</p>
 <label><input id="compact" type="checkbox"> Compact summaries</label>
 <label>Prioritize keywords or authors<input id="include" type="text" placeholder="SPHEREx, bias hardening"></label>
 <label>Hide from Picks<input id="exclude" type="text" placeholder="Strong lensing, axions"></label>
@@ -755,7 +758,71 @@ const originalMetadata={
   }
  }
 };
-const withMetadata=p=>({...originalMetadata[p.id],...p});
+// Full reviews for the initial issue. Subsequent reviews live in the daily JSON.
+const initialReviews={
+ "2612.40901": {
+  "reviewLevel": "full",
+  "reviewPage": 10,
+  "reviewVersion": "v1",
+  "criticalAssessment": "Smooth spectra pass the noiseless recovery test, but regularization keeps only 52% of a localized perturbation in its original band at k = 1 Mpc⁻¹, limiting sensitivity to sharp features.",
+  "ratings": {
+   "relevance": 4,
+   "quality": 4,
+   "impact": 4
+  },
+  "score": 93
+ },
+ "2612.40422": {
+  "reviewLevel": "full",
+  "reviewPage": 19,
+  "reviewVersion": "v1",
+  "criticalAssessment": "Adding BAO slopes increased the inverse contour area by 50% in DESI DR1, but only 6% of simulations achieved that gain, making the 17% median a better benchmark for forecasts.",
+  "ratings": {
+   "relevance": 5,
+   "quality": 4,
+   "impact": 4
+  },
+  "score": 98
+ },
+ "2612.40305": {
+  "reviewLevel": "full",
+  "reviewPage": 9,
+  "reviewVersion": "v1",
+  "criticalAssessment": "Using the same galaxies isolates the benefit of adding kSZ, but the nonlinear model predicts negative kSZ auto-power at high k, forcing the forecast to use linear theory for that spectrum.",
+  "ratings": {
+   "relevance": 5,
+   "quality": 3,
+   "impact": 4
+  },
+  "score": 99
+ },
+ "2612.40706": {
+  "reviewLevel": "full",
+  "reviewPage": 21,
+  "reviewVersion": "v1",
+  "criticalAssessment": "The joint reconstruction preserves distance covariance, yet moving the pivot from z = 0.510 to 0.706 cuts support for the same distance ordering at z = 0.934 from 93% to 25%.",
+  "ratings": {
+   "relevance": 4,
+   "quality": 3,
+   "impact": 3
+  },
+  "score": 81
+ }
+};
+const withMetadata=p=>({...originalMetadata[p.id],...p,...initialReviews[p.id]});
+const legacy=p=>!p.reviewLevel && p.date>='2026-12-21' && p.date<='2026-12-25';
+const validRating=n=>Number.isInteger(n)&&n>=1&&n<=5;
+function reviewed(p){
+ return p.reviewLevel==='full' && typeof p.reviewVersion==='string' && /^v[1-9]\d*$/.test(p.reviewVersion) &&
+  Number.isSafeInteger(p.reviewPage)&&p.reviewPage>0 &&
+  typeof p.criticalAssessment==='string' && !!p.criticalAssessment.trim() && !/[\r\n]/.test(p.criticalAssessment) &&
+  ['relevance','quality','impact'].every(k=>validRating(p.ratings?.[k]));
+}
+function eligible(p){
+ return reviewed(p) && Number.isFinite(p.score) && p.score>=20 && p.score<=100 &&
+  [p.topic,p.note,p.digest,p.summary].every(v=>typeof v==='string'&&v.trim()) &&
+  p.summary.trim().split(/\n\s*\n/).length===2;
+}
 const latestDays=()=>Object.keys(archive).sort().reverse().slice(0,5);
 let days=latestDays();
 let day=days[0],view='picks',read=get('read',{}),saved=get('saved',{}),prefs=get('prefs',['','']),openIds=new Set(),rows=[];
@@ -765,12 +832,11 @@ function papers(d){
  const boost=tokens(prefs[0]),mute=tokens(prefs[1]);
  return archive[d].map(withMetadata).map(p=>{
   const topic=p.topic||'';
-  const text=norm([p.id,p.authors,p.affiliation||'',p.title,topic,p.summary||'',p.note||'',p.digest||''].join(' '));
-  let score=p.score??0;
-  if(boost.some(t=>text.includes(t)))score+=300;
-  if(mute.some(t=>text.includes(t)))score=-1;
-  return {...p,score,text,topic,date:d}
- }).sort((a,b)=>b.score-a.score);
+  const text=norm([p.id,p.authors,p.affiliation||'',p.title,topic,p.summary||'',p.note||'',p.criticalAssessment||'',p.digest||''].join(' '));
+  const isPick=eligible(p),hidden=mute.some(t=>text.includes(t));
+  const order=hidden?-1:(p.score??0)+(isPick&&boost.some(t=>text.includes(t))?300:0);
+  return {...p,isPick,hidden,order,text,topic,date:d}
+ }).sort((a,b)=>b.order-a.order);
 }
 
 const abstracts=new Map(), fetching=new Map(), expanded=new Set();
@@ -849,13 +915,20 @@ function abstractPanel(p){
 function publicationInfo(p){
  const institution=p.affiliation?esc(p.affiliation):'Not verified';
  const details='<div class="meta affiliation">First author affiliation · '+institution+'</div>';
+ const full=reviewed(p);
+ if(p.archived&&view==='picks'&&!$('find').value)return details+'<div class="small">Archived selection · No full review recorded</div>';
+ if(!full&&!legacy(p)&&(p.reviewLevel!=='screened'||p.score!=null))
+  return details+'<div class="small">Unrated · Review incomplete</div>';
  const criteria=[['relevance','Relevance'],['quality','Quality'],['impact','Field impact']];
  const scores=criteria.map(([key,label])=>{
   const value=p.ratings?.[key];
-  const display=Number.isInteger(value)&&value>=1&&value<=5?value+'/5':'—';
+  const display=validRating(value)?value+'/5':'—';
   return '<span>'+label+' <b>'+display+'</b></span>';
  });
- return details+'<div class="ratings" role="group" aria-label="Editorial ratings out of five">'+scores.join('')+'</div>';
+ const label=full?'<span class="reviewed">Full text reviewed</span>':legacy(p)?'<span>Legacy · Preliminary</span>':'<span>Preliminary</span>';
+ const assessment=full?'<p class="assessment" lang="en"><strong>Critical assessment</strong> '+esc(p.criticalAssessment.trim())+
+  ' <a href="https://arxiv.org/pdf/'+esc(p.id)+p.reviewVersion+'#page='+p.reviewPage+'" target="_blank" rel="noopener" title="See evidence in the reviewed PDF">'+p.reviewVersion+' · p. '+p.reviewPage+'</a></p>':'';
+ return details+'<div class="ratings" role="group" aria-label="Editorial ratings out of five">'+scores.join('')+label+'</div>'+assessment;
 }
 function article(p){
  const {id,title,authors,topic,date,summary,question}=p,opened=openIds.has(id);
@@ -877,15 +950,17 @@ function article(p){
 }
 function render(){
  const q=norm($('find').value.replace(/^arxiv\s*:\s*/i,'')),current=papers(day);
- const picks=current.filter(p=>p.score>=20).slice(0,5);
+ const picks=current.filter(p=>p.isPick&&!p.hidden).slice(0,5);
+ const earlier=current.filter(p=>legacy(p)&&p.score>=20&&!p.hidden).map(p=>({...p,archived:true}));
+ const showEarlier=!q&&view==='picks'&&!picks.length&&earlier.length>0;
  let list=q?Object.keys(archive).sort().reverse().flatMap(papers).filter(p=>q.split(' ').every(w=>p.text.includes(w))):
- view==='saved'?Object.values(saved).map(p=>withMetadata({...p,...archive[p.date]?.find(item=>item.id===p.id)})).sort((a,b)=>b.at-a.at):view==='all'?current:picks;
+ view==='saved'?Object.values(saved).map(p=>withMetadata({...p,...archive[p.date]?.find(item=>item.id===p.id)})).sort((a,b)=>b.at-a.at):view==='all'?current:showEarlier?earlier:picks;
  if($('filter').checked)list=list.filter(p=>!read[p.id]);
  rows=list;
  $('day').hidden=!!q||view==='saved';$('title').textContent=fmt(day);$('issue').value=day;
- $('caption').textContent=q?list.length+' results across '+Object.keys(archive).length+' issues':view==='saved'?list.length+' saved papers in this browser':'astro-ph.CO  ·  '+picks.length+' picks from '+current.length+' papers';
+ $('caption').textContent=q?list.length+' results across '+Object.keys(archive).length+' issues':view==='saved'?list.length+' saved papers in this browser':showEarlier?'Archive · '+earlier.length+' earlier selections · Scores hidden pending full review':'astro-ph.CO  ·  '+picks.length+' fully reviewed '+(picks.length===1?'pick':'picks')+' from '+current.length+' papers';
  document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',!q&&b.dataset.view===view));
- $('feed').innerHTML=list.map(article).join('')||'<p class="empty">'+(q?'No matches.':$('filter').checked?'No unread papers here.':view==='saved'?'Use the bookmark beside a paper to save it here.':'No close matches in this issue.')+' <button data-action="clear">Show all papers</button></p>';
+ $('feed').innerHTML=list.map(article).join('')||'<p class="empty">'+(q?'No matches.':$('filter').checked?'No unread papers here.':view==='saved'?'Use the bookmark beside a paper to save it here.':'No fully reviewed Picks match your preferences for this issue.')+' <button data-action="clear">Show all papers</button></p>';
 }
 function go(next,d=day){expanded.clear();view=next;day=d;$('find').value='';$('find').hidden=true;$('filter').checked=false;openIds.clear();render()}
 $('issue').innerHTML=days.map(d=>'<option value="'+d+'">'+fmt(d)+'</option>').join('');
