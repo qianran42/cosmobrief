@@ -49,8 +49,7 @@ dialog{color:inherit;background:var(--bg);border:1px solid var(--line);padding:2
 .months a{text-align:center;font-size:.875rem;border-radius:5px;padding:6px 0;color:var(--muted)}
 .months a:hover,.months [aria-current]{color:var(--accent);background:var(--bg2)}
 .months [aria-current]{font-weight:650;box-shadow:inset 0 -2px var(--accent)}
-.lead{padding:4px 0 20px;border-bottom:1px solid var(--line)}
-.lead h2{font-size:1.35rem}.lead p{font-size:.95rem;line-height:1.8;color:var(--text)}
+.question{font-size:.91rem;margin-top:12px;color:var(--text)}.question summary{width:fit-content;gap:6px}.question summary::after{content:"+"}.question[open] summary::after{content:"−"}.question p{margin-top:6px;line-height:1.7}.question+.abstract{margin-top:7px}
 .focus{font-size:.91rem;line-height:1.65;margin-top:11px;color:var(--text);border-left:2px solid var(--line);padding-left:12px}
 .focus strong{font-size:.84rem;color:var(--accent);margin-right:.4em}
 @media(max-width:550px){.months{grid-template-columns:repeat(3,1fr);margin:12px 0}.tabs{gap:13px}nav{gap:6px;flex-wrap:wrap}.tabs button{white-space:nowrap}#unread{font-size:.79rem;gap:4px}}
@@ -79,6 +78,7 @@ dialog{color:inherit;background:var(--bg);border:1px solid var(--line);padding:2
 <article><div class="topic">DESI / Geometry</div><h2><a href="https://arxiv.org/abs/2612.40706">Differential Alcock-Paczyński-Ethrington tests: Joint analysis using a Gaussian Process based semi-parametric approach</a></h2><div class="meta">Pankaj Chavan, Tapomoy Guha Sarkar</div><div class="meta affiliation">First author affiliation · BITS Pilani</div><div class="ratings" role="group" aria-label="Editorial ratings out of five"><span>Relevance <b>4/5</b></span><span>Quality <b>3/5</b></span><span>Field impact <b>3/5</b></span><span class="reviewed">Full text reviewed</span></div><p class="assessment" lang="en"><strong>Critical assessment</strong> The joint reconstruction preserves distance covariance, yet moving the pivot from z = 0.510 to 0.706 cuts support for the same distance ordering at z = 0.934 from 93% to 25%. <a href="https://arxiv.org/pdf/2612.40706v1#page=21" target="_blank" rel="noopener" title="See evidence in the reviewed PDF">v1 · p. 21</a></p><div lang="zh-Hans" class="summary"><p class="desc">不同的 expansion histories 可能在某个 redshift 给出相同的 Alcock–Paczyński（AP）ratio。作者以 z = 0.51 为 pivot，追踪 AP ratio 相对于拟合的 flat ΛCDM model 如何随 redshift 变化。DESI DR2 的 anisotropic BAO 数据显示，从 pivot 到 z ≈ 1 附近的谷底，relative AP distortion 下降约 9%。</p><p class="desc">作者用 Gaussian process 联合重建 differential AP statistic 和 distance-duality relation，保留两者的 covariance。取对数后相加，transverse BAO distance 恰好消去。在 z ≈ 0.8 处，SN Ia distance 落在两种 BAO distance 估计之间的 posterior probability 达到 97%–98%。这个概率描述的是距离排序。对于 AP 曲线的谷底，两种 resampling 方法给出的 local significance 分别为 2.8σ 和 2.0σ。</p></div><a href="https://arxiv.org/abs/2612.40706">English abstract on arXiv</a><details><summary>Reading note</summary>The ordering probability and the significance of the dip answer different questions. Check how the pivot and the search over redshift affect any global claim about evolving dark energy.</details><a href="https://arxiv.org/pdf/2612.40706">PDF</a></article></section>
 </main>
 <footer><details class="scale"><summary>How ratings work</summary>
+<p>Monthly lists rank ten papers by expected scientific impact across astro-ph.CO. Selection considers how strongly the evidence could change conclusions or enable other research, independent of personal preferences. Monthly ranks are editorial judgments based on abstracts, without numerical ratings.</p>
 <p>Each score is an editorial estimate from 1 to 5. Relevance measures the fit to this feed’s research interests. Quality reflects how well the methods, checks and limitations support the conclusions. Field impact estimates how widely the result or method could change research practice.</p>
 <p>1 indicates limited support or reach, 3 is solid and 5 is exceptional. Scores are independent of keyword settings.</p>
 <p>Picks are scored after a full read, including figures, tables and appendices. Each critical assessment links to evidence in the reviewed PDF. The reading note suggests a follow-up test.</p>
@@ -949,7 +949,7 @@ const monthName=(key,short=false)=>new Date(key+'-01T12:00:00Z').toLocaleDateStr
 const monthlyRoute=()=>/^#monthly(?:\/(\d{4}-\d{2}))?$/.exec(location.hash);
 function guidePapers(key){
  return (guides[key]?.papers||[]).map((p,i)=>({...p,month:key,position:i+1,
-  text:norm([p.id,p.title,p.authors,p.affiliation,p.topic,p.summary,p.question,monthName(key)].join(' '))}));
+  text:norm([p.id,p.title,p.authors,p.affiliation,p.topic,p.summary,p.impactReason,p.question,monthName(key)].join(' '))}));
 }
 function results(q){
  const entries=new Map();
@@ -959,22 +959,21 @@ function results(q){
  return [...entries.values()];
 }
 function restoreSaved(p){
- if(p.month)return {...p,...guidePapers(p.month).find(item=>item.id===p.id)};
+ if(p.month)return {...p,position:null,...guidePapers(p.month).find(item=>item.id===p.id)};
  return withMetadata({...p,...archive[p.date]?.find(item=>item.id===p.id)});
 }
 function guideHeader(){
  const guide=guides[month];
  if(!guide)return '';
  const buttons=months.map(k=>'<a href="#monthly/'+k+'" aria-label="'+monthName(k)+'"'+(month===k?' aria-current="date"':'')+'>'+monthName(k,true)+'</a>').join('');
- return '<div class="months" role="navigation" aria-label="Monthly archive">'+buttons+'</div>'+
-  '<div class="lead"><h2>'+esc(guide.theme)+'</h2><p lang="zh-Hans">'+esc(guide.overview)+'</p></div>';
+ return '<div class="months" role="navigation" aria-label="Monthly archive">'+buttons+'</div>';
 }
 function validGuide(k,g){
  return /^\d{4}-(0[1-9]|1[0-2])$/.test(k)&&g?.month===k&&
-  [g.theme,g.overview].every(v=>typeof v==='string'&&v.trim())&&Array.isArray(g.papers)&&
+  Array.isArray(g.papers)&&
   g.papers.length===10&&new Set(g.papers.map(p=>p.id)).size===10&&
   g.papers.every(p=>/^\d{4}\.\d{4,5}$/.test(p.id)&&typeof p.cross==='boolean'&&
-   [p.title,p.authors,p.summary,p.question,p.topic].every(v=>typeof v==='string'&&v.trim()));
+   [p.title,p.authors,p.summary,p.impactReason,p.question,p.topic].every(v=>typeof v==='string'&&v.trim()));
 }
 async function syncGuides(){
  try{
@@ -1000,7 +999,7 @@ window.addEventListener('hashchange',routeGuide);
 function displayTitle(title){
  return esc(title.replace(/\$([^$]+)\$/g,(raw,math)=>({
   'fσ_8':'fσ₈','f_{\\text{NL}}':'fNL','b_ϕ':'bϕ','b_φ':'bϕ',
-  '\\times':'×','H_0':'H₀','f_{\\rm NL}':'fNL','α':'α'
+  '\\times':'×','H_0':'H₀','f_{\\rm NL}':'fNL','α':'α','w':'w','z=7.31':'z=7.31','-':'−','z=':'z ='
  })[math]||raw));
 }
 function article(p){
@@ -1010,11 +1009,12 @@ function article(p){
  const shortened=prefs[2]&&paragraphs.length>1&&!opened;
  const url='https://arxiv.org/abs/'+id;
  let byline=authors.length>98&&!opened&&(detail||authors.includes(','))?authors.split(',').slice(0,2).join(', ')+' et al.':authors;
- return '<article data-id="'+id+'" class="'+(done?'read':'')+'"><div class="topic"><span>'+(p.month?String(p.position).padStart(2,'0')+' &nbsp;·&nbsp; ':'')+esc(topic||(p.cross?'Cross-list':'astro-ph.CO'))+'</span><button class="bookmark" aria-label="'+(marked?'Unsave ':'Save ')+id+'" title="'+(marked?'Unsave':'Save')+'" aria-pressed="'+marked+'" data-action="save">'+bookmark+'</button></div>'+
+ return '<article data-id="'+id+'" class="'+(done?'read':'')+'"><div class="topic"><span>'+(p.month&&p.position?'#'+String(p.position).padStart(2,'0')+' &nbsp;·&nbsp; ':'')+esc(topic||(p.cross?'Cross-list':'astro-ph.CO'))+'</span><button class="bookmark" aria-label="'+(marked?'Unsave ':'Save ')+id+'" title="'+(marked?'Unsave':'Save')+'" aria-pressed="'+marked+'" data-action="save">'+bookmark+'</button></div>'+
  '<h2><a href="'+url+'" target="_blank" rel="noopener">'+displayTitle(title)+'</a></h2><div class="meta">'+esc(byline)+' &nbsp;·&nbsp; '+(view==='saved'||$('find').value?(p.month?monthName(p.month):fmt(date))+' &nbsp;·&nbsp; ':'')+id+'</div>'+
  publicationInfo(p)+
  (description?'<div class="summary" lang="zh-Hans"><p class="desc">'+(p.excerpt?'<span class="small">Abstract excerpt &nbsp; </span>':'')+(shortened?paragraphs.slice(0,1):paragraphs).map(esc).join('</p><p class="desc">')+'</p></div>':'')+
- (p.month?'<p class="focus" lang="zh-Hans"><strong lang="en">Reading question</strong> '+esc(p.question)+'</p>':'')+
+ (p.month&&p.impactReason?'<p class="focus" lang="zh-Hans"><strong lang="en">Why it matters</strong> '+esc(p.impactReason)+'</p>':'')+
+ (p.month&&p.question?'<details class="question"><summary>Reading question</summary><p lang="zh-Hans">'+esc(p.question)+'</p></details>':'')+
  '<div class="abstract"><button data-action="abstract" aria-expanded="'+expanded.has(id)+'" aria-controls="abstract-'+id+'">English abstract'+chevron+'</button>'+
  '<div class="abstract-body" lang="en" id="abstract-'+id+'" aria-live="polite"'+(expanded.has(id)?'>'+abstractPanel(p):' hidden>')+'</div></div>'+
  (opened&&detail?'<div class="detail" id="note-'+id+'"><strong>Reading note</strong><p>'+esc(detail)+'</p>'+'</div>':'')+
@@ -1038,7 +1038,7 @@ function render(){
  $('caption').textContent=q?list.length+' results in daily issues and reading guides':view==='saved'?list.length+' saved papers in this browser':showEarlier?'Archive · '+earlier.length+' earlier selections · Scores hidden pending full review':'astro-ph.CO  ·  '+picks.length+' fully reviewed '+(picks.length===1?'pick':'picks')+' from '+current.length+' papers';
  $('guide').hidden=!monthly;
  $('guide').innerHTML=monthly?guideHeader():'';
- if(monthly)$('caption').textContent=month?'10 papers in reading order · Based on arXiv abstracts · Unscored':'Six monthly reading guides';
+ if(monthly)$('caption').textContent=month?'Top 10 by expected field impact · Across astro-ph.CO · Based on abstracts':'Six monthly reading guides';
  if(monthly&&monthlyError&&month)$('caption').textContent+=' · Refresh unavailable';
  document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',!q&&b.dataset.view===view));
  $('feed').innerHTML=monthly&&!month?'<p class="empty">'+(monthlyError?'Could not load the reading guides. <button data-action="retry-guide">Retry</button>':'Loading reading guides…')+'</p>':list.map(article).join('')||'<p class="empty">'+(q?'No matches.':$('filter').checked?'No unread papers here.':view==='saved'?'Use the bookmark beside a paper to save it here.':'No fully reviewed Picks match your preferences for this issue.')+(monthly?'':' <button data-action="clear">Show all papers</button>')+'</p>';

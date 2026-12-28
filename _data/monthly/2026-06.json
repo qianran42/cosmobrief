@@ -1,8 +1,50 @@
 {
   "month": "2026-06",
-  "theme": "What survives the survey window?",
-  "overview": "先读 Brown 和 Nakano，弄清 local PNG 最依赖的长波 modes 在观测和建模时各损失了什么。再看 Hagen 的 ELG 分组检验，判断一套 imaging weights 能否适用于所有 tracers。后几篇转向 bispectrum 和 field-level inference，比较不同尺度上还能找回多少信息。",
   "papers": [
+    {
+      "id": "2606.23936",
+      "title": "Cosmological constraints from the DESI DR1 Bispectrum Full-Shape and DR2 BAO",
+      "authors": "D. Forero-Sánchez et al.",
+      "cross": false,
+      "topic": "DESI · Dark energy",
+      "summary": "联合 DESI DR1 full-shape 和 DR2 BAO 时，加入 LRG bispectrum 把 ΛCDM 下的 σ₈ 从 0.822 ± 0.034 推至 0.868 ± 0.026。扩展到 w₀wₐCDM 后，DESI 单独给出的结果与 cosmological constant 在 1σ 内相容。",
+      "impactReason": "同一批 DESI 数据中加入bispectrum就会改变对 dark energy 与 neutrino mass 的推断，后续研究需要检验结论对统计量选择的依赖。",
+      "question": "怎样区分 bispectrum 增加的信息和 nuisance priors 改变引起的 posterior shift？",
+      "affiliation": "ICCUB, Universitat de Barcelona"
+    },
+    {
+      "id": "2606.11309",
+      "title": "Dark Energy Survey Year 3 results: optimized $w$CDM simulation-based inference with weak lensing map-level hybrid statistics",
+      "authors": "J. Williamson et al.",
+      "cross": false,
+      "topic": "Weak lensing · Inference",
+      "summary": "作者把 DES Y3 shear maps 的 power spectrum 与 neural summaries 压缩为 7 个统计量。wCDM 下，Ωm、S₈ 和 w 的联合 figure of merit 接近同一数据两点分析的 3 倍。",
+      "impactReason": "如果这套 compression 在独立模拟上仍有可靠的 coverage，现有 weak lensing 数据就能提供远强于传统两点分析的联合约束。",
+      "question": "改变模拟中的 baryonic feedback 后，原来的 coverage tests 还能通过吗？",
+      "affiliation": null
+    },
+    {
+      "id": "2606.12389",
+      "title": "KiDS-Legacy: Joint analysis of second- and third-order cosmic shear",
+      "authors": "L. Linke et al.",
+      "cross": false,
+      "topic": "KiDS · Cosmic shear",
+      "summary": "KiDS-Legacy 联合 COSEBIs 和三阶 aperture mass moments，得到 S₈ = 0.806（+0.025，−0.023），与 Planck 相容。Ωm–S₈ 的 figure of merit 比仅用两点统计提高一倍以上。",
+      "impactReason": "这个实测结果展示了三阶 cosmic shear 能在多大程度上打破 Ωm 与 σ₈ 的简并，可作为下一代weak lensing 分析的基准。",
+      "question": "三阶信号对 intrinsic alignment model 与小尺度 baryon correction 各有多敏感？",
+      "affiliation": null
+    },
+    {
+      "id": "2606.05277",
+      "title": "The free-streaming length of dark matter from JWST observations of 28 strong gravitational lenses",
+      "authors": "D. Gilman et al.",
+      "cross": false,
+      "topic": "JWST · Dark matter",
+      "summary": "作者联合重建 JWST 观测的 28 个四重像系统的 extended arcs、位置和相对放大率。采用两种 subhalo abundance 模型时，thermal relic mass 下限分别为 7.4 和 6.5 keV。",
+      "impactReason": "这把galaxy-scale strong lensing转化为对 dark matter 小尺度结构的直接检验，为 Lyα forest 以外的约束提供独立依据。",
+      "question": "改变 lens mass model 的灵活性，free-streaming length 上限还能保持稳定吗？",
+      "affiliation": null
+    },
     {
       "id": "2606.24651",
       "title": "Measuring local primordial non-Gaussianity from the clustering of DESI DR1 LRGs and QSOs",
@@ -10,77 +52,30 @@
       "cross": false,
       "topic": "Local PNG · DESI",
       "summary": "用 DESI DR1 的 LRG 和 QSO 测量 configuration-space two-point correlation function，联合得到 fNL = −3 ± 12（68%）。作者分别给两类 tracers 的 PNG bias 参数 p 加了 Gaussian priors，适合与 Fourier-space 分析对照。",
+      "impactReason": "configuration space 的独立测量给大尺度 PNG 搜索增加了一种交叉检验，能帮助区分真实信号和分析方法引入的偏差。",
       "question": "如果放宽 QSO 的 p prior，联合约束还能保留多少优势？",
       "affiliation": null
     },
     {
-      "id": "2606.29735",
-      "title": "Modeling survey-window and integral-constraint effects on PNG in the galaxy power spectrum with light-cone mocks",
-      "authors": "Shintaro Nakano et al.",
+      "id": "2606.26223",
+      "title": "Cross-correlation of SPT-3G D1 CMB lensing and DES Y3 galaxy lensing",
+      "authors": "A. Ouellette et al.",
       "cross": false,
-      "topic": "Survey window · PNG",
-      "summary": "作者在 linear light-cone mocks 中直接施加 radial integral constraint，再用观测所用的 estimator 测量 multipoles。在 BOSS-like volume 中，常用的 window convolution 近似从 k ≲ k_eq 起就开始失准。",
-      "question": "比较两种处理时，是否保留了波长超过 survey window 的 modes？",
-      "affiliation": "University of Tokyo"
-    },
-    {
-      "id": "2606.18581",
-      "title": "DESI Data Release 2 ELGs: Property-dependent subsamples, imaging systematics, and clustering",
-      "authors": "T. Hagen et al.",
-      "cross": false,
-      "topic": "Imaging systematics",
-      "summary": "DESI DR2 的 ELG 按性质分组后，分别做 linear regression 能进一步减弱约 10% 子样本中的 spurious clustering，但完整样本仍以原来的 weights 表现最好。关键是先单独处理 DES footprint。",
-      "question": "全样本通过 null test 时，哪些 color bins 仍残留与 imaging depth 相关的信号？",
+      "topic": "CMB lensing · Cosmic shear",
+      "summary": "在约 1,300 deg² 的重叠天区，SPT-3G D1 仅用 polarization 重建的 CMB lensing 与 DES Y3 shear 的 cross-correlation 达到约 14σ。对 intrinsic alignments 和 baryonic feedback 等做边缘化后，S₈ 与 Planck 和 DES 都相容。",
+      "impactReason": "这让仅利用 polarization 的 CMB lensing 足以独立检验 galaxy shear 的系统误差，减少对 temperature foreground 建模的依赖。",
+      "question": "逐步加入 temperature 信息后，误差缩小是否伴随 cross-spectrum 的系统性漂移？",
       "affiliation": null
     },
     {
-      "id": "2606.01529",
-      "title": "Optimal Transport Reconstruction of Biased Tracers in Primordial Non-Gaussian Fields",
-      "authors": "Farnik Nikakhtar et al.",
+      "id": "2606.28482",
+      "title": "Strongest constraints on dark acoustic oscillations from the Lyman-alpha forest",
+      "authors": "Zhihan Yuan et al.",
       "cross": false,
-      "topic": "Reconstruction · PNG",
-      "summary": "Optimal transport 需要为 tracer sample 之外的质量建模。local PNG 让被选中和未被选中的部分具有不同的 scale dependence，更准确地描述后者能改善对初始位置的重建。",
-      "question": "怎样改变未观测质量的模型，才能检验重建是否错误吸收了 bϕ fNL 信号？",
-      "affiliation": "Yale University"
-    },
-    {
-      "id": "2606.14962",
-      "title": "The Peculiar Growth of Structure: Validating $fσ_8$ Measurements from TITAN Type Ia Supernovae and the Uchuu Simulations",
-      "authors": "Mitchell Dixon et al.",
-      "cross": false,
-      "topic": "Peculiar velocities",
-      "summary": "在八组 Uchuu mocks 中，约 2,000 颗模拟 SNe Ia 与重建的 density field 给出平均 fσ₈ = 0.429 ± 0.038，输入为 0.428。SN 与 density reconstruction 对 systematic uncertainty 的贡献相近。",
-      "question": "换一个 intrinsic scatter model 后，偏红的 SNe Ia 为什么会拉低 fσ₈？",
-      "affiliation": null
-    },
-    {
-      "id": "2606.12551",
-      "title": "Complex yet Hermitian: Gaussian covariance of cross-correlation and multi-tracer power spectra",
-      "authors": "Federico Montano et al.",
-      "cross": false,
-      "topic": "Multi-tracer covariance",
-      "summary": "作者把 Gaussian covariance 推广到含奇、偶 multipoles 的复数 cross-power spectra，并用 Gaussian Monte Carlo 验证。处理 density–velocity cross-spectrum 时，这套推导能帮助核对虚部符号。",
-      "question": "调换两个 tracers 的顺序后，哪些 covariance 元素必须取复共轭？",
-      "affiliation": null
-    },
-    {
-      "id": "2606.23936",
-      "title": "Cosmological constraints from the DESI DR1 Bispectrum Full-Shape and DR2 BAO",
-      "authors": "D. Forero-Sánchez et al.",
-      "cross": false,
-      "topic": "DESI · ShapeFit",
-      "summary": "DESI DR1 的 full-shape 分析加入 LRG bispectrum，再联合 DR2 BAO 后，ΛCDM 下 σ₈ 从先前的 0.822 ± 0.034 变为 0.868 ± 0.026。文章也用 ShapeFit 减轻扩展模型的 prior volume effects。",
-      "question": "怎样区分 bispectrum 增加的信息和 nuisance priors 改变引起的 posterior shift？",
-      "affiliation": "ICCUB, Universitat de Barcelona"
-    },
-    {
-      "id": "2606.19452",
-      "title": "Validation of the Hybrid Bias Expansion model for the galaxy bispectrum",
-      "authors": "Marcos Pellejero Ibáñez et al.",
-      "cross": false,
-      "topic": "Hybrid bias expansion",
-      "summary": "在固定 cosmology 的 DESI-like real-space mocks 上，HEFT bispectrum 到 k ≈ 0.25 h Mpc⁻¹ 仍自洽，而对照的 tree-level EFT 从约 0.13 h Mpc⁻¹ 开始失准。",
-      "question": "放开 cosmology 或加入 RSD 后，应怎样重新确定可信的 kmax？",
+      "topic": "Dark acoustic oscillations",
+      "summary": "用 hydrodynamical simulations 训练 emulator 后，作者发现当 dark acoustic oscillations 的峰位 k < 50 h Mpc⁻¹ 时，参与振荡的 dark matter 比例在 95% 置信水平下不超过 30%。",
+      "impactReason": "Lyα forest 把对 dark sector interactions 的检验延伸到比 CMB 小得多的尺度，能筛掉一批原先仍可行的模型。",
+      "question": "对 IGM thermal history 采用更宽的先验会怎样改变这个上限？",
       "affiliation": null
     },
     {
@@ -90,17 +85,30 @@
       "cross": false,
       "topic": "Galaxy bias · EFT",
       "summary": "作者在 real space 统一处理 two-loop power spectrum、one-loop bispectrum 和 trispectrum 的 renormalization，并验证相应 counterterms 吸收了所有研究范围内的 UV limits。",
+      "impactReason": "统一的 operator 定义让不同阶统计量有机会共享一套 bias parameters，可直接影响未来的联合拟合。",
       "question": "联合拟合时，哪些 stochastic terms 来自多个 operators 在同一点的乘积？",
       "affiliation": "Utrecht University"
     },
     {
-      "id": "2606.18227",
-      "title": "Field-level vs summaries: convergence of information in non-Gaussian density fields",
-      "authors": "Ivana Nikolac, Fabian Schmidt, Beatriz Tucci",
+      "id": "2606.13393",
+      "title": "Direct detection of cool molecular gas in a star-forming galaxy at $z=7.31$",
+      "authors": "Karin Cescon et al.",
+      "cross": true,
+      "topic": "Cosmic dawn · Molecular gas",
+      "summary": "VLA 与 ALMA 在 z = 7.31 的 REBELS-25 中分别以约 3.5σ 测到 CO(3–2) 和 CO(7–6)。考虑 CMB background 后，两种估计都指向约 10¹¹ M☉ 的 molecular gas reservoir。",
+      "impactReason": "low-J CO为检验早期 massive galaxies 如何积累 molecular gas提供了罕见的观测锚点。",
+      "question": "CO excitation 和转换因子的不确定性怎样影响 gas fraction？",
+      "affiliation": "Leiden Observatory, Leiden University"
+    },
+    {
+      "id": "2606.06410",
+      "title": "The Atacama Cosmology Telescope: Probing new signatures of ultralight axions with gravitational lensing",
+      "authors": "Alex Laguë et al.",
       "cross": false,
-      "topic": "Information compression",
-      "summary": "一个只有 local quadratic coupling 的可控模型展示了压缩的代价。加入最高到 six-point function 的 composite-operator correlators 能找回大部分信息，但低噪声时与 field-level inference 仍有明显差距。",
-      "question": "固定 noise 后，哪一阶 correlator 最先补回 power spectrum 与 bispectrum 遗漏的信息？",
+      "topic": "CMB · Axions",
+      "summary": "联合 Planck、ACT 和 SPT-3G 的 CMB lensing 后，质量为 10⁻²⁶ eV 的 axions 最多占 dark matter 的 1.5%（95%）。另一个质量点上 2.1σ 的偏好主要来自少数数据点。",
+      "impactReason": "这直接限制了用少量 ultralight axions 缓解 matter clustering tension 的方案，也揭示了小尺度建模会怎样左右弱信号。",
+      "question": "去掉最依赖 nonlinear clustering model 的 bins，哪些质量区间的上限仍然稳健？",
       "affiliation": null
     }
   ]

@@ -1,37 +1,27 @@
 {
   "month": "2026-10",
-  "theme": "Precision after marginalization",
-  "overview": "先把三种增益分开看。QML 在给定的 maps 上能逼近最优误差，two-loop EFT 能把 kmax 推高，而 bispectrum 能打破一部分 parameter degeneracies。把它们放在同一条阅读线上，逐一检查当 nuisance parameters 和 cosmology 都放开后，推向小尺度究竟换来了什么。",
   "papers": [
     {
-      "id": "2610.18012",
-      "title": "CosmoForge II. An exact treatment of arbitrary linear filters in quadratic maximum-likelihood power spectrum estimation",
-      "authors": "Giacomo Galloni",
+      "id": "2610.14781",
+      "title": "TDCOSMO 2026: A 3% measurement of the Hubble constant from strong lensing and stellar kinematics",
+      "authors": "TDCOSMO Collaboration · Simon Birrer et al.",
       "cross": false,
-      "topic": "Quadratic estimators",
-      "summary": "CosmoForge 把线性 filtering 直接写进 QML estimator。在简化的 CMB 测试中，各种 filter 下的 σ(r) 都只比 pixel likelihood 的最优误差高 2%–4%。",
-      "question": "换成由数据本身拟合而来的 imaging templates，哪些步骤还能把 filter 当作固定矩阵？",
-      "affiliation": "University of Ferrara"
+      "topic": "TDCOSMO · Hubble constant",
+      "summary": "11 个带 time delays 的 lensed quasars 中有 9 个具备空间分辨的 stellar kinematics。在 flat ΛCDM 和 DES-Dovekie 的 Ωm prior 下，H₀ = 71.1（+2.4，−2.3）km s⁻¹ Mpc⁻¹。加入 SLACS 与 SL2S 后精度达到 3%。",
+      "impactReason": "独立于本地 distance ladder 的 H₀ 测量已达到约 3% 精度，能帮助定位 Hubble tension 是否依赖特定的距离校准。",
+      "question": "空间分辨的 kinematics 能在多大程度上缓解 mass-sheet degeneracy？",
+      "affiliation": null
     },
     {
-      "id": "2610.08751",
-      "title": "Mitigating prior-volume effects in galaxy clustering by adopting Mpc over Mpc/h units",
-      "authors": "Andrea Pezzotta et al.",
+      "id": "2610.12158",
+      "title": "HI intensity mapping with MeerKAT: A measurement of the 21-cm auto-spectrum on cosmological scales",
+      "authors": "MeerKLASS Collaboration · Matilde Barberi-Squarotti et al.",
       "cross": false,
-      "topic": "EFT priors",
-      "summary": "作者在 Stage-IV synthetic data 上改用 Mpc 定义参数及其 priors，减少了与 h 的人为关联。即使在 w₀wₐCDM 下，原来数个 σ 的偏移也降到 1σ 以内。",
-      "question": "改变单位时，哪些 prior densities 需要同时变换才能保持原有的概率测度？",
-      "affiliation": "INAF, Brera Astronomical Observatory"
-    },
-    {
-      "id": "2610.01836",
-      "title": "Cosmological inference from a joint DESI DR1 full-shape power spectrum and bispectrum analysis",
-      "authors": "Caroline Guandalin et al.",
-      "cross": false,
-      "topic": "DESI · Bispectrum",
-      "summary": "DESI DR1 联合 LRG 与 QSO 后，加入 bispectrum monopole 使 cold dark matter density 和amplitude of matter fluctuations的误差分别缩小 6% 和 4%，小于只用 LRG 时的 15% 和 10%。",
-      "question": "加入 QSO 后，哪些原本由 bispectrum 打破的简并已被削弱？",
-      "affiliation": "University of Edinburgh"
+      "topic": "MeerKAT · 21 cm",
+      "summary": "MeerKLASS 把约 236 deg² 的数据分成独立子集，用内部 cross-spectra 推断 z = 0.42 的 HI auto-spectrum，得到 S/N = 6.2。各子集的 auto-spectra 仍含未解释的额外功率。",
+      "impactReason": "这个测量展示了不借助外部 galaxy survey 提取大尺度 HI 信号的可行性，为 SKA 时代的独立验证提供了基准。",
+      "question": "哪些跨子集相关的 foreground residuals 可能逃过现有 null tests？",
+      "affiliation": null
     },
     {
       "id": "2610.13867",
@@ -40,28 +30,64 @@
       "cross": false,
       "topic": "Two-loop EFT",
       "summary": "模拟中，z = 0.5 的 LRG power spectrum 可拟合到的 kmax 从 0.20 提高到 0.34 h Mpc⁻¹。但 49 个自由系数中的高阶 bias 和 counterterms 吸收了大量新增信息，σ₈ 约束没有明显改善。",
+      "impactReason": "two-loop 模型大幅延伸了可拟合的尺度，同时展示了为什么纳入更多小尺度 modes 并不保证更精确地测到增长振幅。",
       "question": "哪些 bias combinations 最适合用独立模拟校准，以检验 σ₈ 的增益上限？",
       "affiliation": "KIPAC, Stanford University"
     },
     {
-      "id": "2610.30267",
-      "title": "Density-split analyses of the pairwise kinetic Sunyaev-Zeldovich effect",
-      "authors": "Finn A. Roper et al.",
+      "id": "2610.26493",
+      "title": "Exploring the Evidence for Evolving Dark Energy with the Jeffreys prior",
+      "authors": "Joshua Layton, Alex Hall, Naomi Clare Robertson",
       "cross": false,
-      "topic": "Density-split kSZ",
-      "summary": "按环境分开 inflow 与 outflow 后，pairwise kSZ 的探测显著性只略有提升，但 DESI 与 SO 的模拟 forecast 给出 σ₈ 和 Ωm 约束分别改善 11 倍和 4 倍。",
-      "question": "若允许不同环境有独立的 optical depth，这些 forecast 增益还剩多少？",
+      "topic": "Dark energy · Model selection",
+      "summary": "作者重新分析 DESI DR2 BAO、Planck 和多套 SNe Ia 数据。将 uniform priors 换成 Jeffreys prior 后，部分组合的 Bayesian evidence 从支持 dynamical dark energy 转向支持 ΛCDM，主要原因是 Occam penalty 增大。",
+      "impactReason": "即使 w₀ 与 wₐ 的误差椭圆几乎不变，研究者对是否需要新增参数仍可能得出相反结论。",
+      "question": "匹配两个 prior 的有效范围后，model preference 还会反转吗？",
+      "affiliation": null
+    },
+    {
+      "id": "2610.01836",
+      "title": "Cosmological inference from a joint DESI DR1 full-shape power spectrum and bispectrum analysis",
+      "authors": "Caroline Guandalin et al.",
+      "cross": false,
+      "topic": "DESI · Bispectrum",
+      "summary": "DESI DR1 联合 LRG 与 QSO 后，加入 bispectrum monopole 使 cold dark matter density 和amplitude of matter fluctuations的误差分别缩小 6% 和 4%，小于只用 LRG 时的 15% 和 10%。",
+      "impactReason": "这给出了真实 survey 中加入 bispectrum 后还能得到多少独立信息的参照，尤其适合检验从单个 tracer 外推的乐观预期。",
+      "question": "加入 QSO 后，哪些原本由 bispectrum 打破的简并已被削弱？",
       "affiliation": "University of Edinburgh"
     },
     {
-      "id": "2610.38735",
-      "title": "Probing the local primordial non-Gaussianity with clustering of FRB dispersion measure and galaxies",
-      "authors": "Indranil Das, Gilbert Holder",
+      "id": "2610.37604",
+      "title": "Cosmological Constraints on Interacting Dark Matter with SPT-3G D1",
+      "authors": "Cynthia Trendafilova et al.",
       "cross": false,
-      "topic": "Local PNG · FRBs",
-      "summary": "在覆盖 35% 天空的联合 forecast 中，把 FRB 数量从 1 万增至 10 万，σ(fNL) 仍约为 5，主导信息来自 galaxy auto-spectrum。要到 1,000 万个 FRBs 时才预计降至约 2。",
-      "question": "哪个 noise term 决定 dispersion measure 何时开始提供独立信息？",
-      "affiliation": "University of Illinois Urbana-Champaign"
+      "topic": "CMB · Dark matter",
+      "summary": "联合 Planck、ACT DR6 和 SPT-3G D1，作者得到不依赖速度的 dark matter–baryon scattering cross section 小于 4.6 × 10⁻²⁶ cm²（95%）。新增灵敏度主要来自 SPT-3G 的小尺度 lensing。",
+      "impactReason": "结果表明，小尺度 CMB lensing 可以缩小 dark matter interaction 模型的允许范围，补充 primary CMB 提供的限制。",
+      "question": "改变高 L 数据的 scale cuts 后，这个上限会退化多少？",
+      "affiliation": null
+    },
+    {
+      "id": "2610.08751",
+      "title": "Mitigating prior-volume effects in galaxy clustering by adopting Mpc over Mpc/h units",
+      "authors": "Andrea Pezzotta et al.",
+      "cross": false,
+      "topic": "EFT priors",
+      "summary": "作者在 Stage-IV synthetic data 上改用 Mpc 定义参数及其 priors，减少了与 h 的人为关联。即使在 w₀wₐCDM 下，原来数个 σ 的偏移也降到 1σ 以内。",
+      "impactReason": "这一做法能用较小的分析改动检验 prior volume 是否正在推动 cosmological posteriors 偏移，可供不同 full-shape pipelines 交叉复核。",
+      "question": "改变单位时，哪些 prior densities 需要同时变换才能保持原有的概率测度？",
+      "affiliation": "INAF, Brera Astronomical Observatory"
+    },
+    {
+      "id": "2610.08947",
+      "title": "Measuring the Clustering of tSZ-Selected Galaxy Clusters with SPT-3G",
+      "authors": "E. S. Martsen et al.",
+      "cross": false,
+      "topic": "SPT-3G · Cluster clustering",
+      "summary": "用 SPT-3G Main 五年的 tSZ-selected clusters，作者在 0.25 < z < 1.1 测到 12.8σ 的 clustering 信号，得到 halo bias = 5.30 ± 0.24，且结果对 extinction 和 stellar density 不太敏感。",
+      "impactReason": "通过与 cluster abundance 联合，这类受光学选择效应影响较小的 clustering 数据可帮助校准 mass–observable relation。",
+      "question": "与 number counts 联合时，共享样本的 covariance 会抵消多少增益？",
+      "affiliation": null
     },
     {
       "id": "2610.08908",
@@ -70,38 +96,20 @@
       "cross": false,
       "topic": "Trispectrum",
       "summary": "作者用 25 组 AbacusSummit simulations 检验 redshift-space trispectrum 的 tree-level EFT 模型。在 DESI-like volume 中，加入 trispectrum 后对 ωcdm 的约束最多改善 15%。",
+      "impactReason": "在真实数据上寻找 primordial trispectrum 前，这套验证先给出了非线性演化和 galaxy bias 可能造成的背景信号基准。",
       "question": "FoG counterterms 与不同 tracers 的 kmax 如何共同决定这项增益？",
       "affiliation": "Leinweber Institute for Theoretical Physics, Stanford University"
     },
     {
-      "id": "2610.12259",
-      "title": "An analytical model for non-local stochastic field-level galaxy bias on the sphere",
-      "authors": "Maximilian von Wietersheim-Kramsta et al.",
+      "id": "2610.16741",
+      "title": "The XMM Cluster Survey: Cross-Calibration of eROSITA and XMM using Dark Energy Survey Y3 Galaxy Clusters",
+      "authors": "J. E. Pilling et al.",
       "cross": false,
-      "topic": "Stochastic bias",
-      "summary": "BOLTS 用球面随机场描述 galaxy bias。仅用 FLAMINGO 的 projected power spectra 校准后，在指定 halo mass 范围内，模型对 equilateral bispectrum 的预测到约 10 Mpc 仍落在 sample variance 内。",
-      "question": "只验证 equilateral triangles，能否保证模型也能恢复长短 modes 的耦合？",
-      "affiliation": "Durham University"
-    },
-    {
-      "id": "2610.00674",
-      "title": "ROBIN-PIP: Robust Bayesian Field-Level Inference with Physics-Informed Priors",
-      "authors": "Ludvig Doeser et al.",
-      "cross": false,
-      "topic": "Simulation-based priors",
-      "summary": "ROBIN-PIP 把高精度模拟提供的 prior 引入 BORG。在模拟验证中，bias parameters 的 posterior standard deviations 最多下降 20%，采样的 autocorrelation length 也明显缩短。",
-      "question": "如果训练模拟与目标样本的 galaxy formation physics 不同，应怎样检查 coverage？",
-      "affiliation": "Oskar Klein Centre, Stockholm University"
-    },
-    {
-      "id": "2610.10530",
-      "title": "Constraints on Primordial Oscillatory Features from the Power Spectrum and Bispectrum of Redshift-Space Galaxy Clustering in DESI DR1",
-      "authors": "Shi-Fan Chen et al.",
-      "cross": false,
-      "topic": "Primordial features",
-      "summary": "固定 Planck 2018 cosmology 时，DESI DR1 中约 3σ 的 logarithmic feature 偏好主要来自 LRG2。放开 cosmological parameters 后偏好消失，相关波长又恰好接近 BAO 尺度。",
-      "question": "怎样通过改变 distance scale 来区分 primordial oscillation 和错位的 BAO peak？",
-      "affiliation": "Columbia University"
+      "topic": "X-ray calibration",
+      "summary": "研究者用 DES Y3 redMaPPer 样本找到 114 个同时被 XMM 与 eROSITA 探测的 clusters。两套 eROSITA 分析相容，但 XMM 测得的温度平均高出 28% ± 7%。",
+      "impactReason": "跨仪器的温标差异会传递到 cluster mass calibration，直接影响能否把两个 X-ray surveys 的样本放在一起做 cosmology。",
+      "question": "在相同能段、相同 aperture 上比较后，温度偏差是否仍依赖 cluster temperature？",
+      "affiliation": null
     }
   ]
 }
