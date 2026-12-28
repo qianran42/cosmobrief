@@ -48,16 +48,17 @@ dialog{color:inherit;background:var(--bg);border:1px solid var(--line);padding:2
 <div id="day"><h1 id="title">December 25, 2026</h1><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg><select id="issue" aria-label="Choose issue"></select></div>
 <p id="caption" aria-live="polite">Daily arXiv · astro-ph.CO</p>
 <nav aria-label="Reading lists"><div class="tabs"><button data-view="picks" aria-pressed="true">Picks</button><button data-view="all">All papers</button><button data-view="saved">Saved</button></div><label id="unread"><input type="checkbox" id="filter">Unread</label></nav>
-<section id="feed"><article><div class="topic">kSZ / Velocities</div><h2><a href="https://arxiv.org/abs/2612.40305">Multi-Tracer Analysis of Galaxy Clustering and the Kinetic Sunyaev-Zel&#x27;dovich Effect for Future Cosmological Surveys</a></h2><div class="meta">Zhuoyang Li, Yi Zheng</div><p class="desc">How much can a second tracer tell us about growth? Li and Zheng forecast joint constraints from galaxy clustering and the kinematic Sunyaev–Zel’dovich effect for two spectroscopic survey designs.</p><details><summary>Reading note</summary>The Fisher analysis models nonlinear redshift-space distortions and kSZ. Check how much of the gain survives when the optical-depth prior is relaxed. Distance-based peculiar velocities have a different calibration uncertainty.</details><a href="https://arxiv.org/pdf/2612.40305">PDF</a></article>
-<article><div class="topic">DESI / BAO</div><h2><a href="https://arxiv.org/abs/2612.40422">Measuring the redshift derivatives of cosmic distances using baryon acoustic oscillations</a></h2><div class="meta">Gong-Bo Zhao</div><p class="desc">A first redshift moment of galaxy pair counts recovers distance slopes inside a BAO bin. With broad priors, the DR1 slopes reduce the area of the 95% w₀–wₐ contour by about a third.</p><details><summary>Reading note</summary>The paper reports a 50% increase in inverse area. Check the covariance with standard BAO distances before treating the slopes as additional information. A similar moment could test how much a single effective redshift hides in a velocity analysis.</details><a href="https://arxiv.org/pdf/2612.40422">PDF</a></article>
-<article><div class="topic">Lensing / Reconstruction</div><h2><a href="https://arxiv.org/abs/2612.40901">Analytic Matter Power Spectrum Inference</a></h2><div class="meta">Shiming Gu, Ziang Yan, Ludovic van Waerbeke</div><p class="desc">A closed-form inversion turns tomographic shear into a 3D matter spectrum. On the largest scales in KiDS-Legacy, the inferred power depends strongly on the covariance model.</p><details><summary>Reading note</summary>Geometry, growth and covariance are held fixed. The noiseless amplitude test covers 0.04 &lt; k &lt; 1.7 Mpc⁻¹. Extrapolating that accuracy to the longest modes used for local PNG needs a separate test.</details><a href="https://arxiv.org/pdf/2612.40901">PDF</a></article>
-<article><div class="topic">DESI / Geometry</div><h2><a href="https://arxiv.org/abs/2612.40706">Differential Alcock-Paczyński-Ethrington tests: Joint analysis using a Gaussian Process based semi-parametric approach</a></h2><div class="meta">Pankaj Chavan, Tapomoy Guha Sarkar</div><p class="desc">The authors track relative Alcock–Paczyński distortions across redshift and compare BAO distances with supernovae. A dip near z ≈ 1 changes significance with the resampling method.</p><details><summary>Reading note</summary>The two local significances are 2.8σ and 2.0σ. Check how much the choice of pivot and the search across redshifts affect the result.</details><a href="https://arxiv.org/pdf/2612.40706">PDF</a></article>
+<section id="feed"><article><div class="topic">kSZ / Velocities</div><h2><a href="https://arxiv.org/abs/2612.40305">Multi-Tracer Analysis of Galaxy Clustering and the Kinetic Sunyaev-Zel&#x27;dovich Effect for Future Cosmological Surveys</a></h2><div class="meta">Zhuoyang Li, Yi Zheng</div><p class="desc">Li and Zheng forecast how much the kinetic Sunyaev–Zel’dovich effect (kSZ) adds to galaxy clustering when both surveys cover the same volume. They model redshift-space clustering and the galaxy–kSZ cross-spectrum, comparing standard BAO and growth measurements with ShapeFit and full modeling. For DESI paired with CMB-S4, they forecast up to a 20% improvement in constraints on dynamical dark energy parameters.</p><p class="desc">Two effects drive the gain. The tracers share some of the same cosmic fluctuations, and nonlinear scale dependence helps separate the growth rate from the electron optical depth that weights the velocity signal. The benefit shrinks with less sky overlap or noisier CMB maps. The authors flag galaxy bias and nonlinear velocities as modeling uncertainties that still need tests on realistic mocks.</p><details><summary>Reading note</summary>To isolate the source of the gain, compare forecasts with and without the cross-covariance, then vary the optical-depth prior. Distance-based velocity measurements have a different calibration uncertainty.</details><a href="https://arxiv.org/pdf/2612.40305">PDF</a></article>
+<article><div class="topic">DESI / BAO</div><h2><a href="https://arxiv.org/abs/2612.40422">Measuring the redshift derivatives of cosmic distances using baryon acoustic oscillations</a></h2><div class="meta">Gong-Bo Zhao</div><p class="desc">A BAO measurement at one effective redshift discards information about how the acoustic scale changes across the bin. Zhao recovers part of that information by weighting galaxy pairs by redshift and tracking the shift of the BAO peak. This yields separate slopes for the transverse and radial distances without choosing a parametric expansion history. The method was tested on light-cone mocks.</p><p class="desc">All ten slopes measured in DESI DR1 agree with the Planck ΛCDM prediction. The ratio of the transverse distance derivative to the Hubble distance is 1.17 ± 0.13, consistent with the flat-space value of one. With broad priors, adding the slopes raises the inverse area of the BAO-only 95% w₀–wₐ contour by 50%, equivalent to shrinking the area by one third.</p><details><summary>Reading note</summary>Check how the analysis models the covariance of distances and slopes measured from the same pairs. A similar redshift weight could test the effective-redshift approximation for velocity multipoles.</details><a href="https://arxiv.org/pdf/2612.40422">PDF</a></article>
+<article><div class="topic">Lensing / Reconstruction</div><h2><a href="https://arxiv.org/abs/2612.40901">Analytic Matter Power Spectrum Inference</a></h2><div class="meta">Shiming Gu, Ziang Yan, Ludovic van Waerbeke</div><p class="desc">Cosmic shear combines matter fluctuations over a range of distances, so a change in the shear signal can be hard to assign to a particular physical scale. Gu and collaborators reconstruct the three-dimensional matter power spectrum from shear measured in redshift bins. With geometry, growth history and covariance fixed, the Gaussian likelihood is quadratic in the band powers. Regularization then lets them solve directly for those amplitudes.</p><p class="desc">Once the projection operator is built, a reconstruction including covariance propagation takes less than a second. In noiseless amplitude tests, fractional residuals stay below 2.5% for 0.04 &lt; k &lt; 1.7 Mpc⁻¹. In KiDS-Legacy data, the largest scales are sensitive to the covariance prescription. Neither reconstruction finds steadily increasing suppression toward higher k within the tested range.</p><details><summary>Reading note</summary>The speed makes this a useful sensitivity test. Vary the covariance and regularization independently before extrapolating the method to the much longer wavelengths used for local PNG.</details><a href="https://arxiv.org/pdf/2612.40901">PDF</a></article>
+<article><div class="topic">DESI / Geometry</div><h2><a href="https://arxiv.org/abs/2612.40706">Differential Alcock-Paczyński-Ethrington tests: Joint analysis using a Gaussian Process based semi-parametric approach</a></h2><div class="meta">Pankaj Chavan, Tapomoy Guha Sarkar</div><p class="desc">Different expansion histories can give the same Alcock–Paczyński (AP) ratio at one redshift. Chavan and Guha Sarkar instead track how the ratio departs from a fitted flat ΛCDM model relative to a reference redshift. In DESI DR2 BAO data, the relative distortion falls by about 9% between z = 0.51 and a broad minimum near z = 1.</p><p class="desc">The authors use a Gaussian process to reconstruct the AP statistic jointly with a distance-duality test from BAO and Type Ia supernovae. Combining the two in log space cancels the explicit transverse BAO distance while retaining the covariance. Near z = 0.8, the supernova distance falls between the two BAO estimates with 97–98% posterior probability. The dip’s local significance ranges from 2.0σ to 2.8σ across resampling methods.</p><details><summary>Reading note</summary>The ordering probability and the significance of the dip answer different questions. Check how the pivot and the search over redshift affect any global claim about evolving dark energy.</details><a href="https://arxiv.org/pdf/2612.40706">PDF</a></article>
 </section>
 </main>
 <footer><a href="https://arxiv.org/list/astro-ph.CO/recent" target="_blank" rel="noopener">arXiv · astro-ph.CO</a> &nbsp;·&nbsp; New submissions and cross-lists. Reading history stays in this browser.</footer>
 <dialog id="prefs"><form id="options">
 <div class="row"><h2>Reading preferences</h2><button id="close" type="button" aria-label="Close">Close</button></div>
 <p class="small">Picks favor large-scale structure, primordial non-Gaussianity, survey systematics, velocities and inference. Adjust the shortlist with comma-separated terms.</p>
+<label><input id="compact" type="checkbox"> Compact summaries</label>
 <label>Prioritize keywords or authors<input id="include" type="text" placeholder="SPHEREx, bias hardening"></label>
 <label>Hide from Picks<input id="exclude" type="text" placeholder="Strong lensing, axions"></label>
 <div class="row"><button type="reset">Reset</button><button class="apply">Apply</button></div>
@@ -90,8 +91,8 @@ const archive={
       "cross": false,
       "score": 95,
       "topic": "Lensing / Reconstruction",
-      "summary": "A closed-form inversion turns tomographic shear into a 3D matter spectrum. On the largest scales in KiDS-Legacy, the inferred power depends strongly on the covariance model.",
-      "note": "Geometry, growth and covariance are held fixed. The noiseless amplitude test covers 0.04 \u003c k \u003c 1.7 Mpc⁻¹. Extrapolating that accuracy to the longest modes used for local PNG needs a separate test."
+      "summary": "Cosmic shear combines matter fluctuations over a range of distances, so a change in the shear signal can be hard to assign to a particular physical scale. Gu and collaborators reconstruct the three-dimensional matter power spectrum from shear measured in redshift bins. With geometry, growth history and covariance fixed, the Gaussian likelihood is quadratic in the band powers. Regularization then lets them solve directly for those amplitudes.\n\nOnce the projection operator is built, a reconstruction including covariance propagation takes less than a second. In noiseless amplitude tests, fractional residuals stay below 2.5% for 0.04 \u003c k \u003c 1.7 Mpc⁻¹. In KiDS-Legacy data, the largest scales are sensitive to the covariance prescription. Neither reconstruction finds steadily increasing suppression toward higher k within the tested range.",
+      "note": "The speed makes this a useful sensitivity test. Vary the covariance and regularization independently before extrapolating the method to the much longer wavelengths used for local PNG."
     },
     {
       "id": "2612.40811",
@@ -106,8 +107,8 @@ const archive={
       "cross": false,
       "score": 82,
       "topic": "DESI / Geometry",
-      "summary": "The authors track relative Alcock–Paczyński distortions across redshift and compare BAO distances with supernovae. A dip near z ≈ 1 changes significance with the resampling method.",
-      "note": "The two local significances are 2.8σ and 2.0σ. Check how much the choice of pivot and the search across redshifts affect the result."
+      "summary": "Different expansion histories can give the same Alcock–Paczyński (AP) ratio at one redshift. Chavan and Guha Sarkar instead track how the ratio departs from a fitted flat ΛCDM model relative to a reference redshift. In DESI DR2 BAO data, the relative distortion falls by about 9% between z = 0.51 and a broad minimum near z = 1.\n\nThe authors use a Gaussian process to reconstruct the AP statistic jointly with a distance-duality test from BAO and Type Ia supernovae. Combining the two in log space cancels the explicit transverse BAO distance while retaining the covariance. Near z = 0.8, the supernova distance falls between the two BAO estimates with 97–98% posterior probability. The dip’s local significance ranges from 2.0σ to 2.8σ across resampling methods.",
+      "note": "The ordering probability and the significance of the dip answer different questions. Check how the pivot and the search over redshift affect any global claim about evolving dark energy."
     },
     {
       "id": "2612.40664",
@@ -122,8 +123,8 @@ const archive={
       "cross": false,
       "score": 98,
       "topic": "DESI / BAO",
-      "summary": "A first redshift moment of galaxy pair counts recovers distance slopes inside a BAO bin. With broad priors, the DR1 slopes reduce the area of the 95% w₀–wₐ contour by about a third.",
-      "note": "The paper reports a 50% increase in inverse area. Check the covariance with standard BAO distances before treating the slopes as additional information. A similar moment could test how much a single effective redshift hides in a velocity analysis."
+      "summary": "A BAO measurement at one effective redshift discards information about how the acoustic scale changes across the bin. Zhao recovers part of that information by weighting galaxy pairs by redshift and tracking the shift of the BAO peak. This yields separate slopes for the transverse and radial distances without choosing a parametric expansion history. The method was tested on light-cone mocks.\n\nAll ten slopes measured in DESI DR1 agree with the Planck ΛCDM prediction. The ratio of the transverse distance derivative to the Hubble distance is 1.17 ± 0.13, consistent with the flat-space value of one. With broad priors, adding the slopes raises the inverse area of the BAO-only 95% w₀–wₐ contour by 50%, equivalent to shrinking the area by one third.",
+      "note": "Check how the analysis models the covariance of distances and slopes measured from the same pairs. A similar redshift weight could test the effective-redshift approximation for velocity multipoles."
     },
     {
       "id": "2612.40305",
@@ -132,8 +133,8 @@ const archive={
       "cross": false,
       "score": 99,
       "topic": "kSZ / Velocities",
-      "summary": "How much can a second tracer tell us about growth? Li and Zheng forecast joint constraints from galaxy clustering and the kinematic Sunyaev–Zel’dovich effect for two spectroscopic survey designs.",
-      "note": "The Fisher analysis models nonlinear redshift-space distortions and kSZ. Check how much of the gain survives when the optical-depth prior is relaxed. Distance-based peculiar velocities have a different calibration uncertainty."
+      "summary": "Li and Zheng forecast how much the kinetic Sunyaev–Zel’dovich effect (kSZ) adds to galaxy clustering when both surveys cover the same volume. They model redshift-space clustering and the galaxy–kSZ cross-spectrum, comparing standard BAO and growth measurements with ShapeFit and full modeling. For DESI paired with CMB-S4, they forecast up to a 20% improvement in constraints on dynamical dark energy parameters.\n\nTwo effects drive the gain. The tracers share some of the same cosmic fluctuations, and nonlinear scale dependence helps separate the growth rate from the electron optical depth that weights the velocity signal. The benefit shrinks with less sky overlap or noisier CMB maps. The authors flag galaxy bias and nonlinear velocities as modeling uncertainties that still need tests on realistic mocks.",
+      "note": "To isolate the source of the gain, compare forecasts with and without the cross-covariance, then vary the optical-depth prior. Distance-based velocity measurements have a different calibration uncertainty."
     },
     {
       "id": "2612.41389",
@@ -205,13 +206,15 @@ function papers(d){
 function article(p){
  const {id,title,authors,topic,date,summary,question}=p,opened=openIds.has(id);
  const marked=!!saved[id],done=!!read[id],detail=p.note||question,description=summary;
+ const paragraphs=description?description.split(/\n\s*\n/).filter(Boolean):[];
+ const shortened=prefs[2]&&paragraphs.length>1&&!opened;
  const url='https://arxiv.org/abs/'+id;
  let byline=authors.length>98&&!opened&&(detail||authors.includes(','))?authors.split(',').slice(0,2).join(', ')+' et al.':authors;
  return '<article data-id="'+id+'" class="'+(done?'read':'')+'"><div class="topic"><span>'+esc(topic||(p.cross?'Cross-list':'astro-ph.CO'))+'</span><button class="bookmark" aria-label="'+(marked?'Unsave ':'Save ')+id+'" title="'+(marked?'Unsave':'Save')+'" aria-pressed="'+marked+'" data-action="save">'+bookmark+'</button></div>'+
  '<h2><a href="'+url+'" target="_blank" rel="noopener">'+esc(title)+'</a></h2><div class="meta">'+esc(byline)+' &nbsp;·&nbsp; '+(view==='saved'||$('find').value?fmt(date)+' &nbsp;·&nbsp; ':'')+id+'</div>'+
- (description?'<p class="desc">'+(p.excerpt?'<span class="small">Abstract excerpt &nbsp; </span>':'')+esc(description)+'</p>':'')+
- (opened&&detail?'<div class="detail" id="note-'+id+'">'+esc(detail)+'</div>':'')+
- '<div class="links">'+(detail?'<button data-action="more" class="more" aria-expanded="'+opened+'">'+(opened?'Less':p.note?'Reading note':'Reading question')+chevron+'</button>':'')+
+ (description?'<p class="desc">'+(p.excerpt?'<span class="small">Abstract excerpt &nbsp; </span>':'')+(shortened?paragraphs.slice(0,1):paragraphs).map(esc).join('</p><p class="desc">')+'</p>':'')+
+ (opened&&detail?'<div class="detail" id="note-'+id+'"><strong>Reading note</strong><p>'+esc(detail)+'</p>'+'</div>':'')+
+ '<div class="links">'+((detail||paragraphs.length>1)?'<button data-action="more" class="more" aria-expanded="'+opened+'">'+(opened?'Show less':shortened?'Full summary':p.note?'Reading note':'Reading question')+chevron+'</button>':'')+
  '<a href="'+url+'" target="_blank" rel="noopener">arXiv</a><a href="https://arxiv.org/pdf/'+id+'" target="_blank" rel="noopener">PDF</a>'+
  '<button class="done" data-action="read" aria-pressed="'+done+'">'+(done?'✓ Read':'Mark read')+'</button></div></article>';
 }
@@ -219,7 +222,7 @@ function render(){
  const q=norm($('find').value.replace(/^arxiv\s*:\s*/i,'')),current=papers(day);
  const picks=current.filter(p=>p.score>=20).slice(0,5);
  let list=q?days.flatMap(papers).filter(p=>q.split(' ').every(w=>p.text.includes(w))):
- view==='saved'?Object.values(saved).sort((a,b)=>b.at-a.at):view==='all'?current:picks;
+ view==='saved'?Object.values(saved).map(p=>({...p,...archive[p.date]?.find(item=>item.id===p.id)})).sort((a,b)=>b.at-a.at):view==='all'?current:picks;
  if($('filter').checked)list=list.filter(p=>!read[p.id]);
  rows=list;
  $('day').hidden=!!q||view==='saved';$('title').textContent=fmt(day);$('issue').value=day;
@@ -244,9 +247,9 @@ $('feed').onclick=e=>{
  if(a==='save'){if(saved[id])delete saved[id];else saved[id]={...p,at:Date.now()};put('saved',saved)}
  render();
 };
-$('settings').onclick=()=>{$('include').value=prefs[0];$('exclude').value=prefs[1];$('prefs').showModal()};
+$('settings').onclick=()=>{$('include').value=prefs[0];$('exclude').value=prefs[1];$('compact').checked=!!prefs[2];$('prefs').showModal()};
 $('close').onclick=()=>$('prefs').close();
-$('options').onsubmit=e=>{e.preventDefault();prefs=[$('include').value,$('exclude').value];put('prefs',prefs);$('prefs').close();go('picks')};
+$('options').onsubmit=e=>{e.preventDefault();prefs=[$('include').value,$('exclude').value,$('compact').checked];put('prefs',prefs);$('prefs').close();go('picks')};
 document.documentElement.classList.toggle('dark',get('dark',false));
 $('theme').onclick=()=>put('dark',document.documentElement.classList.toggle('dark'));
 render();

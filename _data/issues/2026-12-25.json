@@ -24,8 +24,8 @@
     "cross": false,
     "score": 95,
     "topic": "Lensing / Reconstruction",
-    "summary": "A closed-form inversion turns tomographic shear into a 3D matter spectrum. On the largest scales in KiDS-Legacy, the inferred power depends strongly on the covariance model.",
-    "note": "Geometry, growth and covariance are held fixed. The noiseless amplitude test covers 0.04 \u003c k \u003c 1.7 Mpc⁻¹. Extrapolating that accuracy to the longest modes used for local PNG needs a separate test."
+    "summary": "Cosmic shear combines matter fluctuations over a range of distances, so a change in the shear signal can be hard to assign to a particular physical scale. Gu and collaborators reconstruct the three-dimensional matter power spectrum from shear measured in redshift bins. With geometry, growth history and covariance fixed, the Gaussian likelihood is quadratic in the band powers. Regularization then lets them solve directly for those amplitudes.\n\nOnce the projection operator is built, a reconstruction including covariance propagation takes less than a second. In noiseless amplitude tests, fractional residuals stay below 2.5% for 0.04 \u003c k \u003c 1.7 Mpc⁻¹. In KiDS-Legacy data, the largest scales are sensitive to the covariance prescription. Neither reconstruction finds steadily increasing suppression toward higher k within the tested range.",
+    "note": "The speed makes this a useful sensitivity test. Vary the covariance and regularization independently before extrapolating the method to the much longer wavelengths used for local PNG."
   },
   {
     "id": "2612.40811",
@@ -40,8 +40,8 @@
     "cross": false,
     "score": 82,
     "topic": "DESI / Geometry",
-    "summary": "The authors track relative Alcock–Paczyński distortions across redshift and compare BAO distances with supernovae. A dip near z ≈ 1 changes significance with the resampling method.",
-    "note": "The two local significances are 2.8σ and 2.0σ. Check how much the choice of pivot and the search across redshifts affect the result."
+    "summary": "Different expansion histories can give the same Alcock–Paczyński (AP) ratio at one redshift. Chavan and Guha Sarkar instead track how the ratio departs from a fitted flat ΛCDM model relative to a reference redshift. In DESI DR2 BAO data, the relative distortion falls by about 9% between z = 0.51 and a broad minimum near z = 1.\n\nThe authors use a Gaussian process to reconstruct the AP statistic jointly with a distance-duality test from BAO and Type Ia supernovae. Combining the two in log space cancels the explicit transverse BAO distance while retaining the covariance. Near z = 0.8, the supernova distance falls between the two BAO estimates with 97–98% posterior probability. The dip’s local significance ranges from 2.0σ to 2.8σ across resampling methods.",
+    "note": "The ordering probability and the significance of the dip answer different questions. Check how the pivot and the search over redshift affect any global claim about evolving dark energy."
   },
   {
     "id": "2612.40664",
@@ -56,8 +56,8 @@
     "cross": false,
     "score": 98,
     "topic": "DESI / BAO",
-    "summary": "A first redshift moment of galaxy pair counts recovers distance slopes inside a BAO bin. With broad priors, the DR1 slopes reduce the area of the 95% w₀–wₐ contour by about a third.",
-    "note": "The paper reports a 50% increase in inverse area. Check the covariance with standard BAO distances before treating the slopes as additional information. A similar moment could test how much a single effective redshift hides in a velocity analysis."
+    "summary": "A BAO measurement at one effective redshift discards information about how the acoustic scale changes across the bin. Zhao recovers part of that information by weighting galaxy pairs by redshift and tracking the shift of the BAO peak. This yields separate slopes for the transverse and radial distances without choosing a parametric expansion history. The method was tested on light-cone mocks.\n\nAll ten slopes measured in DESI DR1 agree with the Planck ΛCDM prediction. The ratio of the transverse distance derivative to the Hubble distance is 1.17 ± 0.13, consistent with the flat-space value of one. With broad priors, adding the slopes raises the inverse area of the BAO-only 95% w₀–wₐ contour by 50%, equivalent to shrinking the area by one third.",
+    "note": "Check how the analysis models the covariance of distances and slopes measured from the same pairs. A similar redshift weight could test the effective-redshift approximation for velocity multipoles."
   },
   {
     "id": "2612.40305",
@@ -66,8 +66,8 @@
     "cross": false,
     "score": 99,
     "topic": "kSZ / Velocities",
-    "summary": "How much can a second tracer tell us about growth? Li and Zheng forecast joint constraints from galaxy clustering and the kinematic Sunyaev–Zel’dovich effect for two spectroscopic survey designs.",
-    "note": "The Fisher analysis models nonlinear redshift-space distortions and kSZ. Check how much of the gain survives when the optical-depth prior is relaxed. Distance-based peculiar velocities have a different calibration uncertainty."
+    "summary": "Li and Zheng forecast how much the kinetic Sunyaev–Zel’dovich effect (kSZ) adds to galaxy clustering when both surveys cover the same volume. They model redshift-space clustering and the galaxy–kSZ cross-spectrum, comparing standard BAO and growth measurements with ShapeFit and full modeling. For DESI paired with CMB-S4, they forecast up to a 20% improvement in constraints on dynamical dark energy parameters.\n\nTwo effects drive the gain. The tracers share some of the same cosmic fluctuations, and nonlinear scale dependence helps separate the growth rate from the electron optical depth that weights the velocity signal. The benefit shrinks with less sky overlap or noisier CMB maps. The authors flag galaxy bias and nonlinear velocities as modeling uncertainties that still need tests on realistic mocks.",
+    "note": "To isolate the source of the gain, compare forecasts with and without the cross-covariance, then vary the optical-depth prior. Distance-based velocity measurements have a different calibration uncertainty."
   },
   {
     "id": "2612.41389",

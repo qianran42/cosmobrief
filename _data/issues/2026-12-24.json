@@ -36,8 +36,8 @@
     "cross": false,
     "score": 73,
     "topic": "Bispectrum",
-    "summary": "Evolution across the light cone can suppress the squeezed 21 cm bispectrum during cosmic dawn. Comparing narrow and broad redshift slices would isolate the effect.",
-    "note": "The signal here is astrophysical. Its amplitude cannot be transferred directly to a primordial non-Gaussianity analysis."
+    "summary": "A three-dimensional 21 cm survey samples different stages of cosmic dawn along the line of sight. Nasreen and collaborators compare simulated light cones with volumes evaluated at a single cosmic time to isolate how that mixing changes skewness and the bispectrum. They vary X-ray heating and the masses of the halos hosting the radiation sources.\n\nDuring rapid evolution, the light-cone signal usually has a smaller large-scale bispectrum in both squeezed and equilateral triangles. The largest suppression factors reach about 12, 25 and 50 in their weak, moderate and strong heating scenarios, respectively. The positive phase of the bispectrum also extends over a wider redshift interval. A single effective redshift can therefore misrepresent both the amplitude and timing of the signal.",
+    "note": "The transferable test is to compare squeezed responses in thin slices and wide redshift windows. The numerical suppression factors depend on the heating history and cannot be applied directly to galaxy PNG."
   },
   {
     "id": "2612.38368",
@@ -70,8 +70,8 @@
     "cross": true,
     "score": 86,
     "topic": "Inference / Selection",
-    "summary": "High-redshift odds for JWST candidates fall when the prior is uniform in scale factor. The treatment of low-significance fluxes also changes which candidates survive.",
-    "note": "The proposed bounds hold within a specified family of priors at fixed likelihood. Propagate the competing redshift solutions before assigning an extreme-value significance."
+    "summary": "For very distant JWST candidates, a high-redshift Lyman break can compete with a lower-redshift explanation of the same photometry. Haridasu and collaborators study eleven candidates at z ≈ 15–32 and ten spectroscopic controls. Changing from a prior uniform in redshift to one uniform in scale factor multiplies the odds of the high-redshift solution by roughly 0.01–0.18 across the competing solutions.\n\nHow the fit handles faint measurements matters too. In EAZY, two of eleven candidates clear the authors’ probability threshold when weak fluxes retain their measured values. Setting those fluxes to zero at the same uncertainty increases the count to five. The two priors bound the probability within a specified prior family for a fixed likelihood, but even a candidate that passes both checks can be a false positive.",
+    "note": "For extreme-value statistics, propagate both redshift solutions into the inferred mass distribution. A threshold on the preferred redshift alone can hide the sensitivity of the high-mass tail to the likelihood."
   },
   {
     "id": "2612.38766",
@@ -104,8 +104,8 @@
     "cross": true,
     "score": 89,
     "topic": "Peculiar velocities",
-    "summary": "A misplaced Local Group barycentre can mimic a bulk flow. The authors find no significant bulk velocity in their nearby sample.",
-    "note": "A useful mock test would shift the assumed reference frame and measure the resulting density–velocity dipole. The local dispersion need not describe damping on survey scales."
+    "summary": "Could a coherent motion of nearby galaxies be an artifact of where we place the Local Group’s centre of mass? Wagner and collaborators examine radial velocities and distances from the tip of the red giant branch for 78 isolated galaxies within 5 Mpc. They fit the 25 galaxies within 2.75 Mpc with a spherical model that includes the Local Group’s gravity in an expanding background.\n\nThe fit gives a local expansion rate of 72.7 ± 3.3 km s⁻¹ Mpc⁻¹ and a radial velocity dispersion of 31.1 ± 3.5 km s⁻¹. The authors find no significant bulk velocity. They show how an incorrect barycentre can generate an apparent flow, while the attraction of nearby massive galaxies can bias the inferred local expansion.",
+    "note": "Try shifting the assumed reference frame in a mock catalogue and measuring the density–velocity dipole again. This small volume samples a particular environment, so its dispersion is a poor default for survey-scale damping."
   },
   {
     "id": "2612.37779",

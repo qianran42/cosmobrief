@@ -6,8 +6,8 @@
     "cross": false,
     "score": 100,
     "topic": "EFT / Galaxy bias",
-    "summary": "The calculation spans the two-loop redshift-space galaxy power spectrum and the one-loop bispectrum and trispectrum.",
-    "note": "Reading question based on the title alone. Which counterterms are shared across the three statistics, and which enter the covariance of a quadratic estimator?"
+    "summary": "Ivanov and Philcox derive a consistent effective field theory for the two-loop galaxy power spectrum and the one-loop bispectrum and trispectrum in redshift space. They show that dark matter stress-tensor counterterms already absorb spatially nonlocal ultraviolet divergences. The remaining galaxy terms are local. They also connect mixed stochastic and deterministic bias operators to the way long-wavelength fields modulate noise correlations.\n\nWith the time dependence of the dark matter stress tensor fixed, the power spectrum model has 51 free parameters. Adding the bispectrum brings the total to 66, and including the trispectrum raises it to 148. At z = 0.61, the two-loop model fits the PT Challenge galaxy spectrum out to k = 0.39 h Mpc⁻¹, yet the σ₈ constraint improves little.",
+    "note": "Which nuisance directions overlap with the response to σ₈ as kₘₐₓ increases? Comparing marginalized information with the fixed-nuisance result would help distinguish parameter degeneracies from a lack of independent growth information."
   },
   {
     "id": "2612.37631",
@@ -70,8 +70,8 @@
     "cross": false,
     "score": 96,
     "topic": "DESI / Reconstruction",
-    "summary": "In independent mocks, TWIST cuts the uncertainty on isotropic BAO dilation by 8–11% and on anisotropic distortion by 10–14%.",
-    "note": "The method changes smoothing, selection-function regularization and tidal corrections together. Test each separately. A shift in the best fit can affect the dark energy interpretation even when the error bars shrink."
+    "summary": "Can a search over reconstruction algorithms recover more BAO information than standard Gaussian smoothing? The authors use MadEvolve to explore changes on mock catalogues with realistic survey boundaries. The resulting algorithm, TWIST, combines a Wiener-like filter, a regularized selection function, a second-order tidal correction and a two-pass displacement estimate. On independent mocks, errors fall by 8–11% for isotropic dilation and 10–14% for anisotropic distortion.\n\nIn the DESI DR1 luminous red galaxy sample, the reductions reach 12% and 15%, respectively. Combining the revised BAO measurements with CMB and supernova data lowers the reported preference for evolving dark energy by 0.5σ, to 2.0–3.3σ depending on the supernova sample. The authors attribute most of this change to shifts in the central BAO values.",
+    "note": "An informative comparison would switch the filter, selection treatment and tidal correction on separately. Track shifts in the fitted distances and coverage on held-out mocks alongside the change in precision."
   },
   {
     "id": "2612.36375",
@@ -110,8 +110,8 @@
     "cross": false,
     "score": 92,
     "topic": "Galaxy bias",
-    "summary": "Weighting the halo–matter cross-correlation by spherical harmonics separates isotropic bias from directional information about a halo’s environment.",
-    "note": "The expansion uses the tracer’s major axis. Connecting it to the observed redshift-space quadrupole requires modeling orientation selection relative to the line of sight."
+    "summary": "Two halos with similar large-scale bias can sit in very different tidal environments. Soto-Suárez and collaborators measure that direction dependence by weighting each halo’s Fourier-space correlation with the matter field using spherical harmonics aligned with its major axis. The monopole recovers ordinary object-by-object bias. Tests on Gaussian profiles show that elongated and flattened distributions give opposite signs for the quadrupole.\n\nFor central galaxies in TNG300 at z = 0, the mean dipole is consistent with zero, as expected when the two ends of an axis are indistinguishable. The mean quadrupole is negative in every environment, indicating preferential elongation along the halo major axis. Its magnitude rises from about 0.1 to 1.2 over the mass range studied and is strongest in nodes and filaments.",
+    "note": "The estimator uses each halo’s own axis. To relate it to a redshift-space quadrupole, model how shape selection changes the distribution of orientations relative to the observer."
   },
   {
     "id": "2612.35602",
@@ -150,8 +150,8 @@
     "cross": true,
     "score": 79,
     "topic": "Inference",
-    "summary": "A modular likelihood separates calculable physical processes from learned responses, allowing some calibrations to survive a model change.",
-    "note": "The demonstration includes simulated Higgs production. For imaging systematics, the key question is whether control samples can isolate the selection response from cosmology."
+    "summary": "A network trained on a complete simulation can tie a detector calibration to one particular theory of how events are produced. Ngairangbam and Spannowsky separate the probability of an intermediate physical state from the response conditional on that state. The resulting likelihood lets them update a calculable stage and reuse a learned response if the intermediate variables capture the relevant dependencies.\n\nIn a simulated Higgs analysis, conditioning the response on three parton-shower properties lets the authors revise the radiation model without retraining. Averaging over the original radiation patterns predicts the wrong direction of the rate shift. In a second test using gravitational waves injected into measured noise, the choice of data compression determines whether a more accurate waveform improves the inferred binary orientation.",
+    "note": "For survey selection, a useful stress test is to recalibrate the response at one cosmology and vary the input clustering. Residual changes at fixed intermediate variables would identify what the conditioning set misses."
   },
   {
     "id": "2612.37135",
