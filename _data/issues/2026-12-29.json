@@ -1,0 +1,352 @@
+[
+  {
+    "id": "2612.42208",
+    "title": "Probing Cosmic Parity Violation with Intrinsic Alignments of DESI DR1 Luminous Red Galaxies",
+    "authors": "Teppei Okumura, Toshiki Kurita, Misao Sasaki",
+    "cross": false,
+    "affiliation": "Institute of Astronomy and Astrophysics, Academia Sinica",
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "利用 1.06 million 个 DESI DR1 LRG 的 spectroscopic redshifts 和 DES Legacy Surveys DR9 的 galaxy orientations，构造 parity-odd shape correlation 的 dipole 与 octupole，检验 cosmic parity violation。两者与零一致（joint χ²=7.98/16），位置角 offset 也未见证据；在固定 shape bias 的前提下，primordial parity-odd trispectrum 振幅仍与零相容。"
+  },
+  {
+    "id": "2612.42475",
+    "title": "Constraints on Scale-Dependent $A_{\\rm{L}}(\\ell)$ from Planck and ACT DR6: Phenomenological Exploration and Insights from Combined CMB and Lensing Probes",
+    "authors": "Lu Chen, Pei-Yuan Xu, Yu-Jun Dong, Yang Han, Guo-Hao Li",
+    "cross": false,
+    "affiliation": "Shandong Provincial Key Laboratory of Light Field Manipulation Physics and Applications, School of Physics and Optoelectronics, Shandong Normal University",
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "用 Planck 与 ACT DR6 的 TT、TE、EE 以及 CMB lensing reconstruction，比较 constant、logarithmic 和 power-law 三种 scale-dependent $A_L(\\ell)$ 模型。联合 lensing 后得到 $A_L=1.049\\pm0.034$，running 在 $30\\le\\ell\\le3000$ 内不超过约 10%，power-law 的弱偏好消失，结果支持 $A_L(\\ell)=1$；主要限制是 phenomenological 参数退化。"
+  },
+  {
+    "id": "2612.42528",
+    "title": "Memory burden and diffuse gamma-ray limits on primordial black hole abundance: the effects of Kerr spin, two-peak and continuous mass functions",
+    "authors": "Kai-Wen Xiang, Si-Yu Chen, Hong-Hao Zhang, Tiberiu Harko",
+    "cross": false,
+    "affiliation": "School of Physics, Sun Yat-sen University",
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "结合 BlackHawk spectra 与 INTEGRAL/SPI、COMPTEL、EGRET、Fermi-LAT、LHAASO 数据，研究 memory burden 对 Kerr、two-peak 和 continuous PBH mass functions 的 diffuse gamma-ray limits。初始 spin 从 0 到 0.9 会把 onset mass 从 $7.8\\times10^{14}$ 提到 $9.7\\times10^{14}$ g；低质量尾部可使 limit 收紧 32% 或放松 30%，结论依赖 evaporation prescription。"
+  },
+  {
+    "id": "2612.42703",
+    "title": "Late-time parity violation in tracer clustering",
+    "authors": "Matthew Lewandowski",
+    "cross": false,
+    "affiliation": "Theoretical Physics Department, CERN",
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "在 Effective Field Theory of Large-Scale Structure 中推导 late-time parity violation 对 redshift-space bispectrum 与 real-space trispectrum 的 deterministic 和 stochastic contributions。五个 bispectrum quadrupoles 中有两个只对 parity violation 敏感，relative-velocity terms 还能增强 squeezed limit；工作给出可用于 DESI 等 survey 的 search channels，但尚未提供真实数据约束。"
+  },
+  {
+    "id": "2612.44326",
+    "title": "Imprints of a cosmological bounce on gravitational waves from first-order phase transitions",
+    "authors": "Yuan-Jie Li, Jing Liu, Zong-Kuan Guo",
+    "cross": false,
+    "affiliation": "International Centre for Theoretical Physics Asia-Pacific, University of Chinese Academy of Sciences",
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "通过 $512^3$ lattice simulations 比较 bouncing cosmology 中 contraction 与 expansion 阶段的 inverse/direct first-order phase transitions，并传播其 gravitational-wave spectrum 穿过 nonsingular bounce。相同 FOPT 参数下，contraction 的 collision peak wavenumber 和 amplitude 更低，而 bounce 会放大 long-wavelength modes 并产生 spectral breaks；结果依赖理想化 bounce background 与固定源参数。"
+  },
+  {
+    "id": "2612.44622",
+    "title": "Testing inhomogeneous Einstein-de Sitter and dynamical dark energy cosmologies with cosmic chronometers",
+    "authors": "G. Dálya et al.",
+    "cross": false,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "用 36 个 cosmic chronometer 的 $H(z)$ measurements（$0.07\\le z\\le1.965$）比较两种 inhomogeneous Einstein–de Sitter histories、flat $\\Lambda$CDM 和 $w_0w_a$CDM，并纳入 DESI DR1 correlations。各模型的 $χ²_{min}=21.89$–23.03、Bayes factors 接近零，且 kinematic test 未发现加速证据；$H_0$ 对 stellar-population uncertainties 很敏感。"
+  },
+  {
+    "id": "2612.44676",
+    "title": "CHEX-MATE: Characterisation of galaxy clusters dynamical state with Zernike Polynomials on X-ray images",
+    "authors": "A. Ferragamo et al.",
+    "cross": false,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "将 Zernike Polynomials 扩展到 XMM-Newton 的 CHEX-MATE X-ray images，并用 The Three Hundred mock clusters 校准连续 dynamical-state indicator。对 118 个 galaxy clusters，指标与经典 X-ray classification 的 correlation 达 87%，与 21 个共同样本的 Planck tSZ relaxation parameter 约 50%；方法提供独立 morphology 描述，但 outliers 受 X-ray 与 tSZ 对 gas morphology 的不同敏感性影响。"
+  },
+  {
+    "id": "2612.44700",
+    "title": "Testing modified gravity on cosmological scales using 21 cm signals from late Universe",
+    "authors": "Boyu Zhang, Chang Feng, Filipe B. Abdalla",
+    "cross": false,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "推导 late-Universe neutral-hydrogen intensity mapping 的 multifrequency 21-cm power spectra，加入 modified-gravity parameters 并用 mock data 做 Bayesian inference。结果显示 MG 与 dark-energy equation of state 及 neutrino mass sum 存在不同 degeneracies，说明未来 HI 与 CMB joint analysis 可区分部分 gravity effects；目前仍是 theoretical framework 和 forecast。"
+  },
+  {
+    "id": "2612.44712",
+    "title": "Can the late time cosmic acceleration be interpreted as a Steady State attractor?",
+    "authors": "Jean-Philippe Uzan",
+    "cross": false,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "在 trace-free gravity 中把 late-time cosmic acceleration 解释为 Steady State attractor，并研究 matter-creation source 对 large-scale structure 的影响。若 source 与 density 成正比，LSS 将 particle creation 限制到每 million years 每 $km^3$ 少于一个 proton，远低于维持 steady state 所需水平；较弱 creation rate 仍可能缓解 $S_8$ tension，但模型需接受 perturbation constraints。"
+  },
+  {
+    "id": "2612.45302",
+    "title": "A standard candle two billion years after the Big Bang",
+    "authors": "Ming-Yang Zhuang et al.",
+    "cross": false,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "JWST 发现未受 lensing 的 Type Ia supernova SN 2026afyl（$z=3.057$），并用 rest-frame optical spectrum 与三次 imaging 检验其 light-curve standardization。将 local calibration 外推后，distance modulus 相对 flat $\\Lambda$CDM 的差为 $-0.01\\pm0.18$ mag，支持约 2 billion years after the Big Bang 已适用相同 luminosity relation；单个高红移事件仍受统计量限制。"
+  },
+  {
+    "id": "2612.45389",
+    "title": "Alert-Driven Triggering in Multiplexed Spectroscopic Surveys for Type Ia Supernova Cosmology",
+    "authors": "Jannik Truong, Greg Aldering, John Banovetz, Saul Perlmutter",
+    "cross": false,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "提出在 DESI、4MOST 和 Subaru/PFS 等 multiplexed spectroscopic surveys 中根据 transient alerts 动态重排 observing queue。按 candidate count 和可观测窗口排序，在 DESI Run 1 剩余观测中可获得超过 passive scheduling 三倍的 near-peak SN Ia spectra；模拟还显示 active triggering 接近 perfect foresight，但最终 cosmology gains 仍取决于 selection effects 与 alert completeness。"
+  },
+  {
+    "id": "2612.41477",
+    "title": "Renormalization of the one-loop power spectrum at finite momentum in the effective field theory of single-field inflation",
+    "authors": "Cheng-Jun Fang, Zong-Kuan Guo",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "把 single-field inflation 中 Goldstone clock $\\pi$ 的 one-loop power spectrum 从 adiabatic soft limit 推广到 finite external momentum 和 smooth transients，并系统追踪 ultraviolet divergences。除 potential counterterm 外还出现 bulk kinetic divergence 与 equal-time spatial contact term，说明仅 imposing $\\langle\\pi\\rangle=0$ 不足以定义良好 renormalization；canonical inflaton fluctuation 可能更适合 loop calculations。"
+  },
+  {
+    "id": "2612.41487",
+    "title": "RUBIES-EGS-9809 revisited: Radio, submillimetre and x-ray constraints on a dust-obscured quasar at z = 5.7",
+    "authors": "Subrata Ashe",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "重新分析 $z=5.70$ 的 dust-obscured broad-line AGN RUBIES-EGS-9809，结合 SCUBA-2、NIRCam、LOFAR、Spitzer 和 Chandra archival data。更高的 $850\\,\\mu$m flux 支持约 $300$–$1000\\,M_\\odot\\,yr^{-1}$ 的 obscured star formation，而 X-ray deficit 仅低于 $2\\sigma$；black-hole mass 仍有约 1 dex 不确定性，quenching interpretation 因此减弱。"
+  },
+  {
+    "id": "2612.42879",
+    "title": "Could the LZ event be from an astrophysical transient?",
+    "authors": "Kate Scholberg",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "检验 LZ experiment 报告的单个 248 keVr recoil 是否可能来自 transient neutrino source。若解释为 coherent neutrino-nucleus scattering，需要数百 MeV neutrinos，所需 flux 高于 steady-state neutrino fog；分析认为标准模型 transient interpretation strongly disfavored，但 exotic transient 仍不能排除，可由 coincidence searches 检验。"
+  },
+  {
+    "id": "2612.43475",
+    "title": "Chiral instability and self-similar inverse transfer in an axion-photon-fermion system",
+    "authors": "Kohei Kamada, Wen Zhong",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "求解含 Chern–Simons coupling 和 chiral magnetic effect 的 axion–Maxwell–Chern–Simons system，研究 homogeneous axion background 的 real-time evolution。chiral instability 先指数放大 magnetic helicity 与 fermion chiral asymmetry，随后发生近似守恒 helicity 的 self-similar inverse transfer；在 axiogenesis 场景中即使 axion velocity 随宇宙演化，inverse transfer 仍持续。"
+  },
+  {
+    "id": "2612.44089",
+    "title": "Combining Heterogeneous Photometric Redshift Estimators: A Test of Post-hoc Ensemble Strategies on Rubin Observatory Data Preview 1",
+    "authors": "Ruixing Liang et al.",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "在 Rubin Observatory Data Preview 1 的 ECDF-S galaxies 上组合五种 photo-z estimators，比较 reliability weighting、direct regression 与 TabPFN。对 1042 个 held-out galaxies，两种方法分别使 scatter 降低 17% 和 21%、outlier rate 降低 40% 和 45%，并在 DP2 的 ECDF-S 与 COSMOS 上保持改善；结果针对 per-object selection，不直接代表 population inference。"
+  },
+  {
+    "id": "2612.44218",
+    "title": "Thermal wash-in leptogenesis from PQ breaking sector",
+    "authors": "Yifei Li, Ryosuke Sato, Shonosuke Takeshita",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "构造把 wash-in leptogenesis 融入 minimal KSVZ axion model 的 PQ-sector extension，让 heavy scalar decays 产生 flavor-dependent quark asymmetry，再由 Majorana right-handed neutrino scattering 转化为 $B-L$。模型可在 $f_a\\sim10^{13}$–$10^{14}$ GeV 产生 observed baryon asymmetry，同时容纳 QCD axion dark matter，并预测 $\\Delta N_{\\rm eff}\\simeq0.027$。"
+  },
+  {
+    "id": "2612.44454",
+    "title": "Resonant non-abelian vector dark matter and indirect detection",
+    "authors": "Hyun Min Lee, Sanghun Lee",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "研究 $SU(2)_X\\times U(1)_{Z'}$ vector dark matter 的 resonant mass condition、relic density 和 indirect detection。direct-detection bounds 下，freeze-out 的 annihilation 受 p-wave 与小 dark Weinberg angle 抑制，但 Milky Way 中 resonance 可把 cross section 提高一个数量级，并在特定通道解释 gamma-ray excess；结论仍依赖模型参数和额外 annihilation channels。"
+  },
+  {
+    "id": "2612.44578",
+    "title": "Probing Cosmic Topology with the Stochastic Gravitational-Wave Background: Discrete Spectra,Cubic Selection Rules, and Pulsar-Timing-Array Projection",
+    "authors": "Li-e Qiang, Peng Xu",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "建立 cubic 3-torus $T^3$ 与 $S^3$ 上的 tensor-mode treatment，并将 compact topology 的 stochastic gravitational-wave background 投影到 pulsar-timing-array response。equal-sided $T^3$ 的 orbit-averaged template 在多个 multipoles 上严格消失；对 $L=28$ Gpc 和 67-pulsar NANOGrav forecast，拓扑 channel 的 fiducial amplitude 远低于当前 sensitivity。"
+  },
+  {
+    "id": "2612.44711",
+    "title": "Scotogenic Dark Matter under Kination: Muon Collider Signatures",
+    "authors": "Eung Jin Chun, Sanjoy Mandal, Abhishek Roy, Chandrima Sen",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "在 scotogenic model 中引入 pre-BBN kination，研究 compressed fermionic dark-matter spectrum 的 relic abundance 与 future 10 TeV muon collider signatures。$260$–$480$ GeV dark matter 可在 $T_{\\rm RH}\\simeq0.3$–$1$ GeV 恢复 observed abundance，近乎无 background 的 $\\ge4\\ell$ channel 可探测约 $10^{-3}$ fb cross sections；结果是 model-dependent collider forecast。"
+  },
+  {
+    "id": "2612.44771",
+    "title": "Magnetic field amplification from an oscillating isotropic $\\mathrm{SU}(2)$ condensate",
+    "authors": "Riasat Sheikh, Sugumi Kanno, Robert Brandenberger",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "研究 oscillating isotropic $SU(2)$ condensate 通过 kinetic mixing $f(X^2)F_{\\mu\\nu}F^{\\mu\\nu}$ 放大 Abelian magnetic fields 的机制。周期性 kinetic term 产生 tachyonic 与 Floquet instabilities，并把能量转移到 $U(1)$ field；cosmic expansion 会移动 instability bands，但要同时得到 cosmological wavelengths 和足够大的 field amplitude 存在 tension。"
+  },
+  {
+    "id": "2612.44788",
+    "title": "Calibration Precision of a High-Impedance Receiver in the 21-cm Global Spectrum Experiment",
+    "authors": "Cong Zhang et al.",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "用 10,000 组 Monte Carlo error combinations 评估 21-cm global-spectrum experiment 中 high-impedance receiver 的 VNA、temperature 和 gain-stability systematics。对 Hongmeng/DSL 的设计，估计总 systematic error 约 35 mK；30–120 MHz 的多 receiver 方案可用 channel cross-comparison 控制误差，但结论基于实验配置模拟。"
+  },
+  {
+    "id": "2612.44856",
+    "title": "The quantum geometry trace and the CMB imprint of the bounce in loop quantum cosmology",
+    "authors": "Mah Noor Jamil, Parampreet Singh",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "在 loop quantum cosmology 中以 coupling $\\alpha$ 插值 dressed-metric 与 hybrid prescriptions 的 perturbation masses，并计算 primordial spectra 和 CMB low multipoles。中间 coupling 不必产生介于两端的 power；固定 pivot 与 incoming modes 时，half coupling 可使 temperature quadrupole 比两个 endpoint 低一个数量级以上，但该 imprint 取决于尚未独立确定的 quantization prescription。"
+  },
+  {
+    "id": "2612.44879",
+    "title": "Quasinormal modes and quasi-bound states of a Schwarzschild black hole in the Minimal Theory of Massive Gravity",
+    "authors": "Antonio De Felice, Shinji Mukohyama, Hugo Roussille",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "分析 Minimal Theory of Massive Gravity 自加速分支上 Schwarzschild black hole 的 axial perturbations，区分 quasinormal modes 与 spatially decaying quasi-bound states。retarded decaying branch 存在具有正 imaginary part 的 growing quasi-bound states，给出 tensor-mass 的线性 mode instability，且 small-mass growth rate 与 tensor mass 的三次方成正比；物理约束还依赖 boundary condition 与 mode extent。"
+  },
+  {
+    "id": "2612.44964",
+    "title": "Inflationary Bispectrum with a Massive Triangle Loop",
+    "authors": "Zhong-Zhi Xianyu, Xing-Bo Yuan, Jiaju Zang",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "推导由 massive scalar triangle loop 介导的 inflaton bispectrum 的解析 series，使其在整个 physical momentum region 收敛。squeezed limit 中每个 soft-momentum 阶的系数都是 hard-momentum difference 的 polynomial，oscillatory signal 可闭式求到任意阶，smooth background 则由 algebraic recursions 生成；工作主要是 analytic method，尚未给出 survey-level constraint。"
+  }
+]
