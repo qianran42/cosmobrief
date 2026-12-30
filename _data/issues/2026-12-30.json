@@ -1,0 +1,212 @@
+[
+  {
+    "id": "2612.45448",
+    "title": "Superradiant dark photon clouds around slowly spinning primordial black holes",
+    "authors": "Nuno P. Branco, João G. Rosa",
+    "cross": false,
+    "affiliation": "University of Coimbra, Faculty of Sciences and Technology and CFisUC",
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "研究 sub-solar-mass PBH 的 rotational superradiance，发现即使初始 spin 仅为 sub-percent，也能形成 cosmologically stable dark-photon clouds。对 $10$–$100\\,\\mu$eV dark photons，PBH–neutron-star encounter 可能产生相隔毫秒量级的 double ultra-fast radio bursts；结论依赖 kinetic mixing、self-interaction 和 medium-effect 假设。"
+  },
+  {
+    "id": "2612.45733",
+    "title": "Can Self-Interacting Dark Matter Spikes Solve the Final Parsec Problem?",
+    "authors": "Donghui Jeong et al.",
+    "cross": false,
+    "affiliation": "Department of Astronomy and Astrophysics and Institute for Gravitation and the Cosmos, The Pennsylvania State University",
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "用 self-interacting dark-matter spike 的 loss-cone supply 与 three-body slingshot 模型检验 supermassive black-hole binary 的 final-parsec problem。每个 e-fold hardening 需要排出与 binary mass 可比的 dark matter，而 spike relaxation 供给不足；在文中 benchmark 的 hardening time 内只能提供不足 1% 的 binary mass，因此该机制难以单独完成 merger。"
+  },
+  {
+    "id": "2612.46008",
+    "title": "Probing neutrino self-interactions with post-reionization 21 cm signals from future neutral-hydrogen intensity mapping experiments",
+    "authors": "Qianshuo Liu, Chang Feng, Filipe B. Abdalla",
+    "cross": false,
+    "affiliation": "Department of Astronomy, University of Science and Technology of China",
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "计算 post-reionization neutral-hydrogen intensity mapping 的 multi-frequency 21-cm power spectra，研究 neutrino self-interactions 对 parameter inference 的影响。Bayesian forecast 显示 nonzero coupling 会沿着与 $H_0$ 和 $S_8$ tensions 相关的 degeneracy 方向移动 cosmological parameters，且 instrumental settings 明显影响约束；这是 future-survey forecast，不是 real measurement。"
+  },
+  {
+    "id": "2612.46085",
+    "title": "Extrahilltop Inflation",
+    "authors": "Kentaro Kojima, Yuri Okubo, Yuki Yamamoto",
+    "cross": false,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "提出基于 five-dimensional $U(1)$ Wilson-line phase 的 extrahilltop inflation，通过 charge 与 bulk-matter degeneracy 系统消去低阶项，构造 quartic、sextic 和 octic flat maxima。模型可在部分参数区间满足 CMB 与 BAO，但固定 potential minimum 后三种 minimal model 仍落在当前 95% contours 之外；预测依赖 slow-roll、reheating 和 constant compactification radius 近似。"
+  },
+  {
+    "id": "2612.46103",
+    "title": "Joint constraints on the epoch of reionization from the cosmic microwave background and 21-cm global signal",
+    "authors": "Shuo Zhang, Chang Feng, Filipe B. Abdalla, Luis Hector Gonzalez Villegas",
+    "cross": false,
+    "affiliation": "Department of Astronomy, University of Science and Technology of China",
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "模拟包含 astrophysical effects 的 neutral-hydrogen brightness temperature 与 ionization history，并把 future 21-cm global signal 与 CMB anisotropies 放入 Bayesian MCMC。理想化 high-sensitivity joint dataset 可收紧 EoR timing 和 duration，同时分析 foreground residuals 与 astrophysical systematics；结果是 forecast，实际约束仍取决于 instrument sensitivity 和 foreground control。"
+  },
+  {
+    "id": "2612.46597",
+    "title": "Blind full-sky reconstruction of Galactic synchrotron polarization from Planck PR4 data with GNILC",
+    "authors": "Md Ishaque Khan, Mathieu Remazeilles, R. B. Barreiro",
+    "cross": false,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "将 blind GNILC 应用于 Planck PR4 七个 polarized channels，重建 30 和 44 GHz 的 full-sky Galactic synchrotron $Q/U$ templates。$34'$ 分辨率 maps 在 $\\ell>100$ 将 noise power 降低 1–2 个数量级，$E$-mode residual CMB 约降 48%，并得到 $\\bar\\beta=-3.20\\pm0.01\\,({\\rm stat})\\pm0.05\\,({\\rm sys})$；spectral-index map 仍有约 29° 的 coarse resolution。"
+  },
+  {
+    "id": "2612.46947",
+    "title": "Broadband constraints on axion-like particle dark matter from the Coma cluster radio halo and prospects for the SKA",
+    "authors": "Ramananda Santra, Samik Mitra, Aniket Nath",
+    "cross": false,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "用 Coma cluster halo 的 23 个 radio flux measurements（30.9 MHz–6.6 GHz）和 aperture-matched profile likelihood 约束 ALP–photon coupling，覆盖 $m_a=0.26$–$55.9\\,\\mu$eV。$m_a=55.9\\,\\mu$eV 时基础 $2\\sigma$ limit 约 $4.35\\times10^{-8}$ GeV$^{-1}$，conditional ICM prescription 可到 $7.33\\times10^{-12}$；SKA forecast 强依赖 photon bath 与 cluster distance。"
+  },
+  {
+    "id": "2612.45415",
+    "title": "Quantum gravity despite ghosts?",
+    "authors": "Alessandro Strumia",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "讨论 renormalizable four-derivative gravity 中 massive spin-2 ghost 在与 normal particles degeneracy 时的量子一致性，并比较 negative energy、indefinite norm、Lee–Wick 与 fakeon 等方案。作者主张 fakeon 在 on-shell production 时表现为具有反向 arrow of time 的 Lee–Wick resonance，同时给出 Einstein-gravity bispectrum 和 trispectrum 的 cosmological-collider corrections；其结论仍依赖特定 ghost prescription。"
+  },
+  {
+    "id": "2612.45430",
+    "title": "How virtual tau leptons hide large primordial lepton flavor asymmetries",
+    "authors": "Maksym Ovchynnikov",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "计算 MeV 温度下 virtual tau leptons 对 neutrino self-refraction 的 one-loop contribution，说明它能延长 flavor conversion 并改变 primordial lepton flavor asymmetry 的 BBN 演化。对 normal mass ordering，oscillations 与 collisions 可近似 equalize asymmetries，使 BBN/CMB 允许更宽的 flavor compositions；未被抹除的 asymmetry 还可能影响 sterile-neutrino dark matter 和 primordial gravitational waves。"
+  },
+  {
+    "id": "2612.45588",
+    "title": "A Non-Abelian QCD Axion and CP-violating Cosmic Ribbons",
+    "authors": "Isabel Garcia Garcia, John March-Russell, Rudin Petrossian-Byrne",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "把 QCD axion 视为 non-Abelian field space 中 $S^2$ 的 azimuthal mode，展示同 winding 的 cosmic strings 可形成稳定 dipolar strings，即 cosmic ribbons。ribbon 内 axion 被钉在 potential 顶部，产生 order-one strong-CP angle 和局部 nuclear-physics modification；其存活、monopole junction 与 superconducting zero modes 取决于 UV completion。"
+  },
+  {
+    "id": "2612.46037",
+    "title": "From Dusk till Dawn: Gas Supply to a Single Supermassive Protostar during Fragmentation in a Fuzzy Dark Matter Core",
+    "authors": "Tak-Pong Woo",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "建立 gas-supply 与 storage model，检验 fuzzy-dark-matter core fragmentation 中单个 protostar 以 $0.10\\,M_\\odot\\,yr^{-1}$ accrete 1.65 Myr 所需的 gas reserve。对 $9\\times10^5\\,M_\\odot$ gas inflow，constant supply 需要约 $2.1\\times10^4\\,M_\\odot$ reserve，rising shell flux 可降至 $9.2\\times10^3\\,M_\\odot$；capture fraction 与 transport to stellar surface 仍不确定。"
+  },
+  {
+    "id": "2612.46463",
+    "title": "Prompt Engineering for Multi-Modal Recognition of TDE Candidates in the WFST Survey",
+    "authors": "Chengyi Wang et al.",
+    "cross": true,
+    "affiliation": "Department of Astronomy, University of Science and Technology of China",
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "为 WFST/ZTF 的 TDE candidate screening 构造结合 light curves、images、few-shot examples 和 physics-informed prompts 的 multimodal LLM pipeline。ZTF 样本的 optimistic recall 为 84.2%，WFST map-filter 回收所有至少 27 次观测的 spectroscopically confirmed TDE；方法目标是减少 follow-up 负担，但 recall 和 misclassification 仍受 sample quality 与 prompt design 影响。"
+  },
+  {
+    "id": "2612.46694",
+    "title": "Black Hole Radiation and Particle Creation in a Gravitational Field",
+    "authors": "V. N. Lukash, E. V. Mikheeva",
+    "cross": true,
+    "affiliation": "Astro Space Center, P. N. Lebedev Physical Institute, Russian Academy of Sciences",
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "文章以简短历史综述回顾 Hawking radiation 预测及其在 gravitational-field particle creation 研究中的发展，未在 arXiv abstract 中给出新的定量结果。"
+  },
+  {
+    "id": "2612.46982",
+    "title": "Generalized Unimodular Gravity",
+    "authors": "Júlio C. Fabris, Alexander Yu. Kamenshchik",
+    "cross": true,
+    "affiliation": "Núcleo Cosmo-ufes & Departamento de Física, Universidade Federal do Espírito Santo",
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "把 Unimodular Gravity 的 lapse-function relation 推广到包含 dark matter 等 matter components 的 generalized formulation，并比较 background 与 perturbations。作者报告单 component framework 下几何描述与通常 matter formulation of General Relativity 相一致；工作主要是 formal construction，尚未给出新的 observational constraint。"
+  },
+  {
+    "id": "2612.47134",
+    "title": "Stellar mass assembly in the first 700 Myr: rest-frame optical constraints at $z_\\mathrm{spec} \\sim 7.5-14.5$ from full-depth JWST/MIRI imaging",
+    "authors": "M. Sharma et al.",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "结合 JWST/MIRI 5.6–10 μm 与 NIRCam imaging，分析 185 个 spectroscopically confirmed galaxies 在 $z\\sim7.5$–14.5 的 stellar-mass assembly。$M_*-M_{\\rm UV}$ normalization 没有显著 redshift evolution，且比部分已发表 JWST relation 低至约 1 dex；加入 NIRSpec Hβ/[OIII] 后 mass spread 减少 25–45%，但 SFH、outshining 和 sample selection 仍限制解释。"
+  }
+]
