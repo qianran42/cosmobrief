@@ -1,0 +1,282 @@
+[
+  {
+    "id": "2612.47212",
+    "title": "Self-Supervised Contrastive Learning of DESI Quasar Spectra",
+    "authors": "Anning Gao, Zechang Sun, Yuan-Sen Ting",
+    "cross": false,
+    "affiliation": "Department of Astronomy, The Ohio State University",
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "在 1,443,974 条 DESI DR1 quasar spectra 上训练 contrastive encoder RESPECT，用同一 embedding 支持 rare-object retrieval、BAL classification 和 redshift-error detection。BAL 分类达到 AUC 0.90 时，所需 labels 可减少 6.4 倍；对 581,890 条 spectra 预测 redshift offsets 的 scatter 为 173 km s$^{-1}$，但模型更关注 broad features、缺少 uncertainty。"
+  },
+  {
+    "id": "2612.47390",
+    "title": "Particle mixings in Gaussian white noise background",
+    "authors": "Andrea Addazi, Qingyu Gan",
+    "cross": false,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "把 Gaussian white-noise background 中的 particle-mixing conversion probability 的多阶 perturbation resummation 为闭式表达，并应用于 ALP–photon mixing。结果在 oscillation length 大于 magnetic coherence length 时与 domain-like approach 一致，但 white-noise approximation 在短 oscillation length 下遗漏 spatial-correlation suppression。"
+  },
+  {
+    "id": "2612.47635",
+    "title": "Constraints and forecasts on the lifetime and fraction of decaying dark matter from Planck, DESI, Pantheon+ and future redshift-space distortions",
+    "authors": "Javier Juárez-Jiménez, Ana Avilez-López",
+    "cross": false,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "联合 Planck、DESI DR2 BAO 和 Pantheon+ 约束 decaying cold dark matter，并用 Euclid/BOSS mock RSD 做 forecast。数据只约束 effective decay rate $\\Gamma_{\\rm eff}=f_{\\rm dcdm}\\Gamma_{\\rm dcdm}$，得到 $\\Gamma_{\\rm eff}<3.05$ km s$^{-1}$ Mpc$^{-1}$（95% C.L.）和 $\\tau_{\\rm eff}>321$ Gyr；RSD forecast 的 $\\sigma(\\Gamma_{\\rm eff})$ 为 4.24 km s$^{-1}$ Mpc$^{-1}$。"
+  },
+  {
+    "id": "2612.47948",
+    "title": "Primordial black holes from the collapse of thin-wall curvature bubbles",
+    "authors": "Haipeng An, Xuan Zeng",
+    "cross": false,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "用 numerical relativity 研究 radiation-dominated universe 中 spherical thin-wall curvature bubbles 的 PBH formation、critical scaling 和 radiation accretion。对 step 与 logarithmic profiles 找到三种 collapse regimes；在 $\\sigma/L_b=0.01$ 时临界指数约 $\\gamma=0.354$，形成质量约 $2.8M_{H,b}$，后续 accretion 可近似把质量增至约 $5.55M_{H,b}$。"
+  },
+  {
+    "id": "2612.48000",
+    "title": "Can residual extinction explain the SH0ES--Planck discrepancy?",
+    "authors": "Yuhao Mu, Zhuang Miao, Zhihuan Zhou, Hongchao Zhang",
+    "cross": false,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "用 Pantheon+ 与 SH0ES distance-ladder simulations 检验 calibrator supernovae 的 residual extinction 能否把 $H_0$ 从 Planck 的 67.4 推向 SH0ES 的 73.0 km s$^{-1}$ Mpc$^{-1}$。满足 brightness-contrast、scatter 和 light-echo limits 的 dust-cloud models 平均最多贡献 0.015 mag；加入 ordinary dust 仅得到等效 $H_0=70.8$，不足以解释 discrepancy。"
+  },
+  {
+    "id": "2612.48373",
+    "title": "Moments of the Compton Kernel Using the Boost Operator Approach",
+    "authors": "Jens Chluba",
+    "cross": false,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "用 boost-operator formalism 推导 Compton scattering kernel 的全部 energy-shift moments，保留 photon energy 和 electron momentum 的全阶依赖。对 Maxwell–Jüttner electrons，recurrence 只需引入 dimensionless electron temperature；stimulated scattering 与 detailed balance 给出 odd/even moment relations，可生成任意形状 spectral distortion 的 relativistic Compton-equilibrium corrections。"
+  },
+  {
+    "id": "2612.48482",
+    "title": "The halo streaming model in $f(R)$ gravity -- I. Matter, halo and galaxy clustering",
+    "authors": "Cheng-Zong Ruan, Baojiu Li",
+    "cross": false,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "基于 64 个 DEGRACE-pilot cosmologies 构建 $f(R)$ gravity 的 halo streaming ingredients 与 Gaussian-process emulators，覆盖 matter power、halo mass function 和 halo correlations。ratio-to-$\\Lambda$CDM 训练后，power spectrum 与 mass function accuracy 为 0.5%–0.6%，halo correlation 在 $0.5$–$120\\,h^{-1}$ Mpc 达 0.8%–1.0%；完整 velocity model 将在 companion paper 给出。"
+  },
+  {
+    "id": "2612.49017",
+    "title": "Cosmological large-scale structure: field-level forward model",
+    "authors": "Francisco-Shu Kitaura et al.",
+    "cross": false,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "从 $N$-body initial conditions 学习 halo-count field 的 field-level forward model，联合 Lagrangian perturbation theory、deterministic/stochastic bias 和 Gaussian-copula noise。对 AbacusSummit halos，模型在 15.6 与 3.9 $h^{-1}$ Mpc meshes 上同时复现 power spectrum、bispectrum 和 noise spectrum，并在 counts-in-cells cumulants 内约 $2\\sigma$；single-simulation training 的 transferability 仍需更多 survey realism 检验。"
+  },
+  {
+    "id": "2612.49082",
+    "title": "Improving neutrino mass constraints with a compressed marked bispectrum",
+    "authors": "Jian Qin, Sheng Zheng, Hao-Ran Yu, Yangyang Li",
+    "cross": false,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "在 Quijote $z=0$ simulations 中把 marked matter bispectrum 压缩成三个 filtered maps 的十个 cubic moments，并与 marked power spectrum 联合约束 neutrino mass。$k_{\\max}=0.80\\,h\\,\\mathrm{Mpc}^{-1}$ 时，$M_\\nu$ error 从 15.05 降到 5.56 meV（factor 2.71），与 $\\sigma_8$ 的 correlation 从 0.500 降到 0.026；增益主要来自 neutrino 对 cold-matter contrast 的 dilution。"
+  },
+  {
+    "id": "2612.49115",
+    "title": "Precision cosmological inference with the one-loop galaxy bispectrum in redshift space",
+    "authors": "Guido D'Amico, Matthew Lewandowski, Zhiyu Lu, Pierre Zhang",
+    "cross": false,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "实现含 nonlinear galaxy bias、counterterms、stochastic terms、IR resummation、AP distortion、window convolution 和 triangle binning 的 one-loop redshift-space galaxy bispectrum pipeline。805 triangles 的一次 evaluation 约 0.05 秒（CPU），在 PT challenge simulation 中可到 $k_{\\max}=0.20\\,h\\,\\mathrm{Mpc}^{-1}$ 恢复参数；Stage-IV mocks 中加入 bispectrum 后，$\\Omega_m$、$h$、$\\sigma_8$ precision 分别改善约 1.7、1.1、1.5 倍。"
+  },
+  {
+    "id": "2612.47209",
+    "title": "First-Order Phase Transitions in Large-$N_{c}$ Yang-Mills from Holography",
+    "authors": "Enrico Morgante, Nicklas Ramberg, Pedro Schwaller",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "用 calibrated improved holographic QCD 和完整 kinetic term 研究 dark $SU(N_c)$ theory 的 first-order confinement transition，计算 critical bubbles、surface tension 和 gravitational-wave spectrum。保留 full kinetic term 后 surface tension 与 lattice 结果一致，而 thin-wall approximation 在缺少该项时不能可靠给出 bounce action。"
+  },
+  {
+    "id": "2612.47221",
+    "title": "Enhancement of Supermassive Black Hole Production from Dissipative Dark Matter",
+    "authors": "Niayesh Afshordi, David Dunsky, Akshay Ghalsasi, Lisa Randall",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "研究少量可辐射冷却的 dissipative dark matter 如何在 realistic halo growth history 中形成 clumps、heavy seeds 和低-opacity accretion disks。模型允许 angular-momentum loss、direct collapse 与 super-Eddington accretion，在一大片 DDM parameter space 内增强 high-redshift SMBH production；可行性仍依赖 dark-sector cooling、halo history 和 astrophysical feedback。"
+  },
+  {
+    "id": "2612.47235",
+    "title": "Identifying Pre-BBN Kination with Cosmic-String Gravitational Waves: From LISA to LISA--ET",
+    "authors": "Marco Chianese, Satyabrata Datta, Gennaro Miele, Rome Samanta, Ninetta Saviano",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "用 cosmic-string gravitational waves 和 Bayesian model selection 检验 pre-BBN expansion 是否经历 kination，并边缘化 instrumental noise 与 astrophysical foregrounds。LISA 单独只在有限 parameter region（尤其 transition 接近 BBN）可识别 kination；联合 LISA 与 Einstein Telescope 利用高频 enhancement，可更好重建 string tension 和 transition temperature。"
+  },
+  {
+    "id": "2612.48078",
+    "title": "Galactic microlensing constraints on extended dark objects",
+    "authors": "Djuna Croon, Digvijay Roy Varier",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "建立把 point-lens microlensing constraints 重解释为 extended dark objects（EDOs）约束的 framework，纳入 lens structure、halo model、velocity distribution、detection efficiency 与 foregrounds。复现既有 limits 后，OGLE-III+IV 给出半径至 300 $R_\\odot$ 的 EDO 在 peak sensitivity 附近至多占约 0.6% dark matter，并发布 EMC$^2$ 软件。"
+  },
+  {
+    "id": "2612.48375",
+    "title": "Bootstrapping tensor non-Gaussianities from massive spinning fields during inflation",
+    "authors": "Carlos Duaso-Pueyo, Kaiyuan Fan, Xin-Chen He, Dong-Gang Wang",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "用 bootstrap、spin-raising 和 weight-shifting operators 系统计算 massive spinning fields 在 inflation 中产生的 scalar-scalar-tensor、scalar-tensor-tensor 与 tensor-tensor-tensor bispectra。前两类可有 potentially observable 的 squeezed oscillations 和 angular dependence，编码 exchanged particle 的 mass 与 spin；tensor-tensor-tensor bispectrum 则保持 suppressed，detectability 依赖 CMB B-mode sensitivity。"
+  },
+  {
+    "id": "2612.48451",
+    "title": "Open dynamics of inflationary perturbations: A general Gaussian time-local framework",
+    "authors": "Amaury Micheli, Yuto Oshima, Tomo Takahashi",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "用最一般的 Gaussian、time-local Lindblad equation 描述 single-field inflation 中 scalar perturbations 的 non-unitary evolution，并求得任意 unitary/non-unitary terms 的解。只含 diffusion 时 squeezing parameter 相比 unitary value 最多降低 75%，而 friction 可把 state 推向 stationary regime；diffusion 与 friction 都会抹除 opposite-momentum quantum correlations。"
+  },
+  {
+    "id": "2612.48569",
+    "title": "Limits on Detecting Hellings-Downs Correlations with Gamma-Ray Pulsars",
+    "authors": "Jianli Zhang, Yunlong Zhang, Ran Duan",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "用 Fermi 对 24 个 gamma-ray pulsars 的 18.1 年 timing 得到 $A<3.53\\times10^{-15}$（95% credible）上限，并模拟 isotropic Gaussian GWB 的 Hellings–Downs pattern。对 $A=3.1\\times10^{-15}$，quadratic test 只在 19.47% trials recover pattern，设定 5% false-alarm；phase test 的 power 不超过 30.85%，显示该 probe 当前统计能力有限。"
+  },
+  {
+    "id": "2612.48853",
+    "title": "PTA-informed predictions of new physics at higher frequencies",
+    "authors": "Jeremy M. Wachter, Matthew C. Lombardo",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "把 NANOGrav 15-year PTA posterior 转成 higher-frequency GWB models 的 informed priors，forecast stable cosmic strings、collapsing domain walls 和 first-order phase transitions 在 LISA band 的 reconstruction。domain walls 可明显减少 degeneracy，cosmic strings 的改善很小，phase transitions 则暴露 prior misspecification 的 pitfalls；收益依赖 injected parameters 位于 prior 高概率区且 signal 高于 noise floor。"
+  },
+  {
+    "id": "2612.49034",
+    "title": "A Laplace-Transform Formulation of Galaxy Dust Attenuation: Closed-Form Star-Dust Geometry Effects for Fast SED Modeling and Inference",
+    "authors": "Suchetha Cooray",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "用 dust optical-depth distribution 的 Laplace transform 在无需 radiative-transfer simulation 的情况下计算 galaxy dust attenuation，并对 foreground screens、Poisson clumps 和 binned distributions 给出 closed forms。用 TNG50 dust columns 可在 UV–near-IR 以 0.11 mag rms 复现 radiative-transfer curves；预计算后 12-band photometry 约 0.1 ms，适合带 gradients 的 SED inference。"
+  },
+  {
+    "id": "2612.49064",
+    "title": "Gravitational waves from phase transitions: what can simulations teach us?",
+    "authors": "Juan P. Garcés, Maya Hager, David J. Weir",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "这组 lecture notes 介绍用 Monte Carlo simulations 研究 phase-transition dynamics、用 real-time simulations 演化 bubble walls 并计算 gravitational-wave production，同时讨论 LISA prospects 和 toy-model exercises。它是教学与方法综述，不报告新的 survey measurement 或独立 precision constraint。"
+  }
+]
