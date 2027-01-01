@@ -1,0 +1,212 @@
+[
+  {
+    "id": "2612.49192",
+    "title": "Spectral Siren Cosmology with a Redshift Evolving Black Hole Mass Distribution",
+    "authors": "Abigail Moran, Maximiliano Isi, Will M. Farr",
+    "cross": false,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "用 GWTC-5 与 simulated 2030/2040 black-hole mergers 研究 spectral-siren cosmology 中 binary-black-hole mass spectrum 的 redshift evolution。若两个 mass peaks 都随 redshift 演化，O5-like data 对 $H_0$ 的 fractional uncertainty 约 19.6%，只放开 high-mass peak 时降至 5.6%；population-evolution 与 cosmological parameters 的 degeneracy 是主要限制。"
+  },
+  {
+    "id": "2612.49201",
+    "title": "Stretched by the cosmic tides: oriented CMB lensing of cosmic voids from BOSS to DESI quasars",
+    "authors": "Martín Richarte, Diego G. Lambas",
+    "cross": false,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "把 BOSS DR12 与 DESI DR1 quasar void 按 surrounding-galaxy tidal field 的 least-compression axis 定向，再与 Planck PR4/ACT DR6 CMB lensing maps stacking。9,826 个 BOSS voids 的 quadrupole 为 3.8σ（$A=0.81\\pm0.19$），10,384 个 quasar voids 联合 PR4+ACT 达 5.6σ（$A=0.79\\pm0.14$）；signal 主要来自 1.5–2.5 void radii，且与 $\\Lambda$CDM templates 一致。"
+  },
+  {
+    "id": "2612.49415",
+    "title": "WI2easy 2.0: Mathematica and Fortran programs for the primordial spectrum of warm inflation",
+    "authors": "Gabriel S. Rodrigues, Rudnei O. Ramos",
+    "cross": false,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "发布 WI2easy 2.0，用 Mathematica 与 OpenMP-enabled Fortran 同时求解 temperature-dependent dissipation 的 warm-inflation background 和 perturbation covariance。程序可自动归一化 potential 并输出 scalar spectrum、tilt、running 与 tensor-to-scalar ratio；工作主要提供可复用 software 和示例，不给出新的 observational constraint。"
+  },
+  {
+    "id": "2612.50140",
+    "title": "Photometric Selection and the Color Dependence of the Cosmic Quasar Dipole",
+    "authors": "Ananya Mukherjee, Sayantan Bhattacharya",
+    "cross": false,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "用 132,349 个 shared DESI quasars 比较 CatWISE2020 与 Legacy Surveys 的 infrared-color selection，检验 quasar dipole 的 color dependence 与 photometric systematics。初始 excess projection 为 $3.86\\pm0.69$ percentage points，但直接重选 $14,461\\,deg^2$ optically matched sample 后降至 $0.07\\pm0.14$ pp；WISE reduction 与 spectroscopic calibration 可改变 dipole，需更深的 independent infrared calibration。"
+  },
+  {
+    "id": "2612.50622",
+    "title": "Reconstructing the Unseen Cosmic Web for Precision Gravitational-Wave Cosmology",
+    "authors": "Ji-Yu Song, Xin Zhang",
+    "cross": false,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "提出 cosmic-web sirens：用 Wiener filtering 从 observed galaxies 重建 dark siren 周围未观测 cosmic web，而不是把 uncataloged galaxies 当作 uniform background。对 302 个 GWTC-6.0 dark sirens，联合 GLADE+、DES-Y6 与 DESI DR1 可把 $H_0$ precision 提升到 14%，比 LVK baseline 紧 11%、比 uniform completion 紧 6%；Stage-IV galaxy surveys 与 post-O5 detectors 的 forecast 可低于 2%。"
+  },
+  {
+    "id": "2612.50629",
+    "title": "A Non-Parametric Test of the Cosmic Distance Duality Relation at High-Redshift Using Artificial Neural Network",
+    "authors": "Wen Yao, Yukang Xie, Nan Liang",
+    "cross": false,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "用 ANN 从 DES Dovekie SNe Ia、15 年 Fermi-GBM GRBs 与 SDSS/DESI DR2 BAO 重建 luminosity distance 和 angular-diameter distance，非参数检验 cosmic distance duality relation。DES+Fermi+DESI 在 $1.3\\lesssim z\\lesssim2.5$ 报告约 3σ deviation，而 DES+Fermi+SDSS 不显著；结果对 reconstruction uncertainty 与稀疏 BAO sampling 很敏感。"
+  },
+  {
+    "id": "2612.51124",
+    "title": "Primordial magnetic fields through the Reheating conductivity gap",
+    "authors": "Arko Bhaumik, Nilanjandev Bhaumik, Suddhasattwa Brahma",
+    "cross": false,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "在 Ratra-type magnetogenesis 中对 inflation 结束后的 gauge-field mode 与 derivative 做 exact matching，研究 reheating equation of state 和 conductivity gap 对 primordial magnetic fields 的影响。结果显示 pre-BBN expansion/conductivity history 会在后续 flux freezing 仍成立的尺度上重新分配 electric 与 magnetic energy，从而显著改变 late-time PMF 预测；结论依赖简化 reheating model。"
+  },
+  {
+    "id": "2612.49194",
+    "title": "Gravitational production of Dark Radiation during Reheating",
+    "authors": "Basabendu Barman, Kousik Loho, Óscar Zapata",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "计算 reheating 期间通过 massless-graviton exchange 及显式 gravitational couplings 产生不同 spin 的 dark radiation，并用 CMB constraints 反推 reheating temperature。minimal gravitational reheating 会因 scalar/graviton dark radiation 与 primordial gravitational waves 过量而 strongly disfavored，non-minimal couplings 可明显放宽限制。"
+  },
+  {
+    "id": "2612.49236",
+    "title": "Scalaron-Higgs Inflation and an Axion-like Mode from Fermion Condensation",
+    "authors": "Jinglong Liu, Tucker Manton, Antonino Marciano",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "从 Einstein–Cartan–Holst gravity 的 torsion-induced four-fermion interaction 出发，让 fermion condensate 的 radial mode 形成 scalaron–Higgs inflation，并令 angular mode 产生 axion-like couplings。局部 matching ansatz 将系统化为 curved two-field Einstein-frame action 和 deformed Starobinsky plateau；工作是 model construction，尚未给出独立的 data-level test。"
+  },
+  {
+    "id": "2612.49812",
+    "title": "Self-Similar Particle Dynamics in Dark Matter Microhalos: From Prompt Cusps to NFW-like Profiles",
+    "authors": "Abineet Parichha, Stephane Colombi, Shohei Saga, Atsushi Taruya",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "用 3D $N$-body simulations 研究 cold-dark-matter microhalo 的 monolithic growth、prompt cusp 与 outer profile。早期 cusp slope 为 $\\alpha_\\rho=1.44$–1.61，pseudo-phase-space density 分成约 $-2.25$ 和 $-1.875$ 两段；self-similar orbital scalings 与 mass-deposition kernels 可从 inner $-1.5$ 到 radial $-2$ 的 limits 重建 NFW-like outer profiles。"
+  },
+  {
+    "id": "2612.50043",
+    "title": "Radial Instability in QCD Axion Quasibreathers",
+    "authors": "Luca Visinelli",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "用 outgoing Floquet analysis 研究 full chiral QCD axion potential 中 quasibreathers 的 radial instability。中心 amplitude $\\theta_{\\rm core}=2$ 时 growth rate 比 cubic Schrödinger prediction 高 28.6%；把 perturbation 从 $10^{-3}$ 降到 $3\\times10^{-4}$ 会使 half-core depletion 延迟约 $37.4\\,m_a^{-1}$，与 Floquet prediction 相符。"
+  },
+  {
+    "id": "2612.50154",
+    "title": "Caustic magnification and the identification of gravitational-wave lensing",
+    "authors": "Yu Shi, Sheng Long, Jiliang Jing",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "用 local caustic theory、reconstructed cluster lens 和 four-year LISA simulation 区分 gravitational-wave detectability 与 lensing identification。quartic Fermat-potential approximation 能较好预测 total recovery area，但难以预测单个 source crossing threshold；在 cusp 附近加入第四幅 image 可在固定 SNR 下暴露 lensing，即使前三幅 image 的短 delay 使 lensing 在窄 inspiral band 中难以识别。"
+  },
+  {
+    "id": "2612.50273",
+    "title": "Critical relaxation and the source history of inflationary tracking",
+    "authors": "Francisco Tello-Ortiz, A. Vásquez, Ali Övgün",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "重建驱动 relaxing condensate 沿 inflationary tracking trajectory 的 source $J$，分析 mean motion、lag 和 quantum Fisher information。对 $m=6,\\ell=2$ benchmark，最终 55 e-folds 中 mobility criterion 的 minimum 为 0.20093；数值 mode evolution 给出 $n_s=0.97750$ 和 $r=0.03580$，但结果依赖特定 source reconstruction 与 condensate dynamics。"
+  },
+  {
+    "id": "2612.50936",
+    "title": "Topological Freeze-in of Dark Matter",
+    "authors": "Bhaskar Das, Sagnik Mukherjee, James Unwin",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "利用 confining dark sector 的 conserved Skyrme current 构造 topological portal，把 dark baryon number、$Z'$ kinetic mixing 和 high-dimensional freeze-in 放进同一框架。若 $m_{Z'}\\gg T_{\\rm Max}$，portal 可表现为 dimension-nine freeze-in operator；non-instantaneous reheating 会显著增强 abundance，并由 dark flavour symmetry 自动稳定 dark matter。"
+  },
+  {
+    "id": "2612.51003",
+    "title": "Discrete teleparallel quantum cosmology",
+    "authors": "Rudranil Roy, Giovanni Otalora",
+    "cross": true,
+    "affiliation": null,
+    "ratings": {
+      "relevance": null,
+      "quality": null,
+      "impact": null
+    },
+    "reviewLevel": "limited",
+    "summary": "用 simplicial discretization 构造以 translation group $T(4)$ 为 gauge group 的 teleparallel quantum cosmology；polymerized Burgers flux 在 minisuperspace 中复现 loop quantum cosmology 的 effective Friedmann equation 并产生 quantum bounce。对随机 simplicial cells 的 coarse-graining，local expansion-rate variance 约压低 $10^{-122}$，但 residual variance 仍依赖 lattice parameters。"
+  }
+]
