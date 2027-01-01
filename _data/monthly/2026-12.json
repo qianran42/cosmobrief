@@ -1,0 +1,115 @@
+{
+  "month": "2026-12",
+  "papers": [
+    {
+      "id": "2612.01841",
+      "title": "A Model-Free Multi-Tracer Probe of Cosmic Geometry and Growth",
+      "authors": "Hanyu Zhang et al.",
+      "cross": false,
+      "topic": "Multi-tracer · Geometry and growth",
+      "affiliation": null,
+      "summary": "作者用两个 galaxy populations 的 relative angular clustering 联合测量 Alcock–Paczynski geometry 与 RSD，刻意不建模共同 matter-spectrum shape，并用 multi-tracer sample-variance cancellation 消除主要 cosmic variance。1000 个 DESI-like LRG/ELG mock 在 z=0.95、2 h⁻¹ Gpc boxes 中恢复 AP geometry 无显著 bias，β=f/b 精度接近 full-shape；但目前仍是 periodic-box mock 验证。",
+      "impactReason": "它把 geometry 与 growth 的检验从 calibrated standard ruler 和具体 cosmological model 中解耦，可能为 DESI 的 BAO/full-shape 结果增加独立 consistency test；真实 survey mask 与 selection effects 仍需验证。",
+      "question": "在真实 DESI footprint 中加入 window function、shot noise 和 tracer-dependent systematics 后，sample-variance cancellation 还能保留多少？"
+    },
+    {
+      "id": "2612.00177",
+      "title": "Differentiable forward modelling for field-level inference in Stage IV weak lensing surveys",
+      "authors": "Wassim Kabalan et al.",
+      "cross": false,
+      "topic": "Field-level inference · Weak lensing",
+      "affiliation": null,
+      "summary": "作者把 JaxPM、jaxDecomp 与 distributed gravity solver、spherical lightcone 和 jax-healpy lensing model 组合成可微 Stage-IV cosmic-shear forward model。4096³ mesh 的 full lightcone 在 512 GPUs 上用时低于 80 s，第二、三 DES Y3 source bins 的 convergence power spectra 在 ℓ≈225/300 前 8% 内；只在 DES Y3-like maps 上做 initial-condition reconstruction，real Stage-IV data 尚未检验。",
+      "impactReason": "它首次把 full-sky、non-linear、end-to-end differentiable simulation 推到 Stage-IV survey 规模，若能通过真实 data validation，field-level likelihood 可从 proof of concept 进入常规 cosmological inference。",
+      "question": "加入 baryonic feedback、intrinsic alignment 和 survey-specific shear systematics 后，8% 的 power-spectrum agreement 是否仍足以避免 parameter bias？"
+    },
+    {
+      "id": "2612.06208",
+      "title": "GRAVITAX: testing gravity with a differentiable Boltzmann code",
+      "authors": "Alessio Spurio Mancini",
+      "cross": false,
+      "topic": "Modified gravity · Differentiable Boltzmann solver",
+      "affiliation": null,
+      "summary": "GRAVITAX 用 JAX 编写 differentiable Einstein–Boltzmann solver，让 HMC 直接采样随 redshift/scale 分箱的 μ、Σ modified-gravity functions。158-parameter simulated Simons Observatory + Stage-IV likelihood 中，它相对 CAMB/Cobaya 的 posterior mean 差小于 0.07σ、width 差小于 5%；对 90-parameter MGCAMB test 约达到 2100 CPU core-hours/GPU-hour，但结果仍依赖 simulated likelihood 与 nonlinear modeling assumptions。",
+      "impactReason": "不再为每种 binning 重新训练 emulator，使高维 modified-gravity tests 可以快速改变参数化并保持 exact derivatives；能否覆盖真实 nuisance physics 决定其是否改变 Stage-IV workflow。",
+      "question": "当 nonlinear baryonic effects、scale cuts 和更复杂 foreground nuisance 同时放开时，GPU speed-up 是否仍能转化为可靠 posterior coverage？"
+    },
+    {
+      "id": "2612.27751",
+      "title": "Field-Level Fisher Information: Where Cosmic Structure Remembers Its Initial Conditions",
+      "authors": "Ce Sui & Benjamin D. Wandelt",
+      "cross": false,
+      "topic": "Field-level Fisher information",
+      "affiliation": null,
+      "summary": "作者以 Fisher score matching 学习 late-time matter field 对 initial conditions 的 field-level information，用 structured operators 避免显式构造 64³ field 对应的 7×10¹⁰-entry dense matrix。particle-mesh simulations 显示 emptiest regions 保留的 initial structure 约比 densest regions 精细 4 倍，half-information scales 为 k≈0.9 与 0.2 h Mpc⁻¹，且最佳方向与 slowest-collapse tidal axis 的平均 |cos|=0.93；尚未加入 galaxy bias、survey mask 或 noise。",
+      "impactReason": "它提供了定位 nonlinear evolution 后剩余信息的可计算工具，可能指导 field-level reconstruction 和 summary-statistic 设计；当前结论仍只在理想化 matter simulations 中成立。",
+      "question": "把 galaxy bias、RSD、shot noise 和 survey geometry 纳入后，emptiest-region 的 information advantage 是否依然存在？"
+    },
+    {
+      "id": "2612.09545",
+      "title": "Evidence for a relativistic dipole in galaxy clustering on linear scales",
+      "authors": "Zhenjie Liu",
+      "cross": false,
+      "topic": "Relativistic galaxy clustering",
+      "affiliation": null,
+      "summary": "DESI DR1 bright/faint galaxy cross-correlation 在 30–120 Mpc/h、0.10<z<0.30 直接测 relativistic dipole，信号来自 Doppler/flux perturbations 而非普通 RSD。相对 linear prediction 的 amplitude A=1.01±0.24(stat)±0.07(sys)，jackknife 与 permutation 显著性分别为 4.17σ 和 3.95σ，十组 flux populations 的 variation slope=1.20±0.24；仍需更高 z 和独立 systematics tests。",
+      "impactReason": "这是把 relativistic velocity imprint 从理论修正变成实测 observable 的关键一步，可开辟不依赖 standard BAO ruler 的 dynamics test；当前样本的低 redshift 与 flux calibration 限制了推广范围。",
+      "question": "在不同 survey、redshift bins 和 flux-selection 方案中，dipole amplitude 是否仍保持 A≈1，并排除 stellar-density 或 calibration gradients？"
+    },
+    {
+      "id": "2612.06413",
+      "title": "Euclid Data Release (DR1). The flattening of dark matter haloes from galaxy-galaxy weak lensing",
+      "authors": "Euclid Collaboration · B. Csizi et al.",
+      "cross": false,
+      "topic": "Euclid · Halo shapes",
+      "affiliation": null,
+      "summary": "Euclid DR1 未校准 weak-lensing shapes 测量 galaxy-galaxy lensing 的 isotropic 与 major-axis anisotropic ΔΣ，并以 Millennium mocks 检查 PSF leakage、depth variation 与 shear bias。aligned halo-to-light ellipticity ratio f_h=0.145±0.015（early-type）和 0.100±0.051（late-type），early-type 的 non-zero halo ellipticity 达 9.9σ；shape catalogue 尚未完成 calibration，解释仍受 misalignment 和 selection systematics 限制。",
+      "impactReason": "Euclid 首批公开 weak-lensing data 已把 galaxy-scale halo shape 从个案推进到高信噪比统计测量，为 galaxy–halo connection 和 intrinsic-alignment modeling 提供了新基准；未校准 shapes 仍是主要不确定性。",
+      "question": "完成 shear calibration 并改变 lens selection 后，f_h 的 redshift、stellar-mass 和 morphology dependence 是否稳定？"
+    },
+    {
+      "id": "2612.07860",
+      "title": "A persistent $τ$ension? Constraints on the CMB optical depth with kSZ power spectrum and trispectrum limits and the Ly$α$ forest",
+      "authors": "Joseph Thornton et al.",
+      "cross": false,
+      "topic": "Reionization · kSZ",
+      "affiliation": null,
+      "summary": "作者把 Planck low-ℓ EE、Lyα forest endpoint、ACT DR6 patchy-kSZ power 与 SPT-3G kSZ trispectrum 放进 AMBER reionization model，并显式放宽 foreground、late-time kSZ 与 reionization 参数。baseline 给 τ_CMB<0.0663（95%），使 τ≈0.09 的高光学深度方案约被 3.4σ 排除；结论仍依赖 AMBER 的 Pop-II reionization parameterization 和 residual foreground treatment。",
+      "impactReason": "它把高 τ 作为缓解 DESI–CMB tension 的方案置于多个独立 reionization observables 下检验，压缩了该解释的可行空间；非标准 ionizing sources 仍可能绕开限制。",
+      "question": "若允许 exotic ionizing sources、非单调 reionization history 或更宽的 late-time kSZ prior，τ≈0.09 是否仍被排除？"
+    },
+    {
+      "id": "2612.25086",
+      "title": "CMB cosmology with simulation-based inference",
+      "authors": "Xing Li et al.",
+      "cross": false,
+      "topic": "CMB · Simulation-based inference",
+      "affiliation": null,
+      "summary": "作者为 Planck PR4 high-ℓ temperature/polarization spectra 建立包含 foreground residuals 与 instrumental noise 的 SBI pipeline，并用 simulations 做 coverage tests。把 29,758 个 spectral measurements 压到 32 个 summaries 后，Planck posterior means 与 Gaussian-likelihood baseline 相差小于 0.15σ，Gaussian control 的误差为 0.16σ；与 published HiLLiPoP 的差异主要来自 covariance mismatch，尚未进入 genuinely intractable likelihood regime。",
+      "impactReason": "它展示了在已知 Gaussian baseline 上验证过的 neural likelihood compression，可作为 future CMB data 中处理复杂 foreground 和 non-Gaussian likelihood 的可复用模板；真实未知 systematics 仍未覆盖。",
+      "question": "把 training simulations 的 foreground model、noise covariance 或 parameter range 改变后，coverage 和 posterior calibration 是否保持？"
+    },
+    {
+      "id": "2612.02595",
+      "title": "Employing realistic baryonic feedback and adding cross-boundary pairs for primordial non-Gaussianity measurements using kinematic Sunyaev-Zel'dovich tomography with DESI DR2 and ACT DR6",
+      "authors": "Xinyi Chen et al.",
+      "cross": false,
+      "topic": "kSZ tomography · Local PNG",
+      "affiliation": null,
+      "summary": "作者在 DESI DR2 LRG/BGS 与 ACT DR6 maps 中用 realistic baryonic-feedback gas profile 和 HOD 重建 velocity filter，并加入 CMB footprint 外的 cross-boundary pairs。realistic profile 没有显著改善 f_NL precision，显示结果对 astrophysics mis-specification 相对稳健；cross-boundary pairs 仅使 LRG/BGS 的 precision 提升约 8%/6%，strong feedback 仍让 current surveys 难以达到原 forecast。",
+      "impactReason": "它量化了 baryonic feedback 对 kSZ–PNG pipeline 的真实代价，并证明 modest cross-boundary gain 不能弥补 velocity reconstruction degradation，为下一代 survey 的 tracer density 和 gas calibration 设定了明确优先级。",
+      "question": "在更高数密度 tracers、外部 gas calibration 或 future CMB footprint 下，strong-feedback penalty 能否真正被降低而非仅改变 noise realization？"
+    },
+    {
+      "id": "2612.07817",
+      "title": "The Robustness of Analytic Marginalization in Cosmology",
+      "authors": "Tianke Zhuang et al.",
+      "cross": false,
+      "topic": "Likelihood · Analytic marginalization",
+      "affiliation": "University of Michigan",
+      "summary": "作者用 synthetic likelihood 推导 analytic marginalization，并在 highly non-Gaussian toy likelihoods 与 realistic BAO likelihood 上和 full numerical marginalization 对照。对 noiseless galaxy-clustering power spectrum 同时边缘化约 10 个 nuisance parameters 仍能高精度恢复 BAO peak location 与 errors，说明重复 BAO fits 可显著减少 sampling cost；但在 bimodal 或 expansion-point 不当的 likelihood slices 上近似会失效。",
+      "impactReason": "如果在 noisy、multi-tracer 和 full-shape likelihood 中保持 accuracy，这个方法能显著降低反复改变 nuisance assumptions 时的计算成本；当前验证仍主要依赖 synthetic examples 和理想化 BAO setup。",
+      "question": "在真实 DESI covariance、非线性 nuisance coupling 和 multimodal posterior 中，analytic marginalization 的 error 是否仍低于统计误差？"
+    }
+  ]
+}
